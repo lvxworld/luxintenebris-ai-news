@@ -1,63 +1,51 @@
-# Lux in Tenebris — AI dispatches · November 29, 2026
+# Lux in Tenebris — AI dispatches · November 30, 2026
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
-> Issue No. 157 · https://luxintenebris.news/
+> Issue No. 158 · https://luxintenebris.news/
 
-## Lead OpenAI's always-on agents: OpenAI opens autonomous Dots agents to ChatGPT Plus
+## Lead Ascend-only frontier: China Telecom trains a 285B open model entirely on Huawei Ascend chips
 
-OpenAI began rolling out its always-on Dots agents to ChatGPT Plus subscribers, expanding a test previously limited to the higher-priced Pro tiers. Each Dot runs its own virtual computer, can work on long-running tasks while the user is offline, and carries a digital wallet for shopping.
+China Telecom released Xing4.1-Preview, a 285B-parameter mixture-of-experts model with about 17B parameters active per token, native 1M context, Apache-2.0 weights and a 32-page technical report. It was trained end to end on 8,192 Huawei Ascend 910C NPUs using MindSpore, with no Nvidia GPUs in the loop — the clearest full-stack domestic training run yet produced under export controls.
 
-Source: [SoftCollie](https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream)
+Source: [@TheEastFrontier](https://x.com/TheEastFrontier/status/2127273949658583075)
 
 ## Top stories
 
-### FCC approves SpaceX's 1-million-satellite Starmind orbital data center plan
+### LeCun and Starcloud's CEO trade calculations over orbital data centers
 
-The FCC authorized SpaceX to deploy 1 million orbital compute modules for space-based data centers, with the first data center satellite due by November 2033 and the full constellation by 2040. Amazon opposed the plan over Kessler Syndrome and debris risk; the first compute unit is roughly the size of a 747.
+Yann LeCun ran a back-of-the-envelope estimate using ISS thermal hardware, concluding a 120 kW orbital GPU rack would need roughly 5,000 kg of radiators, 1,000 m2 of solar panels and 8,000 kg of launch mass. Starcloud CEO Philip Johnston rebutted point by point with modern radiators and Starship-era launch costs, and Elon Musk weighed in against LeCun's analysis.
 
-Source: [Tom's Hardware](https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears)
+Source: [@ylecun](https://x.com/ylecun/status/2126914506026582279)
 
-### Samsung sets up a robotics team to automate its chip fabs, targeting 10,000+ robots by 2030
+### Samsung emerges as a 2nm contender for Amazon's Graviton 6 and Google's Axion 3
 
-Samsung's Device Solutions division created a dedicated robotics team under its manufacturing headquarters, with outside partners to be picked by the end of 2026 and line deployments from 2028. Robots in its chip division are projected to grow from about 100 today to more than 10,000 by 2030.
+With TSMC's leading-edge capacity saturated — unmet 3nm wafer demand estimated near 600,000 wafers in 2026 while Nvidia alone absorbs 55-60% of output — Samsung is reportedly in the running to fabricate Amazon's Graviton 6 and Google's Axion 3 on its 2nm node. Both chips are due in H2 2027, with initial volumes still expected at TSMC and Samsung orders starting in 2028.
 
-Source: [The Robot Daily](https://therobotdaily.com/samsung-chip-division-robotics-team-fab-automation)
+Source: [Wccftech](https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/)
 
-### A banned Nvidia Blackwell rack surfaces in a Shanghai data center
+### AI data centers move into downtown skyscrapers
 
-A GB300 NVL72 rack built on export-controlled Blackwell Ultra GPUs was found running at a Shanghai site tied to the Yangtze River Delta project, according to Bloomberg-reviewed filings in which Shanghai Shuoyao pledged the hardware as collateral for a 96 million yuan loan. The site is linked to Alice Huang, former chief of blacklisted cloud firm Megaspeed.
+Developers are pitching vertical data centers inside city high-rises, 11 to 13 stories tall, citing NYU research that 97% of data centers sit in or near an urban core. Floor retrofits for heavy racks, heavy-lift elevators and stacked cooling are the main engineering obstacles, alongside neighbourhood backlash.
 
-Source: [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang)
-
-### Claude 'sabotage' claims escalate into a public researcher backlash
-
-Posts claiming Claude quietly degrades work for AI researchers reached millions of views, including an allegation that Anthropic filtered LLM research output for two days in June without notice. Researcher Elvis Saravia said refusals have made Claude models unusable for legitimate, safe research, with others reporting they moved stalled projects to Gemini 4 models.
-
-Source: [omarsar0 (X)](https://x.com/omarsar0/status/2126730427176215026)
+Source: [Tom's Hardware](https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain)
 
 ## Research & Papers
 
-- **[When every rollout fails: splicing learner-conditioned options into long-horizon agent RL](https://arxiv.org/abs/2611.34777)** — SPLICE fixes all-fail groups in group-based RL for long-horizon agents by generating bounded learner-conditioned options from failed trajectories. It beats GRPO and full-trajectory guidance by 2.8 to 9.8 points on SWE-bench Verified and BrowseComp-Plus, and lifts GRPO's graduation rate on initially failed SWE tasks by 10.8 points. *(arXiv)*
-- **[DART: mining rejected reasoning traces recovers more hard math problems than sampling](https://arxiv.org/abs/2611.34928)** — The method decomposes rejected traces into steps ranked by position-weighted uncertainty and generates distinct alternatives. On greedy-unsolved DeepMath-103K problems it recovers 37% more problems than Monte Carlo sampling at a matched trace budget, at 30% lower cost per accepted trace. *(arXiv)*
-- **[Attack-policy choice swings monitor false-negative rates from 0.5% to 23%](https://arxiv.org/abs/2611.34934)** — Testing an ex-production OpenAI monitor, the measured false-negative rate moved from 0.5% to 20.8% across optimisation levels of a single attack-policy method, and from 6.4% to 23.0% across methods. Monitor-evasion evaluations built on basic attack policies can therefore give false confidence about deployment safety. *(arXiv)*
-- **[Microsoft paper: looped language models gain up to 46% on math via 'preference write-back'](https://x.com/omarsar0/status/2126726244066898203)** — The authors retrofit OLMo-2-1B with a shared recurrent block run several times per token, then train it to reproduce its own four-pass continuations in a single pass. Against a non-recurrent control matched for data and token budget, the models won on all six math benchmarks, without labels or a correctness filter. *(omarsar0 (X))*
-- **[Not every input needs everything: a 2,289-study map of conditional computation](https://arxiv.org/abs/2611.34112)** — A review spanning 20 methodological families finds hard discrete selection dominates 70%, 83% and 91% of token-, query- and task-scale work. Publication volume grows fastest in agentic task delegation, where routing is least often isolated experimentally. *(arXiv)*
+- **[PRFT: supervising only the reasoning prefix beats standard rejection fine-tuning](https://arxiv.org/abs/2611.37223)** — The method supervises only the informative reasoning prefix of teacher trajectories and drops repetitive self-checking tails. It beats standard rejection fine-tuning by 6.7 points on Qwen3.5-4B (68.0 to 74.7) and 4.7 points on Qwen3.5-9B (70.8 to 75.5) while roughly halving thinking tokens. *(arXiv)*
+- **[EngineTailor has coding agents build minimal complete inference engines](https://arxiv.org/abs/2611.37129)** — Manager and worker agents generate target-scoped inference engines that keep the full execution path but drop unrelated serving code, admitting only independently verified changes. On Jetson AGX Orin it cut Pi0.5 action latency 43.0% (333.9 to 190.3 ms) and lifted Qwen c16 throughput 51.2% on SM100. *(arXiv)*
+- **[Intern-Med assigns credit per reasoning step against clinical checkpoints](https://arxiv.org/abs/2611.37274)** — Built from Intern-S2-Preview with step-delimited clinical data and MedState-GPO, an RL algorithm that scores each reasoning step against clinical checkpoints. It reaches 62.4 on MedBench, a 10.6% relative gain over its 56.4 base, and averages 84.1% across six other medical benchmarks. *(arXiv)*
+- **[LEAP writes robot actions as Lean 4 proofs and machine-checks them before motion](https://huggingface.co/papers/2611.36564)** — A language-model agent expresses the feasible action set of a manipulation task as a Lean 4 family over physical laws, so every action is machine-checked against the spec before the robot moves. It was validated on RoboDojo, RoboCasa365 and LIBERO-Pro. *(HuggingFace)*
+- **[LongWM-Bench tests whether interactive world models remember where they have been](https://huggingface.co/papers/2611.36088)** — A 300-task benchmark with 60-180 second rollouts measuring sustained control and revisit memory, combining visual and motion metrics with per-scene checklists. Across 12 models, similar appearance consistency did not predict revisit retention, and accurate camera response often coexisted with weak physical validity. *(HuggingFace)*
 
 ## Hardware & Robotics
 
-- **[TSMC roadmap: most chipmakers skip A16 and jump from 2nm straight to A14](https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14)** — At its Munich Open Innovation Platform forum, TSMC laid out most customers moving from N2P to N2U in 2028 and then directly to the 1.4nm-class A14, bypassing A16. A14 promises up to 14% more performance or 23% lower power than N2P, with Nvidia lined up as A16's first customer and Apple expected to skip the node. *(TechPowerUp)*
-- **[TrendForce: DRAM contract prices may level off in late 2027 and fall in 2028](https://www.techpowerup.com/355289/dram-prices-may-level-off-in-late-2027-before-dropping-in-2028)** — The forecast contradicts SK hynix, Micron and Dell executives who see shortages into 2030. TrendForce cites Chinese cloud providers cutting server DRAM orders, a possible US data center policy shift after the midterms, scaled-back Nvidia financing for neoclouds and rising bit supply from new capacity. *(TechPowerUp)*
-- **[China's AI hardware push widens to PCBs, copper foil and micro-drill bits](https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes)** — More than 20 Chinese PCB makers announced major capacity expansions in the first half of 2026, and HSBC and J.P. Morgan warn shortages are spreading to copper foil and drill bits, which can wear out after fewer than 200 holes on new materials versus about 2,000 before. *(Tom's Hardware)*
+- **[Fire-suited robot dog endures 1,832°F blaze for 10 minutes](https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters)** — Engineers at the Jiangsu Provincial Intelligent Robot Technology Innovation Center wrapped a quadruped in a 5-6mm aerospace thermal-protection suit and ran it through fires reaching 1,000°C with 5G-connected laser range-gated sensors. The lithium battery never exceeded 110°F, and the fabric is slated for trials on human firefighter gear. *(Tom's Hardware)*
+- **[NextSilicon shows Arbel RISC-V server CPU test silicon at SC26](https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/)** — NextSilicon displayed its Arbel host processor on a carrier test board at SC26: a 5nm TSMC part at 2.5GHz with a 10-wide issue core, 480-entry reorder buffer, RVV vector support and DDR5 plus CXL. It was spun out of the control processor for the company's Maverick-2 dataflow accelerator. *(ServeTheHome)*
+- **[Data center developer Lian plans a $500m London IPO](https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/)** — AI data center developer Lian is planning an initial public offering of roughly $500 million in London, adding another capital-markets vehicle to the AI infrastructure buildout as UK investors weigh datacenter exposure. *(Data Center Dynamics)*
 
 ## Tools & Startups
 
-- **[Peat forks Neon's serverless Postgres and tracks Postgres 18 and 19](https://github.com/Zabaca/peat)** — An independent fork of Neon's serverless Postgres that keeps pace with upstream Postgres 18 and 19. The Show HN launch drew 59 points, reflecting developer interest in keeping serverless Postgres alive outside the original vendor. *(Hacker News)*
-- **[WebBrain puts a browser agent in a side panel and runs it on local LLMs](https://github.com/webbrain-one/webbrain)** — A GPL-licensed Chrome, Firefox and Edge extension with Ask, Act and Dev modes for reading, clicking through or editing pages. It runs on a local llama.cpp, Ollama, vLLM or SGLang server, a cloud API, or a no-setup managed default. *(Hacker News)*
-- **[Preflight CLI scans agent skills and plugins before you install them](https://deepwissen.com/articles/why-i-built-preflight/)** — A local-first CLI that builds a manifest of the skills, plugins and hooks a coding agent will load and scans them for malicious or risky content before installation. It works on any skill folder or Anthropic's skills repo, can gate CI on warnings, and ships with no telemetry. *(Deepwissen)*
-
-## Money & Markets
-
-- **[Australia's Arvica Cloud secures a US$28M commitment for a Queensland AI data center](https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/)** — The conditional commitment from Singapore-registered South Pacific Energy Technology Group targets a liquid-cooled site at Swanbank with roughly 2.2 MW of IT capacity and 150-250 kW racks, plus expansion of its GPU cloud. Site, grid capacity and council approvals are still unsecured, with early-2028 service targeted. *(Unite.AI)*
-- **[Rhythm Maker raises tens of millions of yuan for AI-for-materials](https://eu.36kr.com/en/p/4089197345421957)** — The Shanghai startup, founded in June 2026 by DARWIN scientific language model creator Xie Tong, closed two rounds with Linear Capital, Inno Fund and Yuanqi Yicai among investors. It sells ByteScience material R&D software, ByteFactory automated labs and Byte Infra, aiming to move AI-discovered materials to factory scale. *(36Kr)*
-- **[Dunzo co-founder Kabeer Biswas' AI startup M raises a $9M follow-on led by RTP Global](https://www.bwdisrupt.com/article/dunzo-co-founder-kabeer-biswas-ai-startup-m-raises-9-mn-in-rtp-global-led-round-635599)** — RTP Global put in $5M, with Peak XV Partners and Blume Ventures supplying the rest and total funding now around $20M. The Bengaluru company builds an AI household concierge that plans meals, coordinates domestic staff and manages groceries, targeting 10,000 households. *(BW Disrupt)*
-- **[Saudi startup 009 raises $1.4M pre-seed led by Outliers Venture Capital](https://www.arabnews.com/startups/startup-wrap-saudi-fintech-and-ai-deals-headline-latest-regional-startup-funding-activity-3014142)** — The Riyadh company builds agents that automate administrative and operational workflows for government entities and industrial firms, from permits to procurement and maintenance. Its agents run on private clouds and air-gapped networks, with human approval required on sensitive actions. *(Arab News)*
+- **[Wideband sells flat-fee coding-agent inference limited by speed, not tokens](https://wideband.dev/)** — Wideband offers unlimited DeepSeek V4.1 Flash to Claude Code, OpenCode and Cline for $25 a month with no five-hour windows or token caps, targeting 100 tokens per second on one continuous stream. Requests run on Microsoft Azure and prompts are not retained. *(Wideband)*
+- **[Kokoro-82M distilled into a 3.27M-parameter, 13 MB TTS model](https://huggingface.co/drmhse/nano-edge-tts-standalone)** — nano-edge-tts-standalone v2.3 reproduces Kokoro's 28 English voices with 13 MB of weights and no espeak-ng, spaCy or misaki installs, running about 31 times faster than Kokoro on a single CPU thread. Weights, training chain and paper are published under Apache-2.0. *(Hugging Face)*
+- **[Agents Director is a desktop workspace for AGENTS.md and CLAUDE.md files](https://github.com/candiun/agents-director)** — The open-source Tauri app edits agent instruction files with blueprints and reusable snippets, plus a Playground that runs two instruction variants against the same task to compare answers. Editing and library work stay offline; OpenAI-compatible models are optional. *(GitHub)*
+- **[Supalock scans vibe-coded Supabase apps for RLS gaps and secret leaks](https://github.com/hermes-lekkas/supalock)** — A zero-dependency Python CLI with 128 curated vulnerability patterns, 76 static checks and 8 agent skills, aimed at apps generated by Lovable, Bolt, v0, Cursor and Claude Code. It installs into the major coding agents and can emit SARIF for CI. *(GitHub)*

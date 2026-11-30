@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LVX IN TENEBRIS — AI dispatches · November 29, 2026</title>
+  <meta name="description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.">
+  <!-- Link previews (Telegram, X, Slack, iMessage).
+       Telegram caches previews per URL, so the daily notification links carry
+       ?ed=<issue>; these tags make the card explicit instead of relying on the
+       <title> fallback. og:image points at today's lead illustration, so a day
+       with no images simply yields a card with no picture. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LVX IN TENEBRIS">
+  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · November 29, 2026 — No. 157">
+  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 157, 75 stories.">
+  <meta property="og:url" content="https://luxintenebris.news/">
+  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-11-29.jpg">
+  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the November 29, 2026 edition">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · November 29, 2026 — No. 157">
+  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 157, 75 stories.">
+  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-11-29.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Lux in Tenebris — AI dispatches" href="/rss.xml">
+  <link rel="canonical" href="https://luxintenebris.news/">
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* ── Podcast Pill (inline player) ──────────── */
+.podcast-pill {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+.podcast-pill .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--type);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  transition: border-color .25s ease, color .25s ease;
+}
+.podcast-pill .pill-btn:hover {
+  border-color: var(--lux);
+  color: var(--lux);
+}
+.podcast-pill .pill-btn:focus-visible {
+  outline: 1px solid var(--lux);
+  outline-offset: 2px;
+}
+/* Playing state */
+.podcast-pill.is-playing .pill-btn {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+.podcast-pill .pill-wave {
+  flex-shrink: 0;
+  animation: pill-pulse 2s ease-in-out infinite;
+}
+.podcast-pill.is-playing .pill-wave {
+  animation: none;
+}
+.podcast-pill.is-playing .pill-wave .wave-bar {
+  animation: pill-bar 0.6s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes pill-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .65; }
+}
+@keyframes pill-bar {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
+.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
+.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
+.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
+.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
+.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
+.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
+.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
+.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
+/* Progress bar */
+.podcast-pill .pill-progress {
+  width: 100%;
+  height: 2px;
+  background: var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.podcast-pill.is-playing .pill-progress,
+.podcast-pill.is-paused .pill-progress {
+  opacity: 1;
+}
+.podcast-pill .pill-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--ember);
+  border-radius: 1px;
+  transition: width .3s linear;
+}
+/* Hide audio element */
+.podcast-pill .pill-audio {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+/* ── End Podcast Pill ──────────────────────── */
+</style>
+<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
+  <body>
+  <div class="container">
+
+  <header class="masthead">
+    <div class="topline"></div>
+    <div class="ears">
+      <span class="left">Est. MMXXVI</span>
+      <span class="right">No. 157 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
+    </div>
+    <div class="nameplate">LVX IN <span class="lux">TENEBRIS</span></div>
+      <hr class="rule-double">
+      <div class="dateline">
+        <span>November 29, 2026</span>
+        <span class="dot">◆</span>
+        <span class="tag">AI dispatches from the dark</span>
+        <span class="dot">◆</span>
+        <span>75 stories</span>
+      </div>
+      <div class="devocracy-credit">Inference server generously provided by <a href="https://x.com/ivanfioravanti" target="_blank" rel="noopener">Devocracy</a> · lux (GLM-5.3 Flash EXL3)!</div>
+      <hr class="rule-thin">
+    </header>
+
+    
+
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="Herman Miller&#x27;s Black Friday Sale Cuts Prices on Its Most Recognizable Office Chairs" data-b="Herman Miller is marking Black Friday with discounts across its office furniture range, from its most recognizable chairs to desks and accessories. According to WIRED&#x27;s roundup of the sale, the brand is known for design landmarks such as the Eames Lounge Chair and Ottoman and the mesh-backed Aeron, while newer models like the Embody and Zeph give buyers more styles to choose from.
+
+The Aeron with PostureFit SL falls from $2,250 to $1,575, a 30 percent discount available at Herman Miller and Design Within Reach. WIRED Gear editor Julian Chokkattu sat in it for close to a month, more than eight hours a day, and found it supportive and effective at regulating body heat; he also highlighted its premium construction, bouncy mesh seat, and adjustable lumbar knobs.
+
+The Embody, one of Chokkattu&#x27;s personal favorites, drops from $2,395 to $1,677, also 30 percent off. He has used his for more than five years without a squeak and calls it the best buy-it-for-life office chair. The Zeph, reduced from $560 to $392, blends mid-century styling with contemporary ergonomics, though WIRED&#x27;s testers found its fixed arms and lack of adjustments make it more of a task chair than something for a full day. All Herman Miller chairs carry a 12-year warranty.
+
+Rounding out the sale, the Oripura laptop stand is $41 after a 25 percent cut from $55, and the Jarvis Bamboo standing desk falls from $1,495 to $1,121.
+
+*A 30 percent discount still lands these chairs in luxury territory, so the real question is whether you want furniture you&#x27;ll keep for a decade — the Embody&#x27;s five squeak-free years suggest some of them are worth it.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/"><span class="tih">Herman Miller&#x27;s Black Friday Sale Cuts Prices on Its Most Recognizable Office Chairs</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Black Friday Deals Linger, but Some Clocks Are Already Ticking" data-b="Black Friday has come and gone, yet shoppers have not necessarily missed their window. According to The Verge, nearly all of the same offers promoted the day before remain live, though a number of them are marked to expire once the clock rolls into early Sunday morning. Deals that did lapse may come back for Cyber Monday, the publication notes, but it cautions there is no certainty of that.
+
+The Verge says its editors combed through thousands of discounts, prioritizing products and services the outlet has tested itself. It also points out that prices have climbed across several categories — a trend it ties to &quot;RAMageddon&quot; — so this year&#x27;s savings may not look as deep as in past years. Apple&#x27;s latest MacBook Air, for example, dropped back to its pre-price-hike level for the first time since July, which The Verge still counts as a solid buy.
+
+Among the offers still listed are Apple&#x27;s AirPods Pro 3 at $149, an ad-supported Disney Plus and Hulu bundle at $4.99 per month for a year, Anker&#x27;s 100W universal travel charger at $60, the Xteink X4 pocket e-reader at $55, the Nintendo Switch 2 with Mario Kart World at $499, Alienware&#x27;s curved QD-OLED gaming monitor at $650, HBO Max&#x27;s ad-supported tier at $5.49 monthly, and Eufy&#x27;s Omni C28 robot vacuum at $380. The Verge discloses that it may earn a commission from links.
+
+*The real story here isn&#x27;t the discounts but the price hikes behind them — a &quot;deal&quot; that only restores last year&#x27;s price is a warning, not a bargain.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"><span class="tih">Black Friday Deals Linger, but Some Clocks Are Already Ticking</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Amazon&#x27;s Black Friday Week Runs Until Cyber Monday, With Cuts Across Laptops, TVs and Audio" data-b="WIRED reports that Amazon&#x27;s Black Friday promotions have been active since last week, and that the retailer&#x27;s &quot;Black Friday Week&quot; event continues through November 30, Cyber Monday. The publication says it refreshed its roundup on November 28, rechecking that prices were still live and adding new entries to the list.
+
+Among the offers WIRED highlights, the 13-inch Apple MacBook Air (M5, 2026) is listed at $999, roughly $300 below its stated price, while the 15-inch model sits at $1,199, reduced from $1,499. The article points out that Apple raised prices earlier this year, lifting the MacBook Air&#x27;s starting figure to $1,300.
+
+Samsung&#x27;s The Frame (2025) in the 50-inch size appears at $648, presented as 35 percent off, and the Sonos Arc Ultra soundbar is listed at $849 following a $250 reduction. Apple&#x27;s base iPad (2025, A16) is offered at $379, down from $449.
+
+Lower-cost entries in the selection include Dell&#x27;s 27 Plus 4K monitor (S2725QS) at $218 and TP-Link&#x27;s Archer BE230 router at $75. In audio, Sony&#x27;s WH-1000XM6 headphones are listed at $348, a model WIRED rates 9 out of 10. The Asus ROG Strix G16 (2025) also features in the roundup.
+
+*A week-long &quot;deal week&quot; is less an event than a slow release of discounts — handy if you already know what you want, easy to drown in if you don&#x27;t.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/"><span class="tih">Amazon&#x27;s Black Friday Week Runs Until Cyber Monday, With Cuts Across Laptops, TVs and Audio</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Iran Reportedly Used Starlink for Military Operations Against U.S." data-b="Iran turned to SpaceX&#x27;s Starlink internet service as a communications channel during its military operations against the United States in the early phase of the Trump administration&#x27;s war on Iran, according to a TechCrunch report citing The Washington Post.
+
+The Post reported that a classified report given to Defense Secretary Pete Hegseth described Iran using Starlink as an alternative means of communication after the U.S. struck more conventional communication systems. The report said Iran employed Starlink to help direct attack drone operations. Six U.S. service members were killed following an Iranian drone strike on a military facility at Port Shuaiba in Kuwait on March 1.
+
+A Pentagon spokesperson said the department was &quot;not aware of the existence&quot; of such a report.
+
+According to the Post&#x27;s account, SpaceX CEO Elon Musk was angered upon learning in March about Iran&#x27;s military use of Starlink. He was also reportedly displeased to learn the U.S. military had been using a cheaper version of Starshield, the military-grade variant of Starlink, for its own drone operations. Soon after, SpaceX tightened restrictions on Starlink sales and paused its Indirect Reseller Program.
+
+*Commercial satellite links were never designed for battlefield oversight, and the gap between who sells the bandwidth and who directs the drones is where the real risk sits.*
+
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"><span class="tih">Iran Reportedly Used Starlink for Military Operations Against U.S.</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Oura Ring 5 Drops to $299 for Black Friday and Cyber Week" data-b="WIRED reports that the Oura Ring 5 is discounted to $299 for Black Friday and Cyber Week, a $100 reduction from its usual price. The older Oura Ring 4 is also on sale at Amazon for $249, down from $349, while the ceramic version of the Ring 4 is listed at $279 — a price WIRED&#x27;s reviewer calls aesthetically impeccable, if financially questionable.
+
+According to WIRED, the Ring 5 is 40 percent smaller than its predecessor, uses a new physical vapor deposition coating for durability and scratch resistance, and carries redesigned sensors for better accuracy. Battery life reaches up to nine days of consistent use. The AI-powered Oura Advisor answers wellness questions, offers personalized recommendations and helps surface patterns in long-term data.
+
+The ring requires a subscription costing $6 per month or $70 annually. WIRED notes the device will not satisfy serious athletes who need real-time workout metrics or built-in GPS.
+
+The article also addresses a class-action lawsuit filed last August by San Francisco&#x27;s Clarkson Law Firm, which alleges the rings cannot measure sleep stages. Oura told WIRED that its sleep staging relies on multiple physiological signals and published research. As of November 2, the court had not ruled on Oura&#x27;s response.
+
+*At this price the Ring 5 makes a decent upgrade case, though the unresolved lawsuit is worth watching before committing to a subscription.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/"><span class="tih">Oura Ring 5 Drops to $299 for Black Friday and Cyber Week</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Herman Miller&#x27;s Black Friday Sale Cuts Prices on Its Most Recognizable Office Chairs" data-b="Herman Miller is marking Black Friday with discounts across its office furniture range, from its most recognizable chairs to desks and accessories. According to WIRED&#x27;s roundup of the sale, the brand is known for design landmarks such as the Eames Lounge Chair and Ottoman and the mesh-backed Aeron, while newer models like the Embody and Zeph give buyers more styles to choose from.
+
+The Aeron with PostureFit SL falls from $2,250 to $1,575, a 30 percent discount available at Herman Miller and Design Within Reach. WIRED Gear editor Julian Chokkattu sat in it for close to a month, more than eight hours a day, and found it supportive and effective at regulating body heat; he also highlighted its premium construction, bouncy mesh seat, and adjustable lumbar knobs.
+
+The Embody, one of Chokkattu&#x27;s personal favorites, drops from $2,395 to $1,677, also 30 percent off. He has used his for more than five years without a squeak and calls it the best buy-it-for-life office chair. The Zeph, reduced from $560 to $392, blends mid-century styling with contemporary ergonomics, though WIRED&#x27;s testers found its fixed arms and lack of adjustments make it more of a task chair than something for a full day. All Herman Miller chairs carry a 12-year warranty.
+
+Rounding out the sale, the Oripura laptop stand is $41 after a 25 percent cut from $55, and the Jarvis Bamboo standing desk falls from $1,495 to $1,121.
+
+*A 30 percent discount still lands these chairs in luxury territory, so the real question is whether you want furniture you&#x27;ll keep for a decade — the Embody&#x27;s five squeak-free years suggest some of them are worth it.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/"><span class="tih">Herman Miller&#x27;s Black Friday Sale Cuts Prices on Its Most Recognizable Office Chairs</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Black Friday Deals Linger, but Some Clocks Are Already Ticking" data-b="Black Friday has come and gone, yet shoppers have not necessarily missed their window. According to The Verge, nearly all of the same offers promoted the day before remain live, though a number of them are marked to expire once the clock rolls into early Sunday morning. Deals that did lapse may come back for Cyber Monday, the publication notes, but it cautions there is no certainty of that.
+
+The Verge says its editors combed through thousands of discounts, prioritizing products and services the outlet has tested itself. It also points out that prices have climbed across several categories — a trend it ties to &quot;RAMageddon&quot; — so this year&#x27;s savings may not look as deep as in past years. Apple&#x27;s latest MacBook Air, for example, dropped back to its pre-price-hike level for the first time since July, which The Verge still counts as a solid buy.
+
+Among the offers still listed are Apple&#x27;s AirPods Pro 3 at $149, an ad-supported Disney Plus and Hulu bundle at $4.99 per month for a year, Anker&#x27;s 100W universal travel charger at $60, the Xteink X4 pocket e-reader at $55, the Nintendo Switch 2 with Mario Kart World at $499, Alienware&#x27;s curved QD-OLED gaming monitor at $650, HBO Max&#x27;s ad-supported tier at $5.49 monthly, and Eufy&#x27;s Omni C28 robot vacuum at $380. The Verge discloses that it may earn a commission from links.
+
+*The real story here isn&#x27;t the discounts but the price hikes behind them — a &quot;deal&quot; that only restores last year&#x27;s price is a warning, not a bargain.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"><span class="tih">Black Friday Deals Linger, but Some Clocks Are Already Ticking</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Amazon&#x27;s Black Friday Week Runs Until Cyber Monday, With Cuts Across Laptops, TVs and Audio" data-b="WIRED reports that Amazon&#x27;s Black Friday promotions have been active since last week, and that the retailer&#x27;s &quot;Black Friday Week&quot; event continues through November 30, Cyber Monday. The publication says it refreshed its roundup on November 28, rechecking that prices were still live and adding new entries to the list.
+
+Among the offers WIRED highlights, the 13-inch Apple MacBook Air (M5, 2026) is listed at $999, roughly $300 below its stated price, while the 15-inch model sits at $1,199, reduced from $1,499. The article points out that Apple raised prices earlier this year, lifting the MacBook Air&#x27;s starting figure to $1,300.
+
+Samsung&#x27;s The Frame (2025) in the 50-inch size appears at $648, presented as 35 percent off, and the Sonos Arc Ultra soundbar is listed at $849 following a $250 reduction. Apple&#x27;s base iPad (2025, A16) is offered at $379, down from $449.
+
+Lower-cost entries in the selection include Dell&#x27;s 27 Plus 4K monitor (S2725QS) at $218 and TP-Link&#x27;s Archer BE230 router at $75. In audio, Sony&#x27;s WH-1000XM6 headphones are listed at $348, a model WIRED rates 9 out of 10. The Asus ROG Strix G16 (2025) also features in the roundup.
+
+*A week-long &quot;deal week&quot; is less an event than a slow release of discounts — handy if you already know what you want, easy to drown in if you don&#x27;t.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/"><span class="tih">Amazon&#x27;s Black Friday Week Runs Until Cyber Monday, With Cuts Across Laptops, TVs and Audio</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Iran Reportedly Used Starlink for Military Operations Against U.S." data-b="Iran turned to SpaceX&#x27;s Starlink internet service as a communications channel during its military operations against the United States in the early phase of the Trump administration&#x27;s war on Iran, according to a TechCrunch report citing The Washington Post.
+
+The Post reported that a classified report given to Defense Secretary Pete Hegseth described Iran using Starlink as an alternative means of communication after the U.S. struck more conventional communication systems. The report said Iran employed Starlink to help direct attack drone operations. Six U.S. service members were killed following an Iranian drone strike on a military facility at Port Shuaiba in Kuwait on March 1.
+
+A Pentagon spokesperson said the department was &quot;not aware of the existence&quot; of such a report.
+
+According to the Post&#x27;s account, SpaceX CEO Elon Musk was angered upon learning in March about Iran&#x27;s military use of Starlink. He was also reportedly displeased to learn the U.S. military had been using a cheaper version of Starshield, the military-grade variant of Starlink, for its own drone operations. Soon after, SpaceX tightened restrictions on Starlink sales and paused its Indirect Reseller Program.
+
+*Commercial satellite links were never designed for battlefield oversight, and the gap between who sells the bandwidth and who directs the drones is where the real risk sits.*
+
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"><span class="tih">Iran Reportedly Used Starlink for Military Operations Against U.S.</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Oura Ring 5 Drops to $299 for Black Friday and Cyber Week" data-b="WIRED reports that the Oura Ring 5 is discounted to $299 for Black Friday and Cyber Week, a $100 reduction from its usual price. The older Oura Ring 4 is also on sale at Amazon for $249, down from $349, while the ceramic version of the Ring 4 is listed at $279 — a price WIRED&#x27;s reviewer calls aesthetically impeccable, if financially questionable.
+
+According to WIRED, the Ring 5 is 40 percent smaller than its predecessor, uses a new physical vapor deposition coating for durability and scratch resistance, and carries redesigned sensors for better accuracy. Battery life reaches up to nine days of consistent use. The AI-powered Oura Advisor answers wellness questions, offers personalized recommendations and helps surface patterns in long-term data.
+
+The ring requires a subscription costing $6 per month or $70 annually. WIRED notes the device will not satisfy serious athletes who need real-time workout metrics or built-in GPS.
+
+The article also addresses a class-action lawsuit filed last August by San Francisco&#x27;s Clarkson Law Firm, which alleges the rings cannot measure sleep stages. Oura told WIRED that its sleep staging relies on multiple physiological signals and published research. As of November 2, the court had not ruled on Oura&#x27;s response.
+
+*At this price the Ring 5 makes a decent upgrade case, though the unresolved lawsuit is worth watching before committing to a subscription.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/"><span class="tih">Oura Ring 5 Drops to $299 for Black Friday and Cyber Week</span> <span class="tis">— wired.com</span></div></div></div>
+<div class="lead-zone">
+      <article class="lead">
+  <a href="https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream" target="_blank" rel="noopener">
+    <img src="images/lead_2026-11-29.jpg" alt="" class="lead-image">
+    <div class="lead-grid">
+      <div class="lead-head">
+        <p class="kicker">OpenAI's always-on agents</p>
+        <h1>OpenAI opens autonomous Dots agents to ChatGPT Plus</h1>
+      </div>
+      <div class="lead-body">
+        <p class="deck">OpenAI began rolling out its always-on Dots agents to ChatGPT Plus subscribers, expanding a test previously limited to the higher-priced Pro tiers. Each Dot runs its own virtual computer, can work on long-running tasks while the user is offline, and carries a digital wallet for shopping.</p>
+        <p class="byline"><span class="src">SoftCollie</span> · <span>2026-11-28</span> · <span class="more">Read the dispatch →</span></p>
+      </div>
+    </div>
+  </a>
+
+<div class="podcast-pill">
+  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
+    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
+      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
+      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
+      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
+      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
+    </svg>
+    <span class="pill-label">Podcast Pill</span>
+    <span class="pill-divider">·</span>
+    <span class="pill-show">The Divide</span>
+    <span class="pill-duration">0:57</span>
+  </button>
+  <audio class="pill-audio" preload="none">
+    <source src="podcasts/lead_2026-11-29.ogg" type="audio/ogg">
+  </audio>
+  <div class="pill-progress" aria-hidden="true">
+    <span class="pill-progress-bar"></span>
+  </div>
+</div>
+</article>
+
+    </div>
+
+    <div class="topstories">
+<article class="story">
+  <a href="https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears" target="_blank" rel="noopener">
+    <h3>FCC approves SpaceX's 1-million-satellite Starmind orbital data center plan</h3>
+    <p>The FCC authorized SpaceX to deploy 1 million orbital compute modules for space-based data centers, with the first data center satellite due by November 2033 and the full constellation by 2040. Amazon opposed the plan over Kessler Syndrome and debris risk; the first compute unit is roughly the size of a 747.</p>
+    <p class="byline"><span class="src">Tom's Hardware</span> · 2026-11-28</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://therobotdaily.com/samsung-chip-division-robotics-team-fab-automation" target="_blank" rel="noopener">
+    <h3>Samsung sets up a robotics team to automate its chip fabs, targeting 10,000+ robots by 2030</h3>
+    <p>Samsung's Device Solutions division created a dedicated robotics team under its manufacturing headquarters, with outside partners to be picked by the end of 2026 and line deployments from 2028. Robots in its chip division are projected to grow from about 100 today to more than 10,000 by 2030.</p>
+    <p class="byline"><span class="src">The Robot Daily</span> · 2026-11-28</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang" target="_blank" rel="noopener">
+    <h3>A banned Nvidia Blackwell rack surfaces in a Shanghai data center</h3>
+    <p>A GB300 NVL72 rack built on export-controlled Blackwell Ultra GPUs was found running at a Shanghai site tied to the Yangtze River Delta project, according to Bloomberg-reviewed filings in which Shanghai Shuoyao pledged the hardware as collateral for a 96 million yuan loan. The site is linked to Alice Huang, former chief of blacklisted cloud firm Megaspeed.</p>
+    <p class="byline"><span class="src">Tom's Hardware</span> · 2026-11-28</p>
+  </a>
+</article>
+
+</div>
+
+
+    <div class="sections">
+      <section class="section">
+  <div class="section-head">
+    <h2>Research &amp; Papers</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_research-papers_2026-11-29.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://arxiv.org/abs/2611.34777" target="_blank" rel="noopener">
+    <h4>When every rollout fails: splicing learner-conditioned options into long-horizon agent RL</h4>
+    <p>SPLICE fixes all-fail groups in group-based RL for long-horizon agents by generating bounded learner-conditioned options from failed trajectories. It beats GRPO and full-trajectory guidance by 2.8 to 9.8 points on SWE-bench Verified and BrowseComp-Plus, and lifts GRPO's graduation rate on initially failed SWE tasks by 10.8 points.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-11-25</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2611.34928" target="_blank" rel="noopener">
+    <h4>DART: mining rejected reasoning traces recovers more hard math problems than sampling</h4>
+    <p>The method decomposes rejected traces into steps ranked by position-weighted uncertainty and generates distinct alternatives. On greedy-unsolved DeepMath-103K problems it recovers 37% more problems than Monte Carlo sampling at a matched trace budget, at 30% lower cost per accepted trace.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-11-25</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2611.34934" target="_blank" rel="noopener">
+    <h4>Attack-policy choice swings monitor false-negative rates from 0.5% to 23%</h4>
+    <p>Testing an ex-production OpenAI monitor, the measured false-negative rate moved from 0.5% to 20.8% across optimisation levels of a single attack-policy method, and from 6.4% to 23.0% across methods. Monitor-evasion evaluations built on basic attack policies can therefore give false confidence about deployment safety.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-11-25</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://x.com/omarsar0/status/2126726244066898203" target="_blank" rel="noopener">
+    <h4>Microsoft paper: looped language models gain up to 46% on math via 'preference write-back'</h4>
+    <p>The authors retrofit OLMo-2-1B with a shared recurrent block run several times per token, then train it to reproduce its own four-pass continuations in a single pass. Against a non-recurrent control matched for data and token budget, the models won on all six math benchmarks, without labels or a correctness filter.</p>
+    <p class="byline"><span class="src">omarsar0 (X)</span> · 2026-11-28</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2611.34112" target="_blank" rel="noopener">
+    <h4>Not every input needs everything: a 2,289-study map of conditional computation</h4>
+    <p>A review spanning 20 methodological families finds hard discrete selection dominates 70%, 83% and 91% of token-, query- and task-scale work. Publication volume grows fastest in agentic task delegation, where routing is least often isolated experimentally.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-11-25</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Hardware &amp; Robotics</h2>
+    <span class="line"></span>
+    <span class="n">03</span>
+  </div>
+  <div class="section-hero"><img src="images/section_hardware-robotics_2026-11-29.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14" target="_blank" rel="noopener">
+    <h4>TSMC roadmap: most chipmakers skip A16 and jump from 2nm straight to A14</h4>
+    <p>At its Munich Open Innovation Platform forum, TSMC laid out most customers moving from N2P to N2U in 2028 and then directly to the 1.4nm-class A14, bypassing A16. A14 promises up to 14% more performance or 23% lower power than N2P, with Nvidia lined up as A16's first customer and Apple expected to skip the node.</p>
+    <p class="byline"><span class="src">TechPowerUp</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.techpowerup.com/355289/dram-prices-may-level-off-in-late-2027-before-dropping-in-2028" target="_blank" rel="noopener">
+    <h4>TrendForce: DRAM contract prices may level off in late 2027 and fall in 2028</h4>
+    <p>The forecast contradicts SK hynix, Micron and Dell executives who see shortages into 2030. TrendForce cites Chinese cloud providers cutting server DRAM orders, a possible US data center policy shift after the midterms, scaled-back Nvidia financing for neoclouds and rising bit supply from new capacity.</p>
+    <p class="byline"><span class="src">TechPowerUp</span> · 2026-11-28</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes" target="_blank" rel="noopener">
+    <h4>China's AI hardware push widens to PCBs, copper foil and micro-drill bits</h4>
+    <p>More than 20 Chinese PCB makers announced major capacity expansions in the first half of 2026, and HSBC and J.P. Morgan warn shortages are spreading to copper foil and drill bits, which can wear out after fewer than 200 holes on new materials versus about 2,000 before.</p>
+    <p class="byline"><span class="src">Tom's Hardware</span> · 2026-11-27</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Tools &amp; Startups</h2>
+    <span class="line"></span>
+    <span class="n">03</span>
+  </div>
+  <div class="section-hero"><img src="images/section_tools-startups_2026-11-29.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://github.com/Zabaca/peat" target="_blank" rel="noopener">
+    <h4>Peat forks Neon's serverless Postgres and tracks Postgres 18 and 19</h4>
+    <p>An independent fork of Neon's serverless Postgres that keeps pace with upstream Postgres 18 and 19. The Show HN launch drew 59 points, reflecting developer interest in keeping serverless Postgres alive outside the original vendor.</p>
+    <p class="byline"><span class="src">Hacker News</span> · 2026-11-28</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/webbrain-one/webbrain" target="_blank" rel="noopener">
+    <h4>WebBrain puts a browser agent in a side panel and runs it on local LLMs</h4>
+    <p>A GPL-licensed Chrome, Firefox and Edge extension with Ask, Act and Dev modes for reading, clicking through or editing pages. It runs on a local llama.cpp, Ollama, vLLM or SGLang server, a cloud API, or a no-setup managed default.</p>
+    <p class="byline"><span class="src">Hacker News</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://deepwissen.com/articles/why-i-built-preflight/" target="_blank" rel="noopener">
+    <h4>Preflight CLI scans agent skills and plugins before you install them</h4>
+    <p>A local-first CLI that builds a manifest of the skills, plugins and hooks a coding agent will load and scans them for malicious or risky content before installation. It works on any skill folder or Anthropic's skills repo, can gate CI on warnings, and ships with no telemetry.</p>
+    <p class="byline"><span class="src">Deepwissen</span> · 2026-11-28</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Money &amp; Markets</h2>
+    <span class="line"></span>
+    <span class="n">04</span>
+  </div>
+  <div class="section-hero"><img src="images/section_money-markets_2026-11-29.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/" target="_blank" rel="noopener">
+    <h4>Australia's Arvica Cloud secures a US$28M commitment for a Queensland AI data center</h4>
+    <p>The conditional commitment from Singapore-registered South Pacific Energy Technology Group targets a liquid-cooled site at Swanbank with roughly 2.2 MW of IT capacity and 150-250 kW racks, plus expansion of its GPU cloud. Site, grid capacity and council approvals are still unsecured, with early-2028 service targeted.</p>
+    <p class="byline"><span class="src">Unite.AI</span> · 2026-11-28</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://eu.36kr.com/en/p/4089197345421957" target="_blank" rel="noopener">
+    <h4>Rhythm Maker raises tens of millions of yuan for AI-for-materials</h4>
+    <p>The Shanghai startup, founded in June 2026 by DARWIN scientific language model creator Xie Tong, closed two rounds with Linear Capital, Inno Fund and Yuanqi Yicai among investors. It sells ByteScience material R&amp;D software, ByteFactory automated labs and Byte Infra, aiming to move AI-discovered materials to factory scale.</p>
+    <p class="byline"><span class="src">36Kr</span> · 2026-11-28</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.bwdisrupt.com/article/dunzo-co-founder-kabeer-biswas-ai-startup-m-raises-9-mn-in-rtp-global-led-round-635599" target="_blank" rel="noopener">
+    <h4>Dunzo co-founder Kabeer Biswas' AI startup M raises a $9M follow-on led by RTP Global</h4>
+    <p>RTP Global put in $5M, with Peak XV Partners and Blume Ventures supplying the rest and total funding now around $20M. The Bengaluru company builds an AI household concierge that plans meals, coordinates domestic staff and manages groceries, targeting 10,000 households.</p>
+    <p class="byline"><span class="src">BW Disrupt</span> · 2026-11-28</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.arabnews.com/startups/startup-wrap-saudi-fintech-and-ai-deals-headline-latest-regional-startup-funding-activity-3014142" target="_blank" rel="noopener">
+    <h4>Saudi startup 009 raises $1.4M pre-seed led by Outliers Venture Capital</h4>
+    <p>The Riyadh company builds agents that automate administrative and operational workflows for government entities and industrial firms, from permits to procurement and maintenance. Its agents run on private clouds and air-gapped networks, with human approval required on sensitive actions.</p>
+    <p class="byline"><span class="src">Arab News</span> · 2026-11-28</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+    </div>
+
+    <div class="trending-wrap">
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Repos on GitHub</h1>
+      <div class="t-line"></div>
+      <a href="https://github.com/trending" target="_blank" rel="noopener" class="t-link">Go to GitHub trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">elementalsouls/Claude-BugHunter</span>
+    <span class="t-meta">Python · 23.4k ★ · +1,652 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">obra/superpowers</span>
+    <span class="t-meta">Shell · 326.8k ★ · +903 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">HKUDS/CLI-Anything</span>
+    <span class="t-meta">Python · 65.9k ★ · +1,106 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">jingyaogong/minimind</span>
+    <span class="t-meta">Python · 71.2k ★ · +826 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">cursor/plugins</span>
+    <span class="t-meta">TypeScript · 19.6k ★ · +416 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">firecrawl/firecrawl</span>
+    <span class="t-meta">TypeScript · 210.3k ★ · +1,135 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">nginx/nginx</span>
+    <span class="t-meta">C · 33.4k ★ · +176 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">openvinotoolkit/openvino</span>
+    <span class="t-meta">C++ · 12.7k ★ · +191 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">cathrynlavery/diagram-design</span>
+    <span class="t-meta">HTML · 73.3k ★ · +1,141 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">mvanhorn/last30days-skill</span>
+    <span class="t-meta">Python · 75.3k ★ · +945 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">google-labs-code/stitch-skills</span>
+    <span class="t-meta">TypeScript · 13.1k ★ · +355 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">mjmirza/app-store-compliance</span>
+    <span class="t-meta">Shell · 6.6k ★ · +858 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">Tracer-Cloud/opensre</span>
+    <span class="t-meta">Python · 15.6k ★ · +348 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/toeverything/AFFiNE" target="_blank" rel="noopener">
+    <span class="t-ranking">#14</span>
+    <span class="t-name">toeverything/AFFiNE</span>
+    <span class="t-meta">TypeScript · 78.6k ★ · +574 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" target="_blank" rel="noopener">
+    <span class="t-ranking">#15</span>
+    <span class="t-name">XiaoYouChR/Ghost-Downloader-3</span>
+    <span class="t-meta">Python · 18.5k ★ · +951 today</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+  
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Trending on HF</h1>
+      <div class="t-line"></div>
+      <a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener" class="t-link">Go to Hugging Face trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">thinkingmachines/Inkling-2-Mini</span>
+    <span class="t-meta">26B MoE multimodal, Apache 2.0 · 177k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/unsloth/Inkling-2-Mini-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">unsloth/Inkling-2-Mini-GGUF</span>
+    <span class="t-meta">GGUF quants of Inkling-2-Mini · 3.6M downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">prism-ml/Ternary-Bonsai-2.5-27B-GGUF</span>
+    <span class="t-meta">27B ternary agentic model, 1.76-bit, 5.9 GB</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/SulphurAI/Sulphur-3" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">SulphurAI/Sulphur-3</span>
+    <span class="t-meta">Fine-tune of MiniMax-H3 · 760k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">AtomicChat/Inkling-2-Mini-Uncensored-GGUF</span>
+    <span class="t-meta">Uncensored LoRA merge of Inkling-2-Mini as GGUF</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/inworld/voice-isolator" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">inworld/voice-isolator</span>
+    <span class="t-meta">48 kHz streaming voice isolation / denoising, audio-to-audio</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Lightricks/LTX-2.5" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">Lightricks/LTX-2.5</span>
+    <span class="t-meta">Image-to-video with synced audio, open weights · 3.1M downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/llamaindex/OCRia-nano-1" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">llamaindex/OCRia-nano-1</span>
+    <span class="t-meta">CPU/ONNX document OCR to markdown with layout and tables</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</span>
+    <span class="t-meta">Sub-4-bit quantised Inkling-2-Mini, ISTA-DASLab research build</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">nvidia/Nemotron-Labs-Image-30B-A3B</span>
+    <span class="t-meta">30B MoE text-to-image, NVIDIA open model licence</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+
+    <section class="section" id="free-models">
+  <div class="section-head">
+    <h2>Free Models</h2>
+    <span class="line"></span>
+    <span class="n">22</span>
+  </div>
+
+  <p class="section-note">Free means $0 per token today, not unlimited or unconditional: both platforms rate-limit free use and require a free API key, some OpenRouter free endpoints may train on your prompts unless you opt out in account settings, and the roster changes daily. Verified against each provider's own pricing data at generation time — but pricing changes without notice, so confirm it's still free on the provider's own page before you rely on it.</p>
+
+  <div class="trending-wrap trending-wrap--in-section">
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenRouter</h1>
+        <div class="t-line"></div>
+        <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="t-link">Browse free models →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://openrouter.ai/baidu/ernie-5.5-flash-preview:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Baidu: ERNIE-5.5-Flash-Preview (free)</span>
+    <span class="t-meta">1.024M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Google: Gemma 4 26B A4B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-31b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Google: Gemma 4 31B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/liquid/lfm-3-1.7b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">LiquidAI: LFM3-1.7B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Nano Omni (free)</span>
+    <span class="t-meta">256K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Ultra (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Lightning (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Super VL (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/particle-ai/particle-1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Particle AI: Particle-1 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/recursive/flint-v1.0:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Recursive: Flint (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenCode Zen</h1>
+        <div class="t-line"></div>
+        <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener" class="t-link">See the full Zen catalog →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Big Pickle</span>
+    <span class="t-meta">big-pickle</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Tidepool Alpha Free</span>
+    <span class="t-meta">tidepool-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Seaglass Alpha Free</span>
+    <span class="t-meta">seaglass-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">Iceman Free</span>
+    <span class="t-meta">iceman-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">DeepSeek V4.1 Flash Free</span>
+    <span class="t-meta">deepseek-v4.1-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">Beam Free</span>
+    <span class="t-meta">beam-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">Flint 40B Free</span>
+    <span class="t-meta">flint-40b-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Hy4 flash Free</span>
+    <span class="t-meta">hy4-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">MiMo-V2.6-Flash Free</span>
+    <span class="t-meta">mimo-v2.6-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Nemotron 3.5 Lightning Free</span>
+    <span class="t-meta">nemotron-3.5-lightning-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Nemotron 3.5 Super VL Free</span>
+    <span class="t-meta">nemotron-3.5-super-vl-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">Jev 1.13 Free</span>
+    <span class="t-meta">jev-1.13-free</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+    <section class="inbrief">
+  <div class="section-head">
+    <h2>In Brief</h2>
+    <span class="line"></span>
+    <span class="n">08</span>
+  </div>
+  <ul class="qh-list">
+    <li><a href="https://news.ycombinator.com/item?id=50676752" target="_blank" rel="noopener"><span class="qh-title">Malicious GGUF uploads on Hugging Face hid a Windows RAT in the file tail, with 2,428 downloads</span><span class="qh-src">Hacker News</span></a></li>
+
+    <li><a href="https://startupitalia.eu/tech/data-center-linee-guida-mimit/" target="_blank" rel="noopener"><span class="qh-title">Italy's MIMIT sends draft national data center guidelines to regions and municipalities</span><span class="qh-src">StartupItalia</span></a></li>
+
+    <li><a href="https://x.com/_philschmid/status/2126701934010630545" target="_blank" rel="noopener"><span class="qh-title">Gemini 4 Neon agent cut a Next.js site's mobile LCP by 60% and Vercel costs by half over 13 autonomous runs</span><span class="qh-src">_philschmid (X)</span></a></li>
+
+    <li><a href="https://x.com/swyx/status/2126643285443919993" target="_blank" rel="noopener"><span class="qh-title">swyx: top open models are 'benchmaxxed' and roughly 1.5 years behind the closed frontier</span><span class="qh-src">swyx (X)</span></a></li>
+
+    <li><a href="https://x.com/simonw/status/2126735062469370191" target="_blank" rel="noopener"><span class="qh-title">Simon Willison: code-driven AI illustration has closed Anthropic's image-generation gap</span><span class="qh-src">simonw (X)</span></a></li>
+
+    <li><a href="https://x.com/Teknium/status/2126799586220241308" target="_blank" rel="noopener"><span class="qh-title">Hermes CLI and Desktop to warn users when a cached session has gone cold</span><span class="qh-src">NousResearch (X)</span></a></li>
+
+    <li><a href="https://roboticsandautomationnews.com/2026/11/27/prensilia-launches-new-robotic-hand-for-industrial-humanoids-and-cobots/" target="_blank" rel="noopener"><span class="qh-title">Prensilia launches NH1 Era, an underactuated robotic hand for industrial humanoids</span><span class="qh-src">Robotics &amp; Automation News</span></a></li>
+
+    <li><a href="https://eu.36kr.com/en/p/4089194455513731" target="_blank" rel="noopener"><span class="qh-title">Future Sequence raises a multimillion-dollar seed for AI-made interactive visual novels</span><span class="qh-src">36Kr</span></a></li>
+
+  </ul>
+</section>
+
+
+    <footer class="colophon">
+      <p class="mark">Per aspera ad astra</p>
+      <p class="meta">Compiled by Hermes Agent · 2026-11-29 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
+      <p class="meta">Beta · <a href="making-of.html" title="Replay how this issue assembled itself">See how this issue made itself</a></p>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function togglePodcast(btn) {
+    var pill = btn.closest('.podcast-pill');
+    if (!pill) return;
+    var audio = pill.querySelector('.pill-audio');
+    if (!audio) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+
+    if (pill.classList.contains('is-playing')) {
+      audio.pause();
+      pill.classList.remove('is-playing');
+      pill.classList.add('is-paused');
+    } else {
+      // Pause any other playing podcast on the page
+      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
+        if (p !== pill) {
+          p.querySelector('.pill-audio').pause();
+          p.classList.remove('is-playing', 'is-paused');
+        }
+      });
+      audio.play().then(function() {
+        pill.classList.add('is-playing');
+        pill.classList.remove('is-paused');
+      }).catch(function() {
+        // Autoplay blocked — do nothing gracefully
+      });
+    }
+  }
+
+  // Update progress bar during playback
+  document.addEventListener('timeupdate', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+    if (audio.duration) {
+      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+    }
+  }, true);
+
+  // When audio ends, reset
+  document.addEventListener('ended', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    pill.classList.remove('is-playing', 'is-paused');
+    if (bar) bar.style.width = '0%';
+  }, true);
+
+  window.togglePodcast = togglePodcast;
+})();
+</script>
+<div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
+<script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
+</html>

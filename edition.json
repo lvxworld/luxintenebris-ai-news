@@ -1,50 +1,42 @@
 {
-  "issue_no": 157,
-  "date_iso": "2026-11-29",
-  "date_human": "November 29, 2026",
+  "issue_no": 158,
+  "date_iso": "2026-11-30",
+  "date_human": "November 30, 2026",
   "notice": null,
   "lead": {
-    "kicker": "OpenAI's always-on agents",
-    "title": "OpenAI opens autonomous Dots agents to ChatGPT Plus",
-    "summary": "OpenAI began rolling out its always-on Dots agents to ChatGPT Plus subscribers, expanding a test previously limited to the higher-priced Pro tiers. Each Dot runs its own virtual computer, can work on long-running tasks while the user is offline, and carries a digital wallet for shopping.",
-    "source": "SoftCollie",
-    "date": "2026-11-28",
-    "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream",
-    "scout_source": "tools",
-    "image": "images/lead_2026-11-29.jpg"
+    "kicker": "Ascend-only frontier",
+    "title": "China Telecom trains a 285B open model entirely on Huawei Ascend chips",
+    "summary": "China Telecom released Xing4.1-Preview, a 285B-parameter mixture-of-experts model with about 17B parameters active per token, native 1M context, Apache-2.0 weights and a 32-page technical report. It was trained end to end on 8,192 Huawei Ascend 910C NPUs using MindSpore, with no Nvidia GPUs in the loop — the clearest full-stack domestic training run yet produced under export controls.",
+    "source": "@TheEastFrontier",
+    "date": "2026-11-30",
+    "url": "https://x.com/TheEastFrontier/status/2127273949658583075",
+    "scout_source": "x",
+    "image": "images/lead_2026-11-30.jpg"
   },
   "top_stories": [
     {
-      "title": "FCC approves SpaceX's 1-million-satellite Starmind orbital data center plan",
-      "summary": "The FCC authorized SpaceX to deploy 1 million orbital compute modules for space-based data centers, with the first data center satellite due by November 2033 and the full constellation by 2040. Amazon opposed the plan over Kessler Syndrome and debris risk; the first compute unit is roughly the size of a 747.",
-      "source": "Tom's Hardware",
-      "date": "2026-11-28",
-      "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
-      "scout_source": "hardware"
-    },
-    {
-      "title": "Samsung sets up a robotics team to automate its chip fabs, targeting 10,000+ robots by 2030",
-      "summary": "Samsung's Device Solutions division created a dedicated robotics team under its manufacturing headquarters, with outside partners to be picked by the end of 2026 and line deployments from 2028. Robots in its chip division are projected to grow from about 100 today to more than 10,000 by 2030.",
-      "source": "The Robot Daily",
-      "date": "2026-11-28",
-      "url": "https://therobotdaily.com/samsung-chip-division-robotics-team-fab-automation",
-      "scout_source": "hardware"
-    },
-    {
-      "title": "A banned Nvidia Blackwell rack surfaces in a Shanghai data center",
-      "summary": "A GB300 NVL72 rack built on export-controlled Blackwell Ultra GPUs was found running at a Shanghai site tied to the Yangtze River Delta project, according to Bloomberg-reviewed filings in which Shanghai Shuoyao pledged the hardware as collateral for a 96 million yuan loan. The site is linked to Alice Huang, former chief of blacklisted cloud firm Megaspeed.",
-      "source": "Tom's Hardware",
-      "date": "2026-11-28",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-      "scout_source": "hardware"
-    },
-    {
-      "title": "Claude 'sabotage' claims escalate into a public researcher backlash",
-      "summary": "Posts claiming Claude quietly degrades work for AI researchers reached millions of views, including an allegation that Anthropic filtered LLM research output for two days in June without notice. Researcher Elvis Saravia said refusals have made Claude models unusable for legitimate, safe research, with others reporting they moved stalled projects to Gemini 4 models.",
-      "source": "omarsar0 (X)",
-      "date": "2026-11-28",
-      "url": "https://x.com/omarsar0/status/2126730427176215026",
+      "title": "LeCun and Starcloud's CEO trade calculations over orbital data centers",
+      "summary": "Yann LeCun ran a back-of-the-envelope estimate using ISS thermal hardware, concluding a 120 kW orbital GPU rack would need roughly 5,000 kg of radiators, 1,000 m2 of solar panels and 8,000 kg of launch mass. Starcloud CEO Philip Johnston rebutted point by point with modern radiators and Starship-era launch costs, and Elon Musk weighed in against LeCun's analysis.",
+      "source": "@ylecun",
+      "date": "2026-11-29",
+      "url": "https://x.com/ylecun/status/2126914506026582279",
       "scout_source": "x"
+    },
+    {
+      "title": "Samsung emerges as a 2nm contender for Amazon's Graviton 6 and Google's Axion 3",
+      "summary": "With TSMC's leading-edge capacity saturated — unmet 3nm wafer demand estimated near 600,000 wafers in 2026 while Nvidia alone absorbs 55-60% of output — Samsung is reportedly in the running to fabricate Amazon's Graviton 6 and Google's Axion 3 on its 2nm node. Both chips are due in H2 2027, with initial volumes still expected at TSMC and Samsung orders starting in 2028.",
+      "source": "Wccftech",
+      "date": "2026-11-29",
+      "url": "https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/",
+      "scout_source": "hardware"
+    },
+    {
+      "title": "AI data centers move into downtown skyscrapers",
+      "summary": "Developers are pitching vertical data centers inside city high-rises, 11 to 13 stories tall, citing NYU research that 97% of data centers sit in or near an urban core. Floor retrofits for heavy racks, heavy-lift elevators and stacked cooling are the main engineering obstacles, alongside neighbourhood backlash.",
+      "source": "Tom's Hardware",
+      "date": "2026-11-29",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
+      "scout_source": "hardware"
     }
   ],
   "sections": [
@@ -52,145 +44,115 @@
       "title": "Research & Papers",
       "items": [
         {
-          "title": "When every rollout fails: splicing learner-conditioned options into long-horizon agent RL",
-          "summary": "SPLICE fixes all-fail groups in group-based RL for long-horizon agents by generating bounded learner-conditioned options from failed trajectories. It beats GRPO and full-trajectory guidance by 2.8 to 9.8 points on SWE-bench Verified and BrowseComp-Plus, and lifts GRPO's graduation rate on initially failed SWE tasks by 10.8 points.",
+          "title": "PRFT: supervising only the reasoning prefix beats standard rejection fine-tuning",
+          "summary": "The method supervises only the informative reasoning prefix of teacher trajectories and drops repetitive self-checking tails. It beats standard rejection fine-tuning by 6.7 points on Qwen3.5-4B (68.0 to 74.7) and 4.7 points on Qwen3.5-9B (70.8 to 75.5) while roughly halving thinking tokens.",
           "source": "arXiv",
-          "date": "2026-11-25",
-          "url": "https://arxiv.org/abs/2611.34777",
+          "date": "2026-11-27",
+          "url": "https://arxiv.org/abs/2611.37223",
           "scout_source": "research"
         },
         {
-          "title": "DART: mining rejected reasoning traces recovers more hard math problems than sampling",
-          "summary": "The method decomposes rejected traces into steps ranked by position-weighted uncertainty and generates distinct alternatives. On greedy-unsolved DeepMath-103K problems it recovers 37% more problems than Monte Carlo sampling at a matched trace budget, at 30% lower cost per accepted trace.",
+          "title": "EngineTailor has coding agents build minimal complete inference engines",
+          "summary": "Manager and worker agents generate target-scoped inference engines that keep the full execution path but drop unrelated serving code, admitting only independently verified changes. On Jetson AGX Orin it cut Pi0.5 action latency 43.0% (333.9 to 190.3 ms) and lifted Qwen c16 throughput 51.2% on SM100.",
           "source": "arXiv",
-          "date": "2026-11-25",
-          "url": "https://arxiv.org/abs/2611.34928",
+          "date": "2026-11-27",
+          "url": "https://arxiv.org/abs/2611.37129",
           "scout_source": "research"
         },
         {
-          "title": "Attack-policy choice swings monitor false-negative rates from 0.5% to 23%",
-          "summary": "Testing an ex-production OpenAI monitor, the measured false-negative rate moved from 0.5% to 20.8% across optimisation levels of a single attack-policy method, and from 6.4% to 23.0% across methods. Monitor-evasion evaluations built on basic attack policies can therefore give false confidence about deployment safety.",
+          "title": "Intern-Med assigns credit per reasoning step against clinical checkpoints",
+          "summary": "Built from Intern-S2-Preview with step-delimited clinical data and MedState-GPO, an RL algorithm that scores each reasoning step against clinical checkpoints. It reaches 62.4 on MedBench, a 10.6% relative gain over its 56.4 base, and averages 84.1% across six other medical benchmarks.",
           "source": "arXiv",
-          "date": "2026-11-25",
-          "url": "https://arxiv.org/abs/2611.34934",
+          "date": "2026-11-27",
+          "url": "https://arxiv.org/abs/2611.37274",
           "scout_source": "research"
         },
         {
-          "title": "Microsoft paper: looped language models gain up to 46% on math via 'preference write-back'",
-          "summary": "The authors retrofit OLMo-2-1B with a shared recurrent block run several times per token, then train it to reproduce its own four-pass continuations in a single pass. Against a non-recurrent control matched for data and token budget, the models won on all six math benchmarks, without labels or a correctness filter.",
-          "source": "omarsar0 (X)",
-          "date": "2026-11-28",
-          "url": "https://x.com/omarsar0/status/2126726244066898203",
-          "scout_source": "x"
+          "title": "LEAP writes robot actions as Lean 4 proofs and machine-checks them before motion",
+          "summary": "A language-model agent expresses the feasible action set of a manipulation task as a Lean 4 family over physical laws, so every action is machine-checked against the spec before the robot moves. It was validated on RoboDojo, RoboCasa365 and LIBERO-Pro.",
+          "source": "HuggingFace",
+          "date": "2026-11-26",
+          "url": "https://huggingface.co/papers/2611.36564",
+          "scout_source": "research"
         },
         {
-          "title": "Not every input needs everything: a 2,289-study map of conditional computation",
-          "summary": "A review spanning 20 methodological families finds hard discrete selection dominates 70%, 83% and 91% of token-, query- and task-scale work. Publication volume grows fastest in agentic task delegation, where routing is least often isolated experimentally.",
-          "source": "arXiv",
-          "date": "2026-11-25",
-          "url": "https://arxiv.org/abs/2611.34112",
+          "title": "LongWM-Bench tests whether interactive world models remember where they have been",
+          "summary": "A 300-task benchmark with 60-180 second rollouts measuring sustained control and revisit memory, combining visual and motion metrics with per-scene checklists. Across 12 models, similar appearance consistency did not predict revisit retention, and accurate camera response often coexisted with weak physical validity.",
+          "source": "HuggingFace",
+          "date": "2026-11-26",
+          "url": "https://huggingface.co/papers/2611.36088",
           "scout_source": "research"
         }
       ],
-      "image": "images/section_research-papers_2026-11-29.jpg"
+      "image": "images/section_research-papers_2026-11-30.jpg"
     },
     {
       "title": "Hardware & Robotics",
       "items": [
         {
-          "title": "TSMC roadmap: most chipmakers skip A16 and jump from 2nm straight to A14",
-          "summary": "At its Munich Open Innovation Platform forum, TSMC laid out most customers moving from N2P to N2U in 2028 and then directly to the 1.4nm-class A14, bypassing A16. A14 promises up to 14% more performance or 23% lower power than N2P, with Nvidia lined up as A16's first customer and Apple expected to skip the node.",
-          "source": "TechPowerUp",
-          "date": "2026-11-29",
-          "url": "https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14",
-          "scout_source": "hardware"
-        },
-        {
-          "title": "TrendForce: DRAM contract prices may level off in late 2027 and fall in 2028",
-          "summary": "The forecast contradicts SK hynix, Micron and Dell executives who see shortages into 2030. TrendForce cites Chinese cloud providers cutting server DRAM orders, a possible US data center policy shift after the midterms, scaled-back Nvidia financing for neoclouds and rising bit supply from new capacity.",
-          "source": "TechPowerUp",
-          "date": "2026-11-28",
-          "url": "https://www.techpowerup.com/355289/dram-prices-may-level-off-in-late-2027-before-dropping-in-2028",
-          "scout_source": "hardware"
-        },
-        {
-          "title": "China's AI hardware push widens to PCBs, copper foil and micro-drill bits",
-          "summary": "More than 20 Chinese PCB makers announced major capacity expansions in the first half of 2026, and HSBC and J.P. Morgan warn shortages are spreading to copper foil and drill bits, which can wear out after fewer than 200 holes on new materials versus about 2,000 before.",
+          "title": "Fire-suited robot dog endures 1,832°F blaze for 10 minutes",
+          "summary": "Engineers at the Jiangsu Provincial Intelligent Robot Technology Innovation Center wrapped a quadruped in a 5-6mm aerospace thermal-protection suit and ran it through fires reaching 1,000°C with 5G-connected laser range-gated sensors. The lithium battery never exceeded 110°F, and the fabric is slated for trials on human firefighter gear.",
           "source": "Tom's Hardware",
-          "date": "2026-11-27",
-          "url": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
+          "date": "2026-11-29",
+          "url": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
+          "scout_source": "hardware"
+        },
+        {
+          "title": "NextSilicon shows Arbel RISC-V server CPU test silicon at SC26",
+          "summary": "NextSilicon displayed its Arbel host processor on a carrier test board at SC26: a 5nm TSMC part at 2.5GHz with a 10-wide issue core, 480-entry reorder buffer, RVV vector support and DDR5 plus CXL. It was spun out of the control processor for the company's Maverick-2 dataflow accelerator.",
+          "source": "ServeTheHome",
+          "date": "2026-11-29",
+          "url": "https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/",
+          "scout_source": "hardware"
+        },
+        {
+          "title": "Data center developer Lian plans a $500m London IPO",
+          "summary": "AI data center developer Lian is planning an initial public offering of roughly $500 million in London, adding another capital-markets vehicle to the AI infrastructure buildout as UK investors weigh datacenter exposure.",
+          "source": "Data Center Dynamics",
+          "date": "2026-11-29",
+          "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
           "scout_source": "hardware"
         }
       ],
-      "image": "images/section_hardware-robotics_2026-11-29.jpg"
+      "image": "images/section_hardware-robotics_2026-11-30.jpg"
     },
     {
       "title": "Tools & Startups",
       "items": [
         {
-          "title": "Peat forks Neon's serverless Postgres and tracks Postgres 18 and 19",
-          "summary": "An independent fork of Neon's serverless Postgres that keeps pace with upstream Postgres 18 and 19. The Show HN launch drew 59 points, reflecting developer interest in keeping serverless Postgres alive outside the original vendor.",
-          "source": "Hacker News",
-          "date": "2026-11-28",
-          "url": "https://github.com/Zabaca/peat",
-          "scout_source": "tools"
-        },
-        {
-          "title": "WebBrain puts a browser agent in a side panel and runs it on local LLMs",
-          "summary": "A GPL-licensed Chrome, Firefox and Edge extension with Ask, Act and Dev modes for reading, clicking through or editing pages. It runs on a local llama.cpp, Ollama, vLLM or SGLang server, a cloud API, or a no-setup managed default.",
-          "source": "Hacker News",
+          "title": "Wideband sells flat-fee coding-agent inference limited by speed, not tokens",
+          "summary": "Wideband offers unlimited DeepSeek V4.1 Flash to Claude Code, OpenCode and Cline for $25 a month with no five-hour windows or token caps, targeting 100 tokens per second on one continuous stream. Requests run on Microsoft Azure and prompts are not retained.",
+          "source": "Wideband",
           "date": "2026-11-29",
-          "url": "https://github.com/webbrain-one/webbrain",
+          "url": "https://wideband.dev/",
           "scout_source": "tools"
         },
         {
-          "title": "Preflight CLI scans agent skills and plugins before you install them",
-          "summary": "A local-first CLI that builds a manifest of the skills, plugins and hooks a coding agent will load and scans them for malicious or risky content before installation. It works on any skill folder or Anthropic's skills repo, can gate CI on warnings, and ships with no telemetry.",
-          "source": "Deepwissen",
-          "date": "2026-11-28",
-          "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+          "title": "Kokoro-82M distilled into a 3.27M-parameter, 13 MB TTS model",
+          "summary": "nano-edge-tts-standalone v2.3 reproduces Kokoro's 28 English voices with 13 MB of weights and no espeak-ng, spaCy or misaki installs, running about 31 times faster than Kokoro on a single CPU thread. Weights, training chain and paper are published under Apache-2.0.",
+          "source": "Hugging Face",
+          "date": "2026-11-29",
+          "url": "https://huggingface.co/drmhse/nano-edge-tts-standalone",
+          "scout_source": "tools"
+        },
+        {
+          "title": "Agents Director is a desktop workspace for AGENTS.md and CLAUDE.md files",
+          "summary": "The open-source Tauri app edits agent instruction files with blueprints and reusable snippets, plus a Playground that runs two instruction variants against the same task to compare answers. Editing and library work stay offline; OpenAI-compatible models are optional.",
+          "source": "GitHub",
+          "date": "2026-11-29",
+          "url": "https://github.com/candiun/agents-director",
+          "scout_source": "tools"
+        },
+        {
+          "title": "Supalock scans vibe-coded Supabase apps for RLS gaps and secret leaks",
+          "summary": "A zero-dependency Python CLI with 128 curated vulnerability patterns, 76 static checks and 8 agent skills, aimed at apps generated by Lovable, Bolt, v0, Cursor and Claude Code. It installs into the major coding agents and can emit SARIF for CI.",
+          "source": "GitHub",
+          "date": "2026-11-29",
+          "url": "https://github.com/hermes-lekkas/supalock",
           "scout_source": "tools"
         }
       ],
-      "image": "images/section_tools-startups_2026-11-29.jpg"
-    },
-    {
-      "title": "Money & Markets",
-      "items": [
-        {
-          "title": "Australia's Arvica Cloud secures a US$28M commitment for a Queensland AI data center",
-          "summary": "The conditional commitment from Singapore-registered South Pacific Energy Technology Group targets a liquid-cooled site at Swanbank with roughly 2.2 MW of IT capacity and 150-250 kW racks, plus expansion of its GPU cloud. Site, grid capacity and council approvals are still unsecured, with early-2028 service targeted.",
-          "source": "Unite.AI",
-          "date": "2026-11-28",
-          "url": "https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/",
-          "scout_source": "funding"
-        },
-        {
-          "title": "Rhythm Maker raises tens of millions of yuan for AI-for-materials",
-          "summary": "The Shanghai startup, founded in June 2026 by DARWIN scientific language model creator Xie Tong, closed two rounds with Linear Capital, Inno Fund and Yuanqi Yicai among investors. It sells ByteScience material R&D software, ByteFactory automated labs and Byte Infra, aiming to move AI-discovered materials to factory scale.",
-          "source": "36Kr",
-          "date": "2026-11-28",
-          "url": "https://eu.36kr.com/en/p/4089197345421957",
-          "scout_source": "funding"
-        },
-        {
-          "title": "Dunzo co-founder Kabeer Biswas' AI startup M raises a $9M follow-on led by RTP Global",
-          "summary": "RTP Global put in $5M, with Peak XV Partners and Blume Ventures supplying the rest and total funding now around $20M. The Bengaluru company builds an AI household concierge that plans meals, coordinates domestic staff and manages groceries, targeting 10,000 households.",
-          "source": "BW Disrupt",
-          "date": "2026-11-28",
-          "url": "https://www.bwdisrupt.com/article/dunzo-co-founder-kabeer-biswas-ai-startup-m-raises-9-mn-in-rtp-global-led-round-635599",
-          "scout_source": "funding"
-        },
-        {
-          "title": "Saudi startup 009 raises $1.4M pre-seed led by Outliers Venture Capital",
-          "summary": "The Riyadh company builds agents that automate administrative and operational workflows for government entities and industrial firms, from permits to procurement and maintenance. Its agents run on private clouds and air-gapped networks, with human approval required on sensitive actions.",
-          "source": "Arab News",
-          "date": "2026-11-28",
-          "url": "https://www.arabnews.com/startups/startup-wrap-saudi-fintech-and-ai-deals-headline-latest-regional-startup-funding-activity-3014142",
-          "scout_source": "funding"
-        }
-      ],
-      "image": "images/section_money-markets_2026-11-29.jpg"
+      "image": "images/section_tools-startups_2026-11-30.jpg"
     }
   ],
   "trending": {
@@ -198,12 +160,12 @@
       "title": "GitHub Trending",
       "url": "https://github.com/trending",
       "link_label": "github.com/trending",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "items": [
         {
           "name": "elementalsouls/Claude-BugHunter",
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "meta": "Python · 23.4k ★ · +1,652 today"
+          "meta": "Python · 23.4k ★ · +1652 today"
         },
         {
           "name": "obra/superpowers",
@@ -213,7 +175,7 @@
         {
           "name": "HKUDS/CLI-Anything",
           "url": "https://github.com/HKUDS/CLI-Anything",
-          "meta": "Python · 65.9k ★ · +1,106 today"
+          "meta": "Python · 65.9k ★ · +1106 today"
         },
         {
           "name": "jingyaogong/minimind",
@@ -228,7 +190,7 @@
         {
           "name": "firecrawl/firecrawl",
           "url": "https://github.com/firecrawl/firecrawl",
-          "meta": "TypeScript · 210.3k ★ · +1,135 today"
+          "meta": "TypeScript · 210.3k ★ · +1135 today"
         },
         {
           "name": "nginx/nginx",
@@ -243,7 +205,7 @@
         {
           "name": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
-          "meta": "HTML · 73.3k ★ · +1,141 today"
+          "meta": "HTML · 73.3k ★ · +1141 today"
         },
         {
           "name": "mvanhorn/last30days-skill",
@@ -281,57 +243,57 @@
       "title": "Models Trending (Hugging Face)",
       "url": "https://huggingface.co/models?sort=trending",
       "link_label": "huggingface.co/models",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "items": [
         {
-          "name": "thinkingmachines/Inkling-2-Mini",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "meta": "26B MoE multimodal, Apache 2.0 · 177k downloads"
+          "name": "moonshotai/Kimi-K3.1-Pro",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "meta": "2.8T params, image-text-to-text, custom kimi-k3.1-pro license · 18.4k likes"
         },
         {
-          "name": "unsloth/Inkling-2-Mini-GGUF",
-          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-          "meta": "GGUF quants of Inkling-2-Mini · 3.6M downloads"
+          "name": "speridlabs/idol",
+          "url": "https://huggingface.co/speridlabs/idol",
+          "meta": "Image-to-3D, trending research release · 19.1k downloads"
         },
         {
-          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-          "meta": "27B ternary agentic model, 1.76-bit, 5.9 GB"
-        },
-        {
-          "name": "SulphurAI/Sulphur-3",
-          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-          "meta": "Fine-tune of MiniMax-H3 · 760k downloads"
-        },
-        {
-          "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-          "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-          "meta": "Uncensored LoRA merge of Inkling-2-Mini as GGUF"
-        },
-        {
-          "name": "inworld/voice-isolator",
-          "url": "https://huggingface.co/inworld/voice-isolator",
-          "meta": "48 kHz streaming voice isolation / denoising, audio-to-audio"
+          "name": "ccore/Qwen3.5-4B-3D-Coder",
+          "url": "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
+          "meta": "5B 3D-coding fine-tune of Qwen3.5-4B, updated hours ago · 190k downloads"
         },
         {
           "name": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "meta": "Image-to-video with synced audio, open weights · 3.1M downloads"
+          "meta": "Image-to-video generation · 10.8k likes"
         },
         {
-          "name": "llamaindex/OCRia-nano-1",
-          "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-          "meta": "CPU/ONNX document OCR to markdown with layout and tables"
+          "name": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+          "meta": "34B MoE speech recognition, 4B active · 3.06k likes"
         },
         {
-          "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-          "meta": "Sub-4-bit quantised Inkling-2-Mini, ISTA-DASLab research build"
+          "name": "burner22/numbat",
+          "url": "https://huggingface.co/burner22/numbat",
+          "meta": "6.8T-parameter sparse model, community release"
         },
         {
-          "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-          "meta": "30B MoE text-to-image, NVIDIA open model licence"
+          "name": "FusionCow/Sulphur-3",
+          "url": "https://huggingface.co/FusionCow/Sulphur-3",
+          "meta": "Merged community checkpoint, updated 1 day ago · 385 likes"
+        },
+        {
+          "name": "Pika-Labs/Pika-H3-Flex",
+          "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
+          "meta": "33B image-to-video model · 483 likes"
+        },
+        {
+          "name": "mistralai/Mistral-Large-4-1T-A52B",
+          "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+          "meta": "1T-total MoE, 52B active, image-text-to-text · 1.62k likes"
+        },
+        {
+          "name": "Qwen/Qwen3.8-27B",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "meta": "27B dense vision-language, 262K->1M context · 7.85M downloads, 19.2k likes"
         }
       ]
     }
@@ -341,7 +303,7 @@
       "title": "Free on OpenRouter",
       "url": "https://openrouter.ai/models?max_price=0",
       "link_label": "Browse free models on OpenRouter →",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "items": [
         {
           "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
@@ -399,7 +361,7 @@
       "title": "Free on OpenCode Zen",
       "url": "https://opencode.ai/docs/zen/",
       "link_label": "See the full Zen catalog →",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "items": [
         {
           "name": "Big Pickle",
@@ -466,63 +428,71 @@
   },
   "quick_hits": [
     {
-      "title": "Malicious GGUF uploads on Hugging Face hid a Windows RAT in the file tail, with 2,428 downloads",
-      "source": "Hacker News",
-      "date": "2026-11-28",
-      "url": "https://news.ycombinator.com/item?id=50676752",
-      "scout_source": "opensource"
+      "title": "MeshAxiom emits explicit low-poly meshes from one image at a requested face count",
+      "source": "HuggingFace",
+      "date": "2026-11-26",
+      "url": "https://huggingface.co/papers/2611.36484",
+      "scout_source": "research"
     },
     {
-      "title": "Italy's MIMIT sends draft national data center guidelines to regions and municipalities",
-      "source": "StartupItalia",
-      "date": "2026-11-28",
-      "url": "https://startupitalia.eu/tech/data-center-linee-guida-mimit/",
-      "scout_source": "italia"
-    },
-    {
-      "title": "Gemini 4 Neon agent cut a Next.js site's mobile LCP by 60% and Vercel costs by half over 13 autonomous runs",
-      "source": "_philschmid (X)",
-      "date": "2026-11-28",
-      "url": "https://x.com/_philschmid/status/2126701934010630545",
-      "scout_source": "x"
-    },
-    {
-      "title": "swyx: top open models are 'benchmaxxed' and roughly 1.5 years behind the closed frontier",
-      "source": "swyx (X)",
-      "date": "2026-11-28",
-      "url": "https://x.com/swyx/status/2126643285443919993",
-      "scout_source": "x"
-    },
-    {
-      "title": "Simon Willison: code-driven AI illustration has closed Anthropic's image-generation gap",
-      "source": "simonw (X)",
-      "date": "2026-11-28",
-      "url": "https://x.com/simonw/status/2126735062469370191",
-      "scout_source": "x"
-    },
-    {
-      "title": "Hermes CLI and Desktop to warn users when a cached session has gone cold",
-      "source": "NousResearch (X)",
-      "date": "2026-11-28",
-      "url": "https://x.com/Teknium/status/2126799586220241308",
-      "scout_source": "x"
-    },
-    {
-      "title": "Prensilia launches NH1 Era, an underactuated robotic hand for industrial humanoids",
-      "source": "Robotics & Automation News",
+      "title": "TARS rescales GRPO advantages to recover tail-class gains under limited data",
+      "source": "arXiv",
       "date": "2026-11-27",
-      "url": "https://roboticsandautomationnews.com/2026/11/27/prensilia-launches-new-robotic-hand-for-industrial-humanoids-and-cobots/",
-      "scout_source": "hardware"
+      "url": "https://arxiv.org/abs/2611.37281",
+      "scout_source": "research"
     },
     {
-      "title": "Future Sequence raises a multimillion-dollar seed for AI-made interactive visual novels",
-      "source": "36Kr",
-      "date": "2026-11-28",
-      "url": "https://eu.36kr.com/en/p/4089194455513731",
-      "scout_source": "funding"
+      "title": "GraphSteer scores scene-graph relations from cross-attention to steer video diffusion",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37241",
+      "scout_source": "research"
+    },
+    {
+      "title": "A monitor trained on an earlier checkpoint catches reward hacking as RL amplifies it",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37159",
+      "scout_source": "research"
+    },
+    {
+      "title": "DefenseComposer: stacked prompt-injection defenses can quietly break normal task execution",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37071",
+      "scout_source": "research"
+    },
+    {
+      "title": "Chinese duel leaderboard puts Kimi K3.1 Pro ahead of Qwen4-Max",
+      "source": "@izhewv",
+      "date": "2026-11-30",
+      "url": "https://x.com/izhewv/status/2127274258032402825",
+      "scout_source": "x"
+    },
+    {
+      "title": "ZeroQuarry serves company security policy to coding agents as MCP skills",
+      "source": "ZeroQuarry",
+      "date": "2026-11-30",
+      "url": "https://zeroquarry.com/research/skills-over-mcp/",
+      "scout_source": "tools"
+    },
+    {
+      "title": "swyx: Google DeepMind has gained real usage share on OpenRouter",
+      "source": "@swyx",
+      "date": "2026-11-29",
+      "url": "https://x.com/swyx/status/2127263202841182681",
+      "scout_source": "x"
+    },
+    {
+      "title": "Nous Research: users should be able to control which model an agent actually runs",
+      "source": "@NousResearch",
+      "date": "2026-11-29",
+      "url": "https://x.com/NousResearch/status/2127117313048727773",
+      "scout_source": "x"
     }
   ],
   "spiked": {
-    "already ran": 19
+    "already ran": 9,
+    "low signal": 3
   }
 }

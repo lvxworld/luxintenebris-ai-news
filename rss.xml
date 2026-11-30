@@ -6,11 +6,18 @@
     <description>A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.</description>
     <language>en</language>
     <atom:link href="https://luxintenebris.news/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
     <item>
-      <title>Lux in Tenebris — AI dispatches · November 29, 2026 — No. 157</title>
+      <title>Lux in Tenebris — AI dispatches · November 30, 2026 — No. 158</title>
       <link>https://luxintenebris.news/</link>
       <guid isPermaLink="true">https://luxintenebris.news/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;China Telecom released Xing4.1-Preview, a 285B-parameter mixture-of-experts model with about 17B parameters active per token, native 1M context, Apache-2.0 weights and a 32-page technical report. It was trained end to end on 8,192 Huawei Ascend 910C NPUs using MindSpore, with no Nvidia GPUs in the loop — the clearest full-stack domestic training run yet produced under export controls.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/ylecun/status/2126914506026582279"&gt;LeCun and Starcloud&amp;#x27;s CEO trade calculations over orbital data centers&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/"&gt;Samsung emerges as a 2nm contender for Amazon&amp;#x27;s Graviton 6 and Google&amp;#x27;s Axion 3&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain"&gt;AI data centers move into downtown skyscrapers&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Lux in Tenebris — AI dispatches · November 29, 2026 — No. 157</title>
+      <link>https://luxintenebris.news/archive/2026-11-29/</link>
+      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-11-29/</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;OpenAI began rolling out its always-on Dots agents to ChatGPT Plus subscribers, expanding a test previously limited to the higher-priced Pro tiers. Each Dot runs its own virtual computer, can work on long-running tasks while the user is offline, and carries a digital wallet for shopping.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears"&gt;FCC approves SpaceX&amp;#x27;s 1-million-satellite Starmind orbital data center plan&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://therobotdaily.com/samsung-chip-division-robotics-team-fab-automation"&gt;Samsung sets up a robotics team to automate its chip fabs, targeting 10,000+ robots by 2030&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"&gt;A banned Nvidia Blackwell rack surfaces in a Shanghai data center&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/omarsar0/status/2126730427176215026"&gt;Claude &amp;#x27;sabotage&amp;#x27; claims escalate into a public researcher backlash&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-12/</guid>
       <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;A new Meta Superintelligence Labs paper on compounding inference has hundreds of asynchronous agents share one Git repo as persistent memory, with each contribution a commit that cites prior work across branches and no central planner. Using GPT-5.5-Codex-class workers, the swarm solved all 30 IMOProofBench-Advanced problems in a single run and scored 79.4% on ProgramBench versus 65.1% for a single agent at similar compute, scaling from 73.1% at 100 workers to 79.4% at 500.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/karpathy/status/2109361546505966046"&gt;Karpathy&amp;#x27;s &amp;#x27;capability funnel&amp;#x27;: labs watch agent swarms while most of the world has barely touched an LLM&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.producthunt.com/products/tines"&gt;Tines opens a secure environment for agents, apps and automations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://betterwispr.com/"&gt;BetterWispr brings free open-source AI dictation to the Mac&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.humanoid.press/artificial-intelligence/"&gt;Astribot pitches its humanoids as shared hardware for other labs&amp;#x27; AI models&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lux in Tenebris — AI dispatches · October 11, 2026 — No. 108</title>
-      <link>https://luxintenebris.news/archive/2026-10-11/</link>
-      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-11/</guid>
-      <pubDate>Sun, 11 Oct 2026 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;MISSINGNO is a highly token-efficient coding and agentic reasoning model with tool use, free for a limited time on the Nous Portal and usable inside the Hermes Agent framework. The Pokemon-themed drop is the latest step in Nous&amp;#x27;s push to make open, user-owned agents practical for everyday coding work.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/omarsar0/status/2108934334589857850"&gt;Sakana AI proposes MASS: verifier-free recursive self-improvement&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.tomshardware.com/tech-industry/data-centers/second-russian-data-center-targeted-by-ukrainian-drones-in-just-two-days-as-yandex-reels-from-another-service-outage-russian-state-media-admits-that-multiple-modules-completely-taken-out"&gt;Ukrainian drones knock parts of Yandex&amp;#x27;s largest data center offline&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/lmsysorg/status/2108743838479339604"&gt;LMSYS shares early SGLang results on NVIDIA&amp;#x27;s Vera Rubin platform&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

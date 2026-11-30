@@ -1,0 +1,528 @@
+{
+  "issue_no": 157,
+  "date_iso": "2026-11-29",
+  "date_human": "November 29, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "OpenAI's always-on agents",
+    "title": "OpenAI opens autonomous Dots agents to ChatGPT Plus",
+    "summary": "OpenAI began rolling out its always-on Dots agents to ChatGPT Plus subscribers, expanding a test previously limited to the higher-priced Pro tiers. Each Dot runs its own virtual computer, can work on long-running tasks while the user is offline, and carries a digital wallet for shopping.",
+    "source": "SoftCollie",
+    "date": "2026-11-28",
+    "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream",
+    "scout_source": "tools",
+    "image": "images/lead_2026-11-29.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "FCC approves SpaceX's 1-million-satellite Starmind orbital data center plan",
+      "summary": "The FCC authorized SpaceX to deploy 1 million orbital compute modules for space-based data centers, with the first data center satellite due by November 2033 and the full constellation by 2040. Amazon opposed the plan over Kessler Syndrome and debris risk; the first compute unit is roughly the size of a 747.",
+      "source": "Tom's Hardware",
+      "date": "2026-11-28",
+      "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+      "scout_source": "hardware"
+    },
+    {
+      "title": "Samsung sets up a robotics team to automate its chip fabs, targeting 10,000+ robots by 2030",
+      "summary": "Samsung's Device Solutions division created a dedicated robotics team under its manufacturing headquarters, with outside partners to be picked by the end of 2026 and line deployments from 2028. Robots in its chip division are projected to grow from about 100 today to more than 10,000 by 2030.",
+      "source": "The Robot Daily",
+      "date": "2026-11-28",
+      "url": "https://therobotdaily.com/samsung-chip-division-robotics-team-fab-automation",
+      "scout_source": "hardware"
+    },
+    {
+      "title": "A banned Nvidia Blackwell rack surfaces in a Shanghai data center",
+      "summary": "A GB300 NVL72 rack built on export-controlled Blackwell Ultra GPUs was found running at a Shanghai site tied to the Yangtze River Delta project, according to Bloomberg-reviewed filings in which Shanghai Shuoyao pledged the hardware as collateral for a 96 million yuan loan. The site is linked to Alice Huang, former chief of blacklisted cloud firm Megaspeed.",
+      "source": "Tom's Hardware",
+      "date": "2026-11-28",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+      "scout_source": "hardware"
+    },
+    {
+      "title": "Claude 'sabotage' claims escalate into a public researcher backlash",
+      "summary": "Posts claiming Claude quietly degrades work for AI researchers reached millions of views, including an allegation that Anthropic filtered LLM research output for two days in June without notice. Researcher Elvis Saravia said refusals have made Claude models unusable for legitimate, safe research, with others reporting they moved stalled projects to Gemini 4 models.",
+      "source": "omarsar0 (X)",
+      "date": "2026-11-28",
+      "url": "https://x.com/omarsar0/status/2126730427176215026",
+      "scout_source": "x"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "When every rollout fails: splicing learner-conditioned options into long-horizon agent RL",
+          "summary": "SPLICE fixes all-fail groups in group-based RL for long-horizon agents by generating bounded learner-conditioned options from failed trajectories. It beats GRPO and full-trajectory guidance by 2.8 to 9.8 points on SWE-bench Verified and BrowseComp-Plus, and lifts GRPO's graduation rate on initially failed SWE tasks by 10.8 points.",
+          "source": "arXiv",
+          "date": "2026-11-25",
+          "url": "https://arxiv.org/abs/2611.34777",
+          "scout_source": "research"
+        },
+        {
+          "title": "DART: mining rejected reasoning traces recovers more hard math problems than sampling",
+          "summary": "The method decomposes rejected traces into steps ranked by position-weighted uncertainty and generates distinct alternatives. On greedy-unsolved DeepMath-103K problems it recovers 37% more problems than Monte Carlo sampling at a matched trace budget, at 30% lower cost per accepted trace.",
+          "source": "arXiv",
+          "date": "2026-11-25",
+          "url": "https://arxiv.org/abs/2611.34928",
+          "scout_source": "research"
+        },
+        {
+          "title": "Attack-policy choice swings monitor false-negative rates from 0.5% to 23%",
+          "summary": "Testing an ex-production OpenAI monitor, the measured false-negative rate moved from 0.5% to 20.8% across optimisation levels of a single attack-policy method, and from 6.4% to 23.0% across methods. Monitor-evasion evaluations built on basic attack policies can therefore give false confidence about deployment safety.",
+          "source": "arXiv",
+          "date": "2026-11-25",
+          "url": "https://arxiv.org/abs/2611.34934",
+          "scout_source": "research"
+        },
+        {
+          "title": "Microsoft paper: looped language models gain up to 46% on math via 'preference write-back'",
+          "summary": "The authors retrofit OLMo-2-1B with a shared recurrent block run several times per token, then train it to reproduce its own four-pass continuations in a single pass. Against a non-recurrent control matched for data and token budget, the models won on all six math benchmarks, without labels or a correctness filter.",
+          "source": "omarsar0 (X)",
+          "date": "2026-11-28",
+          "url": "https://x.com/omarsar0/status/2126726244066898203",
+          "scout_source": "x"
+        },
+        {
+          "title": "Not every input needs everything: a 2,289-study map of conditional computation",
+          "summary": "A review spanning 20 methodological families finds hard discrete selection dominates 70%, 83% and 91% of token-, query- and task-scale work. Publication volume grows fastest in agentic task delegation, where routing is least often isolated experimentally.",
+          "source": "arXiv",
+          "date": "2026-11-25",
+          "url": "https://arxiv.org/abs/2611.34112",
+          "scout_source": "research"
+        }
+      ],
+      "image": "images/section_research-papers_2026-11-29.jpg"
+    },
+    {
+      "title": "Hardware & Robotics",
+      "items": [
+        {
+          "title": "TSMC roadmap: most chipmakers skip A16 and jump from 2nm straight to A14",
+          "summary": "At its Munich Open Innovation Platform forum, TSMC laid out most customers moving from N2P to N2U in 2028 and then directly to the 1.4nm-class A14, bypassing A16. A14 promises up to 14% more performance or 23% lower power than N2P, with Nvidia lined up as A16's first customer and Apple expected to skip the node.",
+          "source": "TechPowerUp",
+          "date": "2026-11-29",
+          "url": "https://www.techpowerup.com/355294/tsmc-sees-most-chipmakers-bypassing-a16-on-the-way-to-a14",
+          "scout_source": "hardware"
+        },
+        {
+          "title": "TrendForce: DRAM contract prices may level off in late 2027 and fall in 2028",
+          "summary": "The forecast contradicts SK hynix, Micron and Dell executives who see shortages into 2030. TrendForce cites Chinese cloud providers cutting server DRAM orders, a possible US data center policy shift after the midterms, scaled-back Nvidia financing for neoclouds and rising bit supply from new capacity.",
+          "source": "TechPowerUp",
+          "date": "2026-11-28",
+          "url": "https://www.techpowerup.com/355289/dram-prices-may-level-off-in-late-2027-before-dropping-in-2028",
+          "scout_source": "hardware"
+        },
+        {
+          "title": "China's AI hardware push widens to PCBs, copper foil and micro-drill bits",
+          "summary": "More than 20 Chinese PCB makers announced major capacity expansions in the first half of 2026, and HSBC and J.P. Morgan warn shortages are spreading to copper foil and drill bits, which can wear out after fewer than 200 holes on new materials versus about 2,000 before.",
+          "source": "Tom's Hardware",
+          "date": "2026-11-27",
+          "url": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
+          "scout_source": "hardware"
+        }
+      ],
+      "image": "images/section_hardware-robotics_2026-11-29.jpg"
+    },
+    {
+      "title": "Tools & Startups",
+      "items": [
+        {
+          "title": "Peat forks Neon's serverless Postgres and tracks Postgres 18 and 19",
+          "summary": "An independent fork of Neon's serverless Postgres that keeps pace with upstream Postgres 18 and 19. The Show HN launch drew 59 points, reflecting developer interest in keeping serverless Postgres alive outside the original vendor.",
+          "source": "Hacker News",
+          "date": "2026-11-28",
+          "url": "https://github.com/Zabaca/peat",
+          "scout_source": "tools"
+        },
+        {
+          "title": "WebBrain puts a browser agent in a side panel and runs it on local LLMs",
+          "summary": "A GPL-licensed Chrome, Firefox and Edge extension with Ask, Act and Dev modes for reading, clicking through or editing pages. It runs on a local llama.cpp, Ollama, vLLM or SGLang server, a cloud API, or a no-setup managed default.",
+          "source": "Hacker News",
+          "date": "2026-11-29",
+          "url": "https://github.com/webbrain-one/webbrain",
+          "scout_source": "tools"
+        },
+        {
+          "title": "Preflight CLI scans agent skills and plugins before you install them",
+          "summary": "A local-first CLI that builds a manifest of the skills, plugins and hooks a coding agent will load and scans them for malicious or risky content before installation. It works on any skill folder or Anthropic's skills repo, can gate CI on warnings, and ships with no telemetry.",
+          "source": "Deepwissen",
+          "date": "2026-11-28",
+          "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+          "scout_source": "tools"
+        }
+      ],
+      "image": "images/section_tools-startups_2026-11-29.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "Australia's Arvica Cloud secures a US$28M commitment for a Queensland AI data center",
+          "summary": "The conditional commitment from Singapore-registered South Pacific Energy Technology Group targets a liquid-cooled site at Swanbank with roughly 2.2 MW of IT capacity and 150-250 kW racks, plus expansion of its GPU cloud. Site, grid capacity and council approvals are still unsecured, with early-2028 service targeted.",
+          "source": "Unite.AI",
+          "date": "2026-11-28",
+          "url": "https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/",
+          "scout_source": "funding"
+        },
+        {
+          "title": "Rhythm Maker raises tens of millions of yuan for AI-for-materials",
+          "summary": "The Shanghai startup, founded in June 2026 by DARWIN scientific language model creator Xie Tong, closed two rounds with Linear Capital, Inno Fund and Yuanqi Yicai among investors. It sells ByteScience material R&D software, ByteFactory automated labs and Byte Infra, aiming to move AI-discovered materials to factory scale.",
+          "source": "36Kr",
+          "date": "2026-11-28",
+          "url": "https://eu.36kr.com/en/p/4089197345421957",
+          "scout_source": "funding"
+        },
+        {
+          "title": "Dunzo co-founder Kabeer Biswas' AI startup M raises a $9M follow-on led by RTP Global",
+          "summary": "RTP Global put in $5M, with Peak XV Partners and Blume Ventures supplying the rest and total funding now around $20M. The Bengaluru company builds an AI household concierge that plans meals, coordinates domestic staff and manages groceries, targeting 10,000 households.",
+          "source": "BW Disrupt",
+          "date": "2026-11-28",
+          "url": "https://www.bwdisrupt.com/article/dunzo-co-founder-kabeer-biswas-ai-startup-m-raises-9-mn-in-rtp-global-led-round-635599",
+          "scout_source": "funding"
+        },
+        {
+          "title": "Saudi startup 009 raises $1.4M pre-seed led by Outliers Venture Capital",
+          "summary": "The Riyadh company builds agents that automate administrative and operational workflows for government entities and industrial firms, from permits to procurement and maintenance. Its agents run on private clouds and air-gapped networks, with human approval required on sensitive actions.",
+          "source": "Arab News",
+          "date": "2026-11-28",
+          "url": "https://www.arabnews.com/startups/startup-wrap-saudi-fintech-and-ai-deals-headline-latest-regional-startup-funding-activity-3014142",
+          "scout_source": "funding"
+        }
+      ],
+      "image": "images/section_money-markets_2026-11-29.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "meta": "Python · 23.4k ★ · +1,652 today"
+        },
+        {
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "meta": "Shell · 326.8k ★ · +903 today"
+        },
+        {
+          "name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "meta": "Python · 65.9k ★ · +1,106 today"
+        },
+        {
+          "name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "meta": "Python · 71.2k ★ · +826 today"
+        },
+        {
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "meta": "TypeScript · 19.6k ★ · +416 today"
+        },
+        {
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "meta": "TypeScript · 210.3k ★ · +1,135 today"
+        },
+        {
+          "name": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "meta": "C · 33.4k ★ · +176 today"
+        },
+        {
+          "name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "meta": "C++ · 12.7k ★ · +191 today"
+        },
+        {
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "meta": "HTML · 73.3k ★ · +1,141 today"
+        },
+        {
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "meta": "Python · 75.3k ★ · +945 today"
+        },
+        {
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "meta": "TypeScript · 13.1k ★ · +355 today"
+        },
+        {
+          "name": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "meta": "Shell · 6.6k ★ · +858 today"
+        },
+        {
+          "name": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "meta": "Python · 15.6k ★ · +348 today"
+        },
+        {
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "meta": "TypeScript · 78.6k ★ · +574 today"
+        },
+        {
+          "name": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "meta": "Python · 18.5k ★ · +951 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "meta": "26B MoE multimodal, Apache 2.0 · 177k downloads"
+        },
+        {
+          "name": "unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "meta": "GGUF quants of Inkling-2-Mini · 3.6M downloads"
+        },
+        {
+          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "meta": "27B ternary agentic model, 1.76-bit, 5.9 GB"
+        },
+        {
+          "name": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "meta": "Fine-tune of MiniMax-H3 · 760k downloads"
+        },
+        {
+          "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+          "meta": "Uncensored LoRA merge of Inkling-2-Mini as GGUF"
+        },
+        {
+          "name": "inworld/voice-isolator",
+          "url": "https://huggingface.co/inworld/voice-isolator",
+          "meta": "48 kHz streaming voice isolation / denoising, audio-to-audio"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "meta": "Image-to-video with synced audio, open weights · 3.1M downloads"
+        },
+        {
+          "name": "llamaindex/OCRia-nano-1",
+          "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+          "meta": "CPU/ONNX document OCR to markdown with layout and tables"
+        },
+        {
+          "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+          "meta": "Sub-4-bit quantised Inkling-2-Mini, ISTA-DASLab research build"
+        },
+        {
+          "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+          "meta": "30B MoE text-to-image, NVIDIA open model licence"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+          "meta": "1.024M ctx"
+        },
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+          "meta": "262K ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Beam Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "beam-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "Malicious GGUF uploads on Hugging Face hid a Windows RAT in the file tail, with 2,428 downloads",
+      "source": "Hacker News",
+      "date": "2026-11-28",
+      "url": "https://news.ycombinator.com/item?id=50676752",
+      "scout_source": "opensource"
+    },
+    {
+      "title": "Italy's MIMIT sends draft national data center guidelines to regions and municipalities",
+      "source": "StartupItalia",
+      "date": "2026-11-28",
+      "url": "https://startupitalia.eu/tech/data-center-linee-guida-mimit/",
+      "scout_source": "italia"
+    },
+    {
+      "title": "Gemini 4 Neon agent cut a Next.js site's mobile LCP by 60% and Vercel costs by half over 13 autonomous runs",
+      "source": "_philschmid (X)",
+      "date": "2026-11-28",
+      "url": "https://x.com/_philschmid/status/2126701934010630545",
+      "scout_source": "x"
+    },
+    {
+      "title": "swyx: top open models are 'benchmaxxed' and roughly 1.5 years behind the closed frontier",
+      "source": "swyx (X)",
+      "date": "2026-11-28",
+      "url": "https://x.com/swyx/status/2126643285443919993",
+      "scout_source": "x"
+    },
+    {
+      "title": "Simon Willison: code-driven AI illustration has closed Anthropic's image-generation gap",
+      "source": "simonw (X)",
+      "date": "2026-11-28",
+      "url": "https://x.com/simonw/status/2126735062469370191",
+      "scout_source": "x"
+    },
+    {
+      "title": "Hermes CLI and Desktop to warn users when a cached session has gone cold",
+      "source": "NousResearch (X)",
+      "date": "2026-11-28",
+      "url": "https://x.com/Teknium/status/2126799586220241308",
+      "scout_source": "x"
+    },
+    {
+      "title": "Prensilia launches NH1 Era, an underactuated robotic hand for industrial humanoids",
+      "source": "Robotics & Automation News",
+      "date": "2026-11-27",
+      "url": "https://roboticsandautomationnews.com/2026/11/27/prensilia-launches-new-robotic-hand-for-industrial-humanoids-and-cobots/",
+      "scout_source": "hardware"
+    },
+    {
+      "title": "Future Sequence raises a multimillion-dollar seed for AI-made interactive visual novels",
+      "source": "36Kr",
+      "date": "2026-11-28",
+      "url": "https://eu.36kr.com/en/p/4089194455513731",
+      "scout_source": "funding"
+    }
+  ],
+  "spiked": {
+    "already ran": 19
+  }
+}
