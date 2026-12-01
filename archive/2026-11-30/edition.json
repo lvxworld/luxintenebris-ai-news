@@ -1,0 +1,498 @@
+{
+  "issue_no": 158,
+  "date_iso": "2026-11-30",
+  "date_human": "November 30, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "Ascend-only frontier",
+    "title": "China Telecom trains a 285B open model entirely on Huawei Ascend chips",
+    "summary": "China Telecom released Xing4.1-Preview, a 285B-parameter mixture-of-experts model with about 17B parameters active per token, native 1M context, Apache-2.0 weights and a 32-page technical report. It was trained end to end on 8,192 Huawei Ascend 910C NPUs using MindSpore, with no Nvidia GPUs in the loop — the clearest full-stack domestic training run yet produced under export controls.",
+    "source": "@TheEastFrontier",
+    "date": "2026-11-30",
+    "url": "https://x.com/TheEastFrontier/status/2127273949658583075",
+    "scout_source": "x",
+    "image": "images/lead_2026-11-30.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "LeCun and Starcloud's CEO trade calculations over orbital data centers",
+      "summary": "Yann LeCun ran a back-of-the-envelope estimate using ISS thermal hardware, concluding a 120 kW orbital GPU rack would need roughly 5,000 kg of radiators, 1,000 m2 of solar panels and 8,000 kg of launch mass. Starcloud CEO Philip Johnston rebutted point by point with modern radiators and Starship-era launch costs, and Elon Musk weighed in against LeCun's analysis.",
+      "source": "@ylecun",
+      "date": "2026-11-29",
+      "url": "https://x.com/ylecun/status/2126914506026582279",
+      "scout_source": "x"
+    },
+    {
+      "title": "Samsung emerges as a 2nm contender for Amazon's Graviton 6 and Google's Axion 3",
+      "summary": "With TSMC's leading-edge capacity saturated — unmet 3nm wafer demand estimated near 600,000 wafers in 2026 while Nvidia alone absorbs 55-60% of output — Samsung is reportedly in the running to fabricate Amazon's Graviton 6 and Google's Axion 3 on its 2nm node. Both chips are due in H2 2027, with initial volumes still expected at TSMC and Samsung orders starting in 2028.",
+      "source": "Wccftech",
+      "date": "2026-11-29",
+      "url": "https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/",
+      "scout_source": "hardware"
+    },
+    {
+      "title": "AI data centers move into downtown skyscrapers",
+      "summary": "Developers are pitching vertical data centers inside city high-rises, 11 to 13 stories tall, citing NYU research that 97% of data centers sit in or near an urban core. Floor retrofits for heavy racks, heavy-lift elevators and stacked cooling are the main engineering obstacles, alongside neighbourhood backlash.",
+      "source": "Tom's Hardware",
+      "date": "2026-11-29",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
+      "scout_source": "hardware"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "PRFT: supervising only the reasoning prefix beats standard rejection fine-tuning",
+          "summary": "The method supervises only the informative reasoning prefix of teacher trajectories and drops repetitive self-checking tails. It beats standard rejection fine-tuning by 6.7 points on Qwen3.5-4B (68.0 to 74.7) and 4.7 points on Qwen3.5-9B (70.8 to 75.5) while roughly halving thinking tokens.",
+          "source": "arXiv",
+          "date": "2026-11-27",
+          "url": "https://arxiv.org/abs/2611.37223",
+          "scout_source": "research"
+        },
+        {
+          "title": "EngineTailor has coding agents build minimal complete inference engines",
+          "summary": "Manager and worker agents generate target-scoped inference engines that keep the full execution path but drop unrelated serving code, admitting only independently verified changes. On Jetson AGX Orin it cut Pi0.5 action latency 43.0% (333.9 to 190.3 ms) and lifted Qwen c16 throughput 51.2% on SM100.",
+          "source": "arXiv",
+          "date": "2026-11-27",
+          "url": "https://arxiv.org/abs/2611.37129",
+          "scout_source": "research"
+        },
+        {
+          "title": "Intern-Med assigns credit per reasoning step against clinical checkpoints",
+          "summary": "Built from Intern-S2-Preview with step-delimited clinical data and MedState-GPO, an RL algorithm that scores each reasoning step against clinical checkpoints. It reaches 62.4 on MedBench, a 10.6% relative gain over its 56.4 base, and averages 84.1% across six other medical benchmarks.",
+          "source": "arXiv",
+          "date": "2026-11-27",
+          "url": "https://arxiv.org/abs/2611.37274",
+          "scout_source": "research"
+        },
+        {
+          "title": "LEAP writes robot actions as Lean 4 proofs and machine-checks them before motion",
+          "summary": "A language-model agent expresses the feasible action set of a manipulation task as a Lean 4 family over physical laws, so every action is machine-checked against the spec before the robot moves. It was validated on RoboDojo, RoboCasa365 and LIBERO-Pro.",
+          "source": "HuggingFace",
+          "date": "2026-11-26",
+          "url": "https://huggingface.co/papers/2611.36564",
+          "scout_source": "research"
+        },
+        {
+          "title": "LongWM-Bench tests whether interactive world models remember where they have been",
+          "summary": "A 300-task benchmark with 60-180 second rollouts measuring sustained control and revisit memory, combining visual and motion metrics with per-scene checklists. Across 12 models, similar appearance consistency did not predict revisit retention, and accurate camera response often coexisted with weak physical validity.",
+          "source": "HuggingFace",
+          "date": "2026-11-26",
+          "url": "https://huggingface.co/papers/2611.36088",
+          "scout_source": "research"
+        }
+      ],
+      "image": "images/section_research-papers_2026-11-30.jpg"
+    },
+    {
+      "title": "Hardware & Robotics",
+      "items": [
+        {
+          "title": "Fire-suited robot dog endures 1,832°F blaze for 10 minutes",
+          "summary": "Engineers at the Jiangsu Provincial Intelligent Robot Technology Innovation Center wrapped a quadruped in a 5-6mm aerospace thermal-protection suit and ran it through fires reaching 1,000°C with 5G-connected laser range-gated sensors. The lithium battery never exceeded 110°F, and the fabric is slated for trials on human firefighter gear.",
+          "source": "Tom's Hardware",
+          "date": "2026-11-29",
+          "url": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
+          "scout_source": "hardware"
+        },
+        {
+          "title": "NextSilicon shows Arbel RISC-V server CPU test silicon at SC26",
+          "summary": "NextSilicon displayed its Arbel host processor on a carrier test board at SC26: a 5nm TSMC part at 2.5GHz with a 10-wide issue core, 480-entry reorder buffer, RVV vector support and DDR5 plus CXL. It was spun out of the control processor for the company's Maverick-2 dataflow accelerator.",
+          "source": "ServeTheHome",
+          "date": "2026-11-29",
+          "url": "https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/",
+          "scout_source": "hardware"
+        },
+        {
+          "title": "Data center developer Lian plans a $500m London IPO",
+          "summary": "AI data center developer Lian is planning an initial public offering of roughly $500 million in London, adding another capital-markets vehicle to the AI infrastructure buildout as UK investors weigh datacenter exposure.",
+          "source": "Data Center Dynamics",
+          "date": "2026-11-29",
+          "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+          "scout_source": "hardware"
+        }
+      ],
+      "image": "images/section_hardware-robotics_2026-11-30.jpg"
+    },
+    {
+      "title": "Tools & Startups",
+      "items": [
+        {
+          "title": "Wideband sells flat-fee coding-agent inference limited by speed, not tokens",
+          "summary": "Wideband offers unlimited DeepSeek V4.1 Flash to Claude Code, OpenCode and Cline for $25 a month with no five-hour windows or token caps, targeting 100 tokens per second on one continuous stream. Requests run on Microsoft Azure and prompts are not retained.",
+          "source": "Wideband",
+          "date": "2026-11-29",
+          "url": "https://wideband.dev/",
+          "scout_source": "tools"
+        },
+        {
+          "title": "Kokoro-82M distilled into a 3.27M-parameter, 13 MB TTS model",
+          "summary": "nano-edge-tts-standalone v2.3 reproduces Kokoro's 28 English voices with 13 MB of weights and no espeak-ng, spaCy or misaki installs, running about 31 times faster than Kokoro on a single CPU thread. Weights, training chain and paper are published under Apache-2.0.",
+          "source": "Hugging Face",
+          "date": "2026-11-29",
+          "url": "https://huggingface.co/drmhse/nano-edge-tts-standalone",
+          "scout_source": "tools"
+        },
+        {
+          "title": "Agents Director is a desktop workspace for AGENTS.md and CLAUDE.md files",
+          "summary": "The open-source Tauri app edits agent instruction files with blueprints and reusable snippets, plus a Playground that runs two instruction variants against the same task to compare answers. Editing and library work stay offline; OpenAI-compatible models are optional.",
+          "source": "GitHub",
+          "date": "2026-11-29",
+          "url": "https://github.com/candiun/agents-director",
+          "scout_source": "tools"
+        },
+        {
+          "title": "Supalock scans vibe-coded Supabase apps for RLS gaps and secret leaks",
+          "summary": "A zero-dependency Python CLI with 128 curated vulnerability patterns, 76 static checks and 8 agent skills, aimed at apps generated by Lovable, Bolt, v0, Cursor and Claude Code. It installs into the major coding agents and can emit SARIF for CI.",
+          "source": "GitHub",
+          "date": "2026-11-29",
+          "url": "https://github.com/hermes-lekkas/supalock",
+          "scout_source": "tools"
+        }
+      ],
+      "image": "images/section_tools-startups_2026-11-30.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-11-30",
+      "items": [
+        {
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "meta": "Python · 23.4k ★ · +1652 today"
+        },
+        {
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "meta": "Shell · 326.8k ★ · +903 today"
+        },
+        {
+          "name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "meta": "Python · 65.9k ★ · +1106 today"
+        },
+        {
+          "name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "meta": "Python · 71.2k ★ · +826 today"
+        },
+        {
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "meta": "TypeScript · 19.6k ★ · +416 today"
+        },
+        {
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "meta": "TypeScript · 210.3k ★ · +1135 today"
+        },
+        {
+          "name": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "meta": "C · 33.4k ★ · +176 today"
+        },
+        {
+          "name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "meta": "C++ · 12.7k ★ · +191 today"
+        },
+        {
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "meta": "HTML · 73.3k ★ · +1141 today"
+        },
+        {
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "meta": "Python · 75.3k ★ · +945 today"
+        },
+        {
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "meta": "TypeScript · 13.1k ★ · +355 today"
+        },
+        {
+          "name": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "meta": "Shell · 6.6k ★ · +858 today"
+        },
+        {
+          "name": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "meta": "Python · 15.6k ★ · +348 today"
+        },
+        {
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "meta": "TypeScript · 78.6k ★ · +574 today"
+        },
+        {
+          "name": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "meta": "Python · 18.5k ★ · +951 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-11-30",
+      "items": [
+        {
+          "name": "moonshotai/Kimi-K3.1-Pro",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "meta": "2.8T params, image-text-to-text, custom kimi-k3.1-pro license · 18.4k likes"
+        },
+        {
+          "name": "speridlabs/idol",
+          "url": "https://huggingface.co/speridlabs/idol",
+          "meta": "Image-to-3D, trending research release · 19.1k downloads"
+        },
+        {
+          "name": "ccore/Qwen3.5-4B-3D-Coder",
+          "url": "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
+          "meta": "5B 3D-coding fine-tune of Qwen3.5-4B, updated hours ago · 190k downloads"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "meta": "Image-to-video generation · 10.8k likes"
+        },
+        {
+          "name": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+          "meta": "34B MoE speech recognition, 4B active · 3.06k likes"
+        },
+        {
+          "name": "burner22/numbat",
+          "url": "https://huggingface.co/burner22/numbat",
+          "meta": "6.8T-parameter sparse model, community release"
+        },
+        {
+          "name": "FusionCow/Sulphur-3",
+          "url": "https://huggingface.co/FusionCow/Sulphur-3",
+          "meta": "Merged community checkpoint, updated 1 day ago · 385 likes"
+        },
+        {
+          "name": "Pika-Labs/Pika-H3-Flex",
+          "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
+          "meta": "33B image-to-video model · 483 likes"
+        },
+        {
+          "name": "mistralai/Mistral-Large-4-1T-A52B",
+          "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+          "meta": "1T-total MoE, 52B active, image-text-to-text · 1.62k likes"
+        },
+        {
+          "name": "Qwen/Qwen3.8-27B",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "meta": "27B dense vision-language, 262K->1M context · 7.85M downloads, 19.2k likes"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-11-30",
+      "items": [
+        {
+          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+          "meta": "1.024M ctx"
+        },
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+          "meta": "262K ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-11-30",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Beam Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "beam-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "MeshAxiom emits explicit low-poly meshes from one image at a requested face count",
+      "source": "HuggingFace",
+      "date": "2026-11-26",
+      "url": "https://huggingface.co/papers/2611.36484",
+      "scout_source": "research"
+    },
+    {
+      "title": "TARS rescales GRPO advantages to recover tail-class gains under limited data",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37281",
+      "scout_source": "research"
+    },
+    {
+      "title": "GraphSteer scores scene-graph relations from cross-attention to steer video diffusion",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37241",
+      "scout_source": "research"
+    },
+    {
+      "title": "A monitor trained on an earlier checkpoint catches reward hacking as RL amplifies it",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37159",
+      "scout_source": "research"
+    },
+    {
+      "title": "DefenseComposer: stacked prompt-injection defenses can quietly break normal task execution",
+      "source": "arXiv",
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.37071",
+      "scout_source": "research"
+    },
+    {
+      "title": "Chinese duel leaderboard puts Kimi K3.1 Pro ahead of Qwen4-Max",
+      "source": "@izhewv",
+      "date": "2026-11-30",
+      "url": "https://x.com/izhewv/status/2127274258032402825",
+      "scout_source": "x"
+    },
+    {
+      "title": "ZeroQuarry serves company security policy to coding agents as MCP skills",
+      "source": "ZeroQuarry",
+      "date": "2026-11-30",
+      "url": "https://zeroquarry.com/research/skills-over-mcp/",
+      "scout_source": "tools"
+    },
+    {
+      "title": "swyx: Google DeepMind has gained real usage share on OpenRouter",
+      "source": "@swyx",
+      "date": "2026-11-29",
+      "url": "https://x.com/swyx/status/2127263202841182681",
+      "scout_source": "x"
+    },
+    {
+      "title": "Nous Research: users should be able to control which model an agent actually runs",
+      "source": "@NousResearch",
+      "date": "2026-11-29",
+      "url": "https://x.com/NousResearch/status/2127117313048727773",
+      "scout_source": "x"
+    }
+  ],
+  "spiked": {
+    "already ran": 9,
+    "low signal": 3
+  }
+}

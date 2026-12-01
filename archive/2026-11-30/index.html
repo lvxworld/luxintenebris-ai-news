@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LVX IN TENEBRIS — AI dispatches · November 30, 2026</title>
+  <meta name="description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.">
+  <!-- Link previews (Telegram, X, Slack, iMessage).
+       Telegram caches previews per URL, so the daily notification links carry
+       ?ed=<issue>; these tags make the card explicit instead of relying on the
+       <title> fallback. og:image points at today's lead illustration, so a day
+       with no images simply yields a card with no picture. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LVX IN TENEBRIS">
+  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · November 30, 2026 — No. 158">
+  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 158, 72 stories.">
+  <meta property="og:url" content="https://luxintenebris.news/">
+  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-11-30.jpg">
+  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the November 30, 2026 edition">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · November 30, 2026 — No. 158">
+  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 158, 72 stories.">
+  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-11-30.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Lux in Tenebris — AI dispatches" href="/rss.xml">
+  <link rel="canonical" href="https://luxintenebris.news/">
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* ── Podcast Pill (inline player) ──────────── */
+.podcast-pill {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+.podcast-pill .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--type);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  transition: border-color .25s ease, color .25s ease;
+}
+.podcast-pill .pill-btn:hover {
+  border-color: var(--lux);
+  color: var(--lux);
+}
+.podcast-pill .pill-btn:focus-visible {
+  outline: 1px solid var(--lux);
+  outline-offset: 2px;
+}
+/* Playing state */
+.podcast-pill.is-playing .pill-btn {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+.podcast-pill .pill-wave {
+  flex-shrink: 0;
+  animation: pill-pulse 2s ease-in-out infinite;
+}
+.podcast-pill.is-playing .pill-wave {
+  animation: none;
+}
+.podcast-pill.is-playing .pill-wave .wave-bar {
+  animation: pill-bar 0.6s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes pill-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .65; }
+}
+@keyframes pill-bar {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
+.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
+.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
+.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
+.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
+.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
+.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
+.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
+.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
+/* Progress bar */
+.podcast-pill .pill-progress {
+  width: 100%;
+  height: 2px;
+  background: var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.podcast-pill.is-playing .pill-progress,
+.podcast-pill.is-paused .pill-progress {
+  opacity: 1;
+}
+.podcast-pill .pill-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--ember);
+  border-radius: 1px;
+  transition: width .3s linear;
+}
+/* Hide audio element */
+.podcast-pill .pill-audio {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+/* ── End Podcast Pill ──────────────────────── */
+</style>
+<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
+  <body>
+  <div class="container">
+
+  <header class="masthead">
+    <div class="topline"></div>
+    <div class="ears">
+      <span class="left">Est. MMXXVI</span>
+      <span class="right">No. 158 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
+    </div>
+    <div class="nameplate">LVX IN <span class="lux">TENEBRIS</span></div>
+      <hr class="rule-double">
+      <div class="dateline">
+        <span>November 30, 2026</span>
+        <span class="dot">◆</span>
+        <span class="tag">AI dispatches from the dark</span>
+        <span class="dot">◆</span>
+        <span>72 stories</span>
+      </div>
+      <div class="devocracy-credit">Inference server generously provided by <a href="https://x.com/ivanfioravanti" target="_blank" rel="noopener">Devocracy</a> · lux (GLM-5.3 Flash EXL3)!</div>
+      <hr class="rule-thin">
+    </header>
+
+    
+
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="Cyber Monday Cuts MacBook Prices, With the Air Dipping Below $1,000" data-b="According to WIRED, nearly every MacBook in Apple&#x27;s lineup is discounted for Cyber Monday, with several models reaching their lowest prices in the past six months. Because Apple rarely discounts its own hardware, the savings come from authorized retailers; buying directly from the Apple Store instead yields a gift card worth $200 to $300 depending on the model.
+
+The 13-inch MacBook Air with the M5 chip has dropped to $999, a $300 reduction that puts it below $1,000 for the first time since a June price increase. The larger 15-inch Air is down 20 percent to $1,199. WIRED notes the 15-inch version matches the smaller one in most respects, with superior speakers as its main additional advantage, and argues buyers should not wait for a possible M6 refresh in the Air.
+
+The entry-level MacBook Neo is selling for $600 at Amazon, $100 under its retail price and less than Apple&#x27;s education discount. WIRED positions it for students or people with limited computing needs, while recommending the Air for anyone who works in front of a screen all day.
+
+The M6 MacBook Pro, launched roughly a month ago, has fallen to $1,749 at Amazon, its lowest price yet, for a configuration with a terabyte of storage and 16 GB of RAM.
+
+*Rare moment when &quot;wait for the next chip&quot; genuinely loses to buying today.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/"><span class="tih">Cyber Monday Cuts MacBook Prices, With the Air Dipping Below $1,000</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="WIRED Rounds Up Apple&#x27;s Cyber Monday Discounts Across AirPods, MacBooks and iPads" data-b="WIRED has published a roundup of Cyber Monday discounts on Apple hardware and accessories, stating that every item listed has been tested by a member of its Reviews team and every price checked by hand ahead of publishing. The story was updated on November 29, 2026, with added deals covering the iPad Mini, Mac Mini and Studio Display, and all prices were double-checked to confirm the offers were still live, according to WIRED.
+
+Among the audio offers, WIRED lists the AirPods Pro 3 at $149 on Amazon, a 40 percent reduction it describes as the lowest price those earbuds have reached. The AirPods Max 2 appear at $399, and the Beats Powerbeats Pro 2 at $180.
+
+On the laptop side, the publication highlights the 13-inch MacBook Air (M5) at $999 and the budget MacBook Neo at what it calls the model&#x27;s largest discount so far. For tablets, the base iPad is listed at $379, while the iPad Mini — released only the previous month — is discounted by $100 to $599. A single second-generation AirTag is listed at $18.
+
+WIRED says it will continue updating the article through the weekend and into the following week, and directs readers to its separate roundups for iPad, MacBook and AirPods deals.
+
+*The savings are genuine, but they only matter if you needed the upgrade before the sale appeared.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/"><span class="tih">WIRED Rounds Up Apple&#x27;s Cyber Monday Discounts Across AirPods, MacBooks and iPads</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="India&#x27;s Astrobase raises $75M to build reusable rockets" data-b="Indian space startup Astrobase has raised $75 million in an all-equity Series A round led by Peak XV Partners, the venture firm spun out of Sequoia Capital, according to TechCrunch. The Abu Dhabi Investment Authority&#x27;s subsidiary took part alongside Indian investors Stargazer Fund and All In Capital, bringing the two-year-old company&#x27;s total equity capital to $84 million. Astrobase did not disclose its valuation, though a person familiar with the matter told TechCrunch the round valued it at close to half a billion dollars.
+
+Founded in 2024 by CoinDCX co-founder Neeraj Khandelwal and former ISRO rocket propulsion scientist Devakumar Thammisetty, the Bengaluru-based startup is building medium-lift reusable rockets for satellites and other payloads, targeting a first orbital launch in early 2029. It has secured a 10-acre manufacturing site near the city&#x27;s airport and is expanding engine testing infrastructure on a 360-acre site in Andhra Pradesh.
+
+At the core is Everest, an 800-kilonewton cryogenic engine burning liquid oxygen and methane through full-flow staged combustion — the architecture used in SpaceX&#x27;s Raptor engines. Astrobase says roughly 80% of the engine is 3D-printed. Component and subassembly testing is done, but a full-scale integrated hot-fire test has not yet been completed. Khandelwal said the company is &quot;in the middle of the campaign&quot; and that failures are common in rocket development.
+
+*India&#x27;s rocket startups now have capital and talent; the missing piece is a single successful hot-fire test.*
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"><span class="tih">India&#x27;s Astrobase raises $75M to build reusable rockets</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia&#x27;s Jensen Huang Faces Congress in a Week of Hearings" data-b="Nvidia CEO Jensen Huang is scheduled to appear before both chambers of Congress this week, according to The Verge. His testimony begins with private sessions before lawmakers, followed by a public hearing later in the week.
+
+On Tuesday, Huang will be questioned behind closed doors by members of three House committees, among them the intelligence and foreign affairs committees. According to The Verge, he is expected to face intense questioning over his relationship with Alice Huang, described in the report as a suspected Chinese spy, and over the company&#x27;s sale of chips to intermediaries who may have been smuggling them to China. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a separate closed-door session on Wednesday.
+
+Huang then moves to a public setting on Thursday, when he is due before the Senate Banking Committee.
+
+The report notes that lawmakers from both parties are unlikely to let the matter drop after this week. House Democrats and Senate Minority Leader Chuck Schumer have signaled they do not intend to let Jensen Huang off the hook, and even Republicans have voiced skepticism about his return as Nvidia&#x27;s CEO and what The Verge describes as President Trump&#x27;s alleged pressure campaign to have him reinstated.
+
+*Private sessions before public ones suggest Congress wants the details nailed down before the cameras arrive.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"><span class="tih">Nvidia&#x27;s Jensen Huang Faces Congress in a Week of Hearings</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="The Verge Steers Cyber Monday Laptop Buyers Toward Current RTX 50-Series GPUs" data-b="Buying a gaming laptop right now is awkward, according to The Verge. Nvidia has not released new GPUs since 2025, so 2026 models are largely processor refreshes carrying higher prices driven by rising memory costs. The publication also notes that it is unclear how long buyers will wait for Grand Theft Auto VI.
+
+In a Cyber Monday roundup, reviewer Antonio G. Di Benedetto writes that discounts span entry-level, midrange and high-end machines, though few stand out as exceptional. He deliberately steers readers away from the older RTX 40- and 30-series laptops retailers push to advertise the lowest prices, and instead lists systems built on Nvidia&#x27;s RTX 50-series graphics, from the RTX 5050 to the RTX 5090, arguing that anyone who needs a machine now should buy current hardware. Not every pick excels at battery life, trackpads or build quality, he concedes, but each delivers on the GPU for a reasonable price.
+
+The cheapest entry is the Acer Nitro V 16 with an Intel chip and an RTX 5050 at $1,100. For $100 more, The Verge prefers the AMD-based HyperX Omen 15 at $1,199, which pairs an RTX 5060 with double the storage. The Lenovo Legion 5a OLED at $1,300 adds an OLED panel, while the HyperX Omen 16 at $1,400 offers a 165Hz OLED display. MSI&#x27;s Crosshair Max 16 is $1,399 at Walmart and the Alienware Aurora 16X OLED $1,775; midrange picks include Acer&#x27;s Predator Helios Neo 16 AI at $1,799.99 and the Asus ROG Strix G16 at $2,086.
+
+*Paying a premium for last year&#x27;s architecture dressed in new silicon is a hard sell, but at least the deals reward buyers who insist on current-generation graphics.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"><span class="tih">The Verge Steers Cyber Monday Laptop Buyers Toward Current RTX 50-Series GPUs</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Cyber Monday Cuts MacBook Prices, With the Air Dipping Below $1,000" data-b="According to WIRED, nearly every MacBook in Apple&#x27;s lineup is discounted for Cyber Monday, with several models reaching their lowest prices in the past six months. Because Apple rarely discounts its own hardware, the savings come from authorized retailers; buying directly from the Apple Store instead yields a gift card worth $200 to $300 depending on the model.
+
+The 13-inch MacBook Air with the M5 chip has dropped to $999, a $300 reduction that puts it below $1,000 for the first time since a June price increase. The larger 15-inch Air is down 20 percent to $1,199. WIRED notes the 15-inch version matches the smaller one in most respects, with superior speakers as its main additional advantage, and argues buyers should not wait for a possible M6 refresh in the Air.
+
+The entry-level MacBook Neo is selling for $600 at Amazon, $100 under its retail price and less than Apple&#x27;s education discount. WIRED positions it for students or people with limited computing needs, while recommending the Air for anyone who works in front of a screen all day.
+
+The M6 MacBook Pro, launched roughly a month ago, has fallen to $1,749 at Amazon, its lowest price yet, for a configuration with a terabyte of storage and 16 GB of RAM.
+
+*Rare moment when &quot;wait for the next chip&quot; genuinely loses to buying today.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/"><span class="tih">Cyber Monday Cuts MacBook Prices, With the Air Dipping Below $1,000</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="WIRED Rounds Up Apple&#x27;s Cyber Monday Discounts Across AirPods, MacBooks and iPads" data-b="WIRED has published a roundup of Cyber Monday discounts on Apple hardware and accessories, stating that every item listed has been tested by a member of its Reviews team and every price checked by hand ahead of publishing. The story was updated on November 29, 2026, with added deals covering the iPad Mini, Mac Mini and Studio Display, and all prices were double-checked to confirm the offers were still live, according to WIRED.
+
+Among the audio offers, WIRED lists the AirPods Pro 3 at $149 on Amazon, a 40 percent reduction it describes as the lowest price those earbuds have reached. The AirPods Max 2 appear at $399, and the Beats Powerbeats Pro 2 at $180.
+
+On the laptop side, the publication highlights the 13-inch MacBook Air (M5) at $999 and the budget MacBook Neo at what it calls the model&#x27;s largest discount so far. For tablets, the base iPad is listed at $379, while the iPad Mini — released only the previous month — is discounted by $100 to $599. A single second-generation AirTag is listed at $18.
+
+WIRED says it will continue updating the article through the weekend and into the following week, and directs readers to its separate roundups for iPad, MacBook and AirPods deals.
+
+*The savings are genuine, but they only matter if you needed the upgrade before the sale appeared.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/"><span class="tih">WIRED Rounds Up Apple&#x27;s Cyber Monday Discounts Across AirPods, MacBooks and iPads</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="India&#x27;s Astrobase raises $75M to build reusable rockets" data-b="Indian space startup Astrobase has raised $75 million in an all-equity Series A round led by Peak XV Partners, the venture firm spun out of Sequoia Capital, according to TechCrunch. The Abu Dhabi Investment Authority&#x27;s subsidiary took part alongside Indian investors Stargazer Fund and All In Capital, bringing the two-year-old company&#x27;s total equity capital to $84 million. Astrobase did not disclose its valuation, though a person familiar with the matter told TechCrunch the round valued it at close to half a billion dollars.
+
+Founded in 2024 by CoinDCX co-founder Neeraj Khandelwal and former ISRO rocket propulsion scientist Devakumar Thammisetty, the Bengaluru-based startup is building medium-lift reusable rockets for satellites and other payloads, targeting a first orbital launch in early 2029. It has secured a 10-acre manufacturing site near the city&#x27;s airport and is expanding engine testing infrastructure on a 360-acre site in Andhra Pradesh.
+
+At the core is Everest, an 800-kilonewton cryogenic engine burning liquid oxygen and methane through full-flow staged combustion — the architecture used in SpaceX&#x27;s Raptor engines. Astrobase says roughly 80% of the engine is 3D-printed. Component and subassembly testing is done, but a full-scale integrated hot-fire test has not yet been completed. Khandelwal said the company is &quot;in the middle of the campaign&quot; and that failures are common in rocket development.
+
+*India&#x27;s rocket startups now have capital and talent; the missing piece is a single successful hot-fire test.*
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"><span class="tih">India&#x27;s Astrobase raises $75M to build reusable rockets</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia&#x27;s Jensen Huang Faces Congress in a Week of Hearings" data-b="Nvidia CEO Jensen Huang is scheduled to appear before both chambers of Congress this week, according to The Verge. His testimony begins with private sessions before lawmakers, followed by a public hearing later in the week.
+
+On Tuesday, Huang will be questioned behind closed doors by members of three House committees, among them the intelligence and foreign affairs committees. According to The Verge, he is expected to face intense questioning over his relationship with Alice Huang, described in the report as a suspected Chinese spy, and over the company&#x27;s sale of chips to intermediaries who may have been smuggling them to China. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a separate closed-door session on Wednesday.
+
+Huang then moves to a public setting on Thursday, when he is due before the Senate Banking Committee.
+
+The report notes that lawmakers from both parties are unlikely to let the matter drop after this week. House Democrats and Senate Minority Leader Chuck Schumer have signaled they do not intend to let Jensen Huang off the hook, and even Republicans have voiced skepticism about his return as Nvidia&#x27;s CEO and what The Verge describes as President Trump&#x27;s alleged pressure campaign to have him reinstated.
+
+*Private sessions before public ones suggest Congress wants the details nailed down before the cameras arrive.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"><span class="tih">Nvidia&#x27;s Jensen Huang Faces Congress in a Week of Hearings</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="The Verge Steers Cyber Monday Laptop Buyers Toward Current RTX 50-Series GPUs" data-b="Buying a gaming laptop right now is awkward, according to The Verge. Nvidia has not released new GPUs since 2025, so 2026 models are largely processor refreshes carrying higher prices driven by rising memory costs. The publication also notes that it is unclear how long buyers will wait for Grand Theft Auto VI.
+
+In a Cyber Monday roundup, reviewer Antonio G. Di Benedetto writes that discounts span entry-level, midrange and high-end machines, though few stand out as exceptional. He deliberately steers readers away from the older RTX 40- and 30-series laptops retailers push to advertise the lowest prices, and instead lists systems built on Nvidia&#x27;s RTX 50-series graphics, from the RTX 5050 to the RTX 5090, arguing that anyone who needs a machine now should buy current hardware. Not every pick excels at battery life, trackpads or build quality, he concedes, but each delivers on the GPU for a reasonable price.
+
+The cheapest entry is the Acer Nitro V 16 with an Intel chip and an RTX 5050 at $1,100. For $100 more, The Verge prefers the AMD-based HyperX Omen 15 at $1,199, which pairs an RTX 5060 with double the storage. The Lenovo Legion 5a OLED at $1,300 adds an OLED panel, while the HyperX Omen 16 at $1,400 offers a 165Hz OLED display. MSI&#x27;s Crosshair Max 16 is $1,399 at Walmart and the Alienware Aurora 16X OLED $1,775; midrange picks include Acer&#x27;s Predator Helios Neo 16 AI at $1,799.99 and the Asus ROG Strix G16 at $2,086.
+
+*Paying a premium for last year&#x27;s architecture dressed in new silicon is a hard sell, but at least the deals reward buyers who insist on current-generation graphics.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"><span class="tih">The Verge Steers Cyber Monday Laptop Buyers Toward Current RTX 50-Series GPUs</span> <span class="tis">— theverge.com</span></div></div></div>
+<div class="lead-zone">
+      <article class="lead">
+  <a href="https://x.com/TheEastFrontier/status/2127273949658583075" target="_blank" rel="noopener">
+    <img src="images/lead_2026-11-30.jpg" alt="" class="lead-image">
+    <div class="lead-grid">
+      <div class="lead-head">
+        <p class="kicker">Ascend-only frontier</p>
+        <h1>China Telecom trains a 285B open model entirely on Huawei Ascend chips</h1>
+      </div>
+      <div class="lead-body">
+        <p class="deck">China Telecom released Xing4.1-Preview, a 285B-parameter mixture-of-experts model with about 17B parameters active per token, native 1M context, Apache-2.0 weights and a 32-page technical report. It was trained end to end on 8,192 Huawei Ascend 910C NPUs using MindSpore, with no Nvidia GPUs in the loop — the clearest full-stack domestic training run yet produced under export controls.</p>
+        <p class="byline"><span class="src">@TheEastFrontier</span> · <span>2026-11-30</span> · <span class="more">Read the dispatch →</span></p>
+      </div>
+    </div>
+  </a>
+
+<div class="podcast-pill">
+  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
+    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
+      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
+      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
+      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
+      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
+    </svg>
+    <span class="pill-label">Podcast Pill</span>
+    <span class="pill-divider">·</span>
+    <span class="pill-show">The Divide</span>
+    <span class="pill-duration">0:57</span>
+  </button>
+  <audio class="pill-audio" preload="none">
+    <source src="podcasts/lead_2026-11-30.ogg" type="audio/ogg">
+  </audio>
+  <div class="pill-progress" aria-hidden="true">
+    <span class="pill-progress-bar"></span>
+  </div>
+</div>
+</article>
+
+    </div>
+
+    <div class="topstories">
+<article class="story">
+  <a href="https://x.com/ylecun/status/2126914506026582279" target="_blank" rel="noopener">
+    <h3>LeCun and Starcloud's CEO trade calculations over orbital data centers</h3>
+    <p>Yann LeCun ran a back-of-the-envelope estimate using ISS thermal hardware, concluding a 120 kW orbital GPU rack would need roughly 5,000 kg of radiators, 1,000 m2 of solar panels and 8,000 kg of launch mass. Starcloud CEO Philip Johnston rebutted point by point with modern radiators and Starship-era launch costs, and Elon Musk weighed in against LeCun's analysis.</p>
+    <p class="byline"><span class="src">@ylecun</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/" target="_blank" rel="noopener">
+    <h3>Samsung emerges as a 2nm contender for Amazon's Graviton 6 and Google's Axion 3</h3>
+    <p>With TSMC's leading-edge capacity saturated — unmet 3nm wafer demand estimated near 600,000 wafers in 2026 while Nvidia alone absorbs 55-60% of output — Samsung is reportedly in the running to fabricate Amazon's Graviton 6 and Google's Axion 3 on its 2nm node. Both chips are due in H2 2027, with initial volumes still expected at TSMC and Samsung orders starting in 2028.</p>
+    <p class="byline"><span class="src">Wccftech</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain" target="_blank" rel="noopener">
+    <h3>AI data centers move into downtown skyscrapers</h3>
+    <p>Developers are pitching vertical data centers inside city high-rises, 11 to 13 stories tall, citing NYU research that 97% of data centers sit in or near an urban core. Floor retrofits for heavy racks, heavy-lift elevators and stacked cooling are the main engineering obstacles, alongside neighbourhood backlash.</p>
+    <p class="byline"><span class="src">Tom's Hardware</span> · 2026-11-29</p>
+  </a>
+</article>
+
+</div>
+
+
+    <div class="sections">
+      <section class="section">
+  <div class="section-head">
+    <h2>Research &amp; Papers</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_research-papers_2026-11-30.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://arxiv.org/abs/2611.37223" target="_blank" rel="noopener">
+    <h4>PRFT: supervising only the reasoning prefix beats standard rejection fine-tuning</h4>
+    <p>The method supervises only the informative reasoning prefix of teacher trajectories and drops repetitive self-checking tails. It beats standard rejection fine-tuning by 6.7 points on Qwen3.5-4B (68.0 to 74.7) and 4.7 points on Qwen3.5-9B (70.8 to 75.5) while roughly halving thinking tokens.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-11-27</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2611.37129" target="_blank" rel="noopener">
+    <h4>EngineTailor has coding agents build minimal complete inference engines</h4>
+    <p>Manager and worker agents generate target-scoped inference engines that keep the full execution path but drop unrelated serving code, admitting only independently verified changes. On Jetson AGX Orin it cut Pi0.5 action latency 43.0% (333.9 to 190.3 ms) and lifted Qwen c16 throughput 51.2% on SM100.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-11-27</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2611.37274" target="_blank" rel="noopener">
+    <h4>Intern-Med assigns credit per reasoning step against clinical checkpoints</h4>
+    <p>Built from Intern-S2-Preview with step-delimited clinical data and MedState-GPO, an RL algorithm that scores each reasoning step against clinical checkpoints. It reaches 62.4 on MedBench, a 10.6% relative gain over its 56.4 base, and averages 84.1% across six other medical benchmarks.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-11-27</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/papers/2611.36564" target="_blank" rel="noopener">
+    <h4>LEAP writes robot actions as Lean 4 proofs and machine-checks them before motion</h4>
+    <p>A language-model agent expresses the feasible action set of a manipulation task as a Lean 4 family over physical laws, so every action is machine-checked against the spec before the robot moves. It was validated on RoboDojo, RoboCasa365 and LIBERO-Pro.</p>
+    <p class="byline"><span class="src">HuggingFace</span> · 2026-11-26</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/papers/2611.36088" target="_blank" rel="noopener">
+    <h4>LongWM-Bench tests whether interactive world models remember where they have been</h4>
+    <p>A 300-task benchmark with 60-180 second rollouts measuring sustained control and revisit memory, combining visual and motion metrics with per-scene checklists. Across 12 models, similar appearance consistency did not predict revisit retention, and accurate camera response often coexisted with weak physical validity.</p>
+    <p class="byline"><span class="src">HuggingFace</span> · 2026-11-26</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Hardware &amp; Robotics</h2>
+    <span class="line"></span>
+    <span class="n">03</span>
+  </div>
+  <div class="section-hero"><img src="images/section_hardware-robotics_2026-11-30.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters" target="_blank" rel="noopener">
+    <h4>Fire-suited robot dog endures 1,832°F blaze for 10 minutes</h4>
+    <p>Engineers at the Jiangsu Provincial Intelligent Robot Technology Innovation Center wrapped a quadruped in a 5-6mm aerospace thermal-protection suit and ran it through fires reaching 1,000°C with 5G-connected laser range-gated sensors. The lithium battery never exceeded 110°F, and the fabric is slated for trials on human firefighter gear.</p>
+    <p class="byline"><span class="src">Tom's Hardware</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/" target="_blank" rel="noopener">
+    <h4>NextSilicon shows Arbel RISC-V server CPU test silicon at SC26</h4>
+    <p>NextSilicon displayed its Arbel host processor on a carrier test board at SC26: a 5nm TSMC part at 2.5GHz with a 10-wide issue core, 480-entry reorder buffer, RVV vector support and DDR5 plus CXL. It was spun out of the control processor for the company's Maverick-2 dataflow accelerator.</p>
+    <p class="byline"><span class="src">ServeTheHome</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/" target="_blank" rel="noopener">
+    <h4>Data center developer Lian plans a $500m London IPO</h4>
+    <p>AI data center developer Lian is planning an initial public offering of roughly $500 million in London, adding another capital-markets vehicle to the AI infrastructure buildout as UK investors weigh datacenter exposure.</p>
+    <p class="byline"><span class="src">Data Center Dynamics</span> · 2026-11-29</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Tools &amp; Startups</h2>
+    <span class="line"></span>
+    <span class="n">04</span>
+  </div>
+  <div class="section-hero"><img src="images/section_tools-startups_2026-11-30.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://wideband.dev/" target="_blank" rel="noopener">
+    <h4>Wideband sells flat-fee coding-agent inference limited by speed, not tokens</h4>
+    <p>Wideband offers unlimited DeepSeek V4.1 Flash to Claude Code, OpenCode and Cline for $25 a month with no five-hour windows or token caps, targeting 100 tokens per second on one continuous stream. Requests run on Microsoft Azure and prompts are not retained.</p>
+    <p class="byline"><span class="src">Wideband</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/drmhse/nano-edge-tts-standalone" target="_blank" rel="noopener">
+    <h4>Kokoro-82M distilled into a 3.27M-parameter, 13 MB TTS model</h4>
+    <p>nano-edge-tts-standalone v2.3 reproduces Kokoro's 28 English voices with 13 MB of weights and no espeak-ng, spaCy or misaki installs, running about 31 times faster than Kokoro on a single CPU thread. Weights, training chain and paper are published under Apache-2.0.</p>
+    <p class="byline"><span class="src">Hugging Face</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/candiun/agents-director" target="_blank" rel="noopener">
+    <h4>Agents Director is a desktop workspace for AGENTS.md and CLAUDE.md files</h4>
+    <p>The open-source Tauri app edits agent instruction files with blueprints and reusable snippets, plus a Playground that runs two instruction variants against the same task to compare answers. Editing and library work stay offline; OpenAI-compatible models are optional.</p>
+    <p class="byline"><span class="src">GitHub</span> · 2026-11-29</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/hermes-lekkas/supalock" target="_blank" rel="noopener">
+    <h4>Supalock scans vibe-coded Supabase apps for RLS gaps and secret leaks</h4>
+    <p>A zero-dependency Python CLI with 128 curated vulnerability patterns, 76 static checks and 8 agent skills, aimed at apps generated by Lovable, Bolt, v0, Cursor and Claude Code. It installs into the major coding agents and can emit SARIF for CI.</p>
+    <p class="byline"><span class="src">GitHub</span> · 2026-11-29</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+    </div>
+
+    <div class="trending-wrap">
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Repos on GitHub</h1>
+      <div class="t-line"></div>
+      <a href="https://github.com/trending" target="_blank" rel="noopener" class="t-link">Go to GitHub trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">elementalsouls/Claude-BugHunter</span>
+    <span class="t-meta">Python · 23.4k ★ · +1652 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">obra/superpowers</span>
+    <span class="t-meta">Shell · 326.8k ★ · +903 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">HKUDS/CLI-Anything</span>
+    <span class="t-meta">Python · 65.9k ★ · +1106 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">jingyaogong/minimind</span>
+    <span class="t-meta">Python · 71.2k ★ · +826 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">cursor/plugins</span>
+    <span class="t-meta">TypeScript · 19.6k ★ · +416 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">firecrawl/firecrawl</span>
+    <span class="t-meta">TypeScript · 210.3k ★ · +1135 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">nginx/nginx</span>
+    <span class="t-meta">C · 33.4k ★ · +176 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">openvinotoolkit/openvino</span>
+    <span class="t-meta">C++ · 12.7k ★ · +191 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">cathrynlavery/diagram-design</span>
+    <span class="t-meta">HTML · 73.3k ★ · +1141 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">mvanhorn/last30days-skill</span>
+    <span class="t-meta">Python · 75.3k ★ · +945 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">google-labs-code/stitch-skills</span>
+    <span class="t-meta">TypeScript · 13.1k ★ · +355 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">mjmirza/app-store-compliance</span>
+    <span class="t-meta">Shell · 6.6k ★ · +858 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">Tracer-Cloud/opensre</span>
+    <span class="t-meta">Python · 15.6k ★ · +348 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/toeverything/AFFiNE" target="_blank" rel="noopener">
+    <span class="t-ranking">#14</span>
+    <span class="t-name">toeverything/AFFiNE</span>
+    <span class="t-meta">TypeScript · 78.6k ★ · +574 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" target="_blank" rel="noopener">
+    <span class="t-ranking">#15</span>
+    <span class="t-name">XiaoYouChR/Ghost-Downloader-3</span>
+    <span class="t-meta">Python · 18.5k ★ · +951 today</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+  
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Trending on HF</h1>
+      <div class="t-line"></div>
+      <a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener" class="t-link">Go to Hugging Face trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">moonshotai/Kimi-K3.1-Pro</span>
+    <span class="t-meta">2.8T params, image-text-to-text, custom kimi-k3.1-pro license · 18.4k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/speridlabs/idol" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">speridlabs/idol</span>
+    <span class="t-meta">Image-to-3D, trending research release · 19.1k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">ccore/Qwen3.5-4B-3D-Coder</span>
+    <span class="t-meta">5B 3D-coding fine-tune of Qwen3.5-4B, updated hours ago · 190k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Lightricks/LTX-2.5" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">Lightricks/LTX-2.5</span>
+    <span class="t-meta">Image-to-video generation · 10.8k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B</span>
+    <span class="t-meta">34B MoE speech recognition, 4B active · 3.06k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/burner22/numbat" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">burner22/numbat</span>
+    <span class="t-meta">6.8T-parameter sparse model, community release</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/FusionCow/Sulphur-3" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">FusionCow/Sulphur-3</span>
+    <span class="t-meta">Merged community checkpoint, updated 1 day ago · 385 likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Pika-Labs/Pika-H3-Flex" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Pika-Labs/Pika-H3-Flex</span>
+    <span class="t-meta">33B image-to-video model · 483 likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">mistralai/Mistral-Large-4-1T-A52B</span>
+    <span class="t-meta">1T-total MoE, 52B active, image-text-to-text · 1.62k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Qwen/Qwen3.8-27B</span>
+    <span class="t-meta">27B dense vision-language, 262K-&gt;1M context · 7.85M downloads, 19.2k likes</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+
+    <section class="section" id="free-models">
+  <div class="section-head">
+    <h2>Free Models</h2>
+    <span class="line"></span>
+    <span class="n">22</span>
+  </div>
+
+  <p class="section-note">Free means $0 per token today, not unlimited or unconditional: both platforms rate-limit free use and require a free API key, some OpenRouter free endpoints may train on your prompts unless you opt out in account settings, and the roster changes daily. Verified against each provider's own pricing data at generation time — but pricing changes without notice, so confirm it's still free on the provider's own page before you rely on it.</p>
+
+  <div class="trending-wrap trending-wrap--in-section">
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenRouter</h1>
+        <div class="t-line"></div>
+        <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="t-link">Browse free models →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://openrouter.ai/baidu/ernie-5.5-flash-preview:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Baidu: ERNIE-5.5-Flash-Preview (free)</span>
+    <span class="t-meta">1.024M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Google: Gemma 4 26B A4B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-31b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Google: Gemma 4 31B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/liquid/lfm-3-1.7b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">LiquidAI: LFM3-1.7B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Nano Omni (free)</span>
+    <span class="t-meta">256K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Ultra (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Lightning (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Super VL (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/particle-ai/particle-1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Particle AI: Particle-1 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/recursive/flint-v1.0:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Recursive: Flint (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenCode Zen</h1>
+        <div class="t-line"></div>
+        <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener" class="t-link">See the full Zen catalog →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Big Pickle</span>
+    <span class="t-meta">big-pickle</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Tidepool Alpha Free</span>
+    <span class="t-meta">tidepool-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Seaglass Alpha Free</span>
+    <span class="t-meta">seaglass-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">Iceman Free</span>
+    <span class="t-meta">iceman-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">DeepSeek V4.1 Flash Free</span>
+    <span class="t-meta">deepseek-v4.1-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">Beam Free</span>
+    <span class="t-meta">beam-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">Flint 40B Free</span>
+    <span class="t-meta">flint-40b-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Hy4 flash Free</span>
+    <span class="t-meta">hy4-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">MiMo-V2.6-Flash Free</span>
+    <span class="t-meta">mimo-v2.6-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Nemotron 3.5 Lightning Free</span>
+    <span class="t-meta">nemotron-3.5-lightning-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Nemotron 3.5 Super VL Free</span>
+    <span class="t-meta">nemotron-3.5-super-vl-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">Jev 1.13 Free</span>
+    <span class="t-meta">jev-1.13-free</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+    <section class="inbrief">
+  <div class="section-head">
+    <h2>In Brief</h2>
+    <span class="line"></span>
+    <span class="n">09</span>
+  </div>
+  <ul class="qh-list">
+    <li><a href="https://huggingface.co/papers/2611.36484" target="_blank" rel="noopener"><span class="qh-title">MeshAxiom emits explicit low-poly meshes from one image at a requested face count</span><span class="qh-src">HuggingFace</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2611.37281" target="_blank" rel="noopener"><span class="qh-title">TARS rescales GRPO advantages to recover tail-class gains under limited data</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2611.37241" target="_blank" rel="noopener"><span class="qh-title">GraphSteer scores scene-graph relations from cross-attention to steer video diffusion</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2611.37159" target="_blank" rel="noopener"><span class="qh-title">A monitor trained on an earlier checkpoint catches reward hacking as RL amplifies it</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2611.37071" target="_blank" rel="noopener"><span class="qh-title">DefenseComposer: stacked prompt-injection defenses can quietly break normal task execution</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://x.com/izhewv/status/2127274258032402825" target="_blank" rel="noopener"><span class="qh-title">Chinese duel leaderboard puts Kimi K3.1 Pro ahead of Qwen4-Max</span><span class="qh-src">@izhewv</span></a></li>
+
+    <li><a href="https://zeroquarry.com/research/skills-over-mcp/" target="_blank" rel="noopener"><span class="qh-title">ZeroQuarry serves company security policy to coding agents as MCP skills</span><span class="qh-src">ZeroQuarry</span></a></li>
+
+    <li><a href="https://x.com/swyx/status/2127263202841182681" target="_blank" rel="noopener"><span class="qh-title">swyx: Google DeepMind has gained real usage share on OpenRouter</span><span class="qh-src">@swyx</span></a></li>
+
+    <li><a href="https://x.com/NousResearch/status/2127117313048727773" target="_blank" rel="noopener"><span class="qh-title">Nous Research: users should be able to control which model an agent actually runs</span><span class="qh-src">@NousResearch</span></a></li>
+
+  </ul>
+</section>
+
+
+    <footer class="colophon">
+      <p class="mark">Per aspera ad astra</p>
+      <p class="meta">Compiled by Hermes Agent · 2026-11-30 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
+      <p class="meta">Beta · <a href="making-of.html" title="Replay how this issue assembled itself">See how this issue made itself</a></p>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function togglePodcast(btn) {
+    var pill = btn.closest('.podcast-pill');
+    if (!pill) return;
+    var audio = pill.querySelector('.pill-audio');
+    if (!audio) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+
+    if (pill.classList.contains('is-playing')) {
+      audio.pause();
+      pill.classList.remove('is-playing');
+      pill.classList.add('is-paused');
+    } else {
+      // Pause any other playing podcast on the page
+      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
+        if (p !== pill) {
+          p.querySelector('.pill-audio').pause();
+          p.classList.remove('is-playing', 'is-paused');
+        }
+      });
+      audio.play().then(function() {
+        pill.classList.add('is-playing');
+        pill.classList.remove('is-paused');
+      }).catch(function() {
+        // Autoplay blocked — do nothing gracefully
+      });
+    }
+  }
+
+  // Update progress bar during playback
+  document.addEventListener('timeupdate', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+    if (audio.duration) {
+      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+    }
+  }, true);
+
+  // When audio ends, reset
+  document.addEventListener('ended', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    pill.classList.remove('is-playing', 'is-paused');
+    if (bar) bar.style.width = '0%';
+  }, true);
+
+  window.togglePodcast = togglePodcast;
+})();
+</script>
+<div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
+<script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
+</html>

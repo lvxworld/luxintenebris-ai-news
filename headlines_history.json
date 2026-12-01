@@ -4,228 +4,6 @@
   },
   "headlines": [
     {
-      "text": "Breadcrumb: record everything on your Mac as AI context",
-      "source": "Innerloop",
-      "date": "2026-10-02",
-      "issue": 99
-    },
-    {
-      "text": "AI Explained: OpenAI says controlling its own models has become 'hell'",
-      "source": "YouTube \u2014 AI Explained",
-      "date": "2026-10-02",
-      "issue": 99
-    },
-    {
-      "text": "Yann LeCun: restricting AI to a few companies is 'neo-obscurantist'",
-      "source": "ylecun",
-      "date": "2026-10-02",
-      "issue": 99
-    },
-    {
-      "text": "Google Research Cogentic produces new proofs on five open problems in theoretical computer science",
-      "source": "Google Research via X (@omarsar0)",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Sam Altman confirms deep OpenAI-Cerebras partnership focused on inference speed",
-      "source": "Sam Altman (X)",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Meta open sources SDK for building your own Muse AI gadgets",
-      "source": "The Verge",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Hugging Face opens multi-harness RL for coding agents: 7 trained models, TRL trainer, proxy \u2014 all public",
-      "source": "Hugging Face",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "NVIDIA introduces 64GB DGX Spark configuration for local AI developers",
-      "source": "NVIDIA Blog",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Where-OPD: spatially guided on-policy self-distillation of MLLMs with synthetic scenes",
-      "source": "arXiv",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "CARM: cancellation-aware response masking for LLM reinforcement learning",
-      "source": "arXiv",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Asynchronous LLM post-training: group-mass capping and convergence analysis",
-      "source": "arXiv",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Feature selective model collapse in diffusion models",
-      "source": "arXiv",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Scaling and distilling text embeddings for better diffusibility",
-      "source": "Hugging Face",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Together AI and Ollama: evaluating open models against real production traffic, not benchmarks",
-      "source": "Together AI",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Karpathy: get better answers out of LLMs with controlled language, diagrams and interactive HTML",
-      "source": "@karpathy",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Karpathy's geography eval: 'Land or Water?' across 16k+ coordinate queries",
-      "source": "@karpathy",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Astribot brings T1 humanoid robot to North America at IROS 2026",
-      "source": "Robotics and Automation News",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Trane adds two 250 MW AI factory cooling reference designs built on NVIDIA DSX platform",
-      "source": "Refindustry",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Inside Omron's next-generation LD mobile robots",
-      "source": "The Robot Report",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Samsung Exynos 2700 2nm smartphone SoC reportedly enters mass production",
-      "source": "Wccftech",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Suno launches Speech: voice and music generated together in one model",
-      "source": "The Verge",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "ChatGPT adds a virtual changing room for clothing try-ons",
-      "source": "The Verge",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Show HN: Television, an open source GUI for your agent harness",
-      "source": "Hacker News",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Show HN: Agent Scrub, a scanner for secrets leaked in coding-agent history",
-      "source": "Hacker News",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Show HN: figma-server, a bridge for agents blocked by Figma's API hostility",
-      "source": "Hacker News",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Green light for Singapore-founded Silicon Box's \u20ac1.3B advanced packaging plant in Novara",
-      "source": "la Repubblica",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "ItaliaAperta.it: an AI assistant that simplifies access to Italy's public administration",
-      "source": "la Repubblica",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "AI skills double in Italian job postings, half of demand now comes from non-IT roles",
-      "source": "la Repubblica",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Aosta Valley launches AiVdA, a free online AI training platform for citizens",
-      "source": "La Stampa",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Mondadori's PLAI moves from startup accelerator to open-innovation hub",
-      "source": "StartupItalia",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "General Intuition raises $220M at $6.2B valuation for physical-world AI models",
-      "source": "Crunchbase News",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Supabase raises $150M led by GIC and acquires database startup Turso",
-      "source": "Crunchbase News",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "PaleBlueDot AI raises $200M Series C at $3.2B valuation for GPU infrastructure",
-      "source": "Tech Startups",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "OpenAI publishes a model guide for building with the GPT-6 family",
-      "source": "OpenAI",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "OpenAI: Chatham Financial cuts trade validation from 30 minutes to under 4 with Codex and GPT-5.6",
-      "source": "OpenAI",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "Google posts its September AI roundup: Gemini 4 Argon, Connected Apps, WeatherNext 3, SynthID Bio",
-      "source": "Google",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
-      "text": "DeepLearning.AI roundup: open-weights GLM-5.3 nears Claude Mythos on vulnerability exploitation",
-      "source": "DeepLearningAI",
-      "date": "2026-10-03",
-      "issue": 100
-    },
-    {
       "text": "ProVer: LLM-judge credit assignment beats GRPO for agent RL training",
       "source": "@omarsar0",
       "date": "2026-10-03",
@@ -12002,6 +11780,228 @@
       "source": "@NousResearch",
       "date": "2026-11-30",
       "issue": 158
+    },
+    {
+      "text": "Sam Altman calls for explicit limits on superintelligence",
+      "source": "sama (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "LeCun calls the superintelligence-limits push 'intellectual arrogance'",
+      "source": "ylecun (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Anthropic publishes lattice cryptography results from unreleased Claude models",
+      "source": "AnthropicAI (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Nuvacore raises $200M Series A at $2.2B to build AI inference CPUs",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Amazon launches AI-native Docs, Sheets and Slides in AWS Quick",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "SCRO-Bench finds MLLMs lack human-like spatial commonsense",
+      "source": "arXiv",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "U-JEPA: multimodal alignment from predictive learning alone",
+      "source": "arXiv",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Youtu-VL 2.0: native multimodal MoE with modality-aware routing and memory",
+      "source": "arXiv",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "JARVIS-Bench tests personal agents on real long-horizon daily traces",
+      "source": "arXiv",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Frontier-aligned SFT targets late-task collapse in long-horizon agents",
+      "source": "arXiv",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Mistral releases Clipstral, an open-weight multimodal retrieval model",
+      "source": "@AIAbove9 (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "BharatGen Patram 1.5: a 7.8B open-weight model for messy paperwork",
+      "source": "@unboxdailyhq (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Open-weight models now take 33% of AI model spending, up from 19%",
+      "source": "@MaxshotAI (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Revolut cut AI coding inference costs ~90% by self-hosting open weights",
+      "source": "@leomaaaaaa (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Nvidia tightens security as Jensen Huang heads to Capitol Hill",
+      "source": "Bloomberg Technology",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Dario Amodei calls for federal AI regulation",
+      "source": "Bloomberg Technology",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Nuvacore CEO outlines bid to challenge the biggest chipmakers",
+      "source": "Bloomberg Technology",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "China imposes export controls on robotics",
+      "source": "The Robot Report",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Samsung prepares first humanoid robot reveal for CES in January",
+      "source": "Quartz",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "NVIDIA and partners power Israel's AI infrastructure buildout",
+      "source": "NVIDIA Newsroom",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Generative Bionics unveils Gene.01 humanoid with full-body tactile sensing",
+      "source": "The Robot Report",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Volvo tests AEON humanoid robots at Belgium plant ahead of 2027 rollout",
+      "source": "Interesting Engineering",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Qisuan Guangqi raises over RMB 500M for optical AI computing",
+      "source": "Tech Startups",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Ripik.ai raises $14M Series B for industrial vision AI",
+      "source": "Tech Startups",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Alike raises $5.5M seed to coordinate AI coding agents",
+      "source": "Tech Startups",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Guangxiang Technology raises for physical AI industrial robots",
+      "source": "Tech Startups",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Caelus Space raises $3M pre-seed to predict building collapses from orbit",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Replay, Don't Resample: off-policy consolidation of long-horizon RL experts",
+      "source": "_akhaliq (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "NVIDIA SANA-Video 2.5 scales hybrid linear attention for efficient audio-video generation",
+      "source": "_akhaliq (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "swyx warns against over-extrapolating AI valuations, invoking 'Minsky moment' framing",
+      "source": "swyx (X)",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "LocalInbox: email app for Mac and iPhone with fully on-device AI",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "PocketLLM Lite: open-source Android app for offline GGUF models",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Adversarial Feed: 100 fresh adversarial tests for AI agents every month",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Solvr pairs two coding agents in one shared session",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Derrick: AI code review specialized for C++ codebases",
+      "source": "Hacker News",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Italy's Now Vision raises \u20ac2M pre-seed for AI agents that monitor construction sites remotely",
+      "source": "EconomyUp",
+      "date": "2026-12-01",
+      "issue": 159
+    },
+    {
+      "text": "Loftyinc Capital closes $60M 'Alpha' fund for African early-stage startups",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "issue": 159
     }
   ]
 }

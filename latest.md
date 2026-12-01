@@ -1,51 +1,73 @@
-# Lux in Tenebris — AI dispatches · November 30, 2026
+# Lux in Tenebris — AI dispatches · December 1, 2026
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
-> Issue No. 158 · https://luxintenebris.news/
+> Issue No. 159 · https://luxintenebris.news/
 
-## Lead Ascend-only frontier: China Telecom trains a 285B open model entirely on Huawei Ascend chips
+## Lead Governance: Sam Altman calls for explicit limits on superintelligence
 
-China Telecom released Xing4.1-Preview, a 285B-parameter mixture-of-experts model with about 17B parameters active per token, native 1M context, Apache-2.0 weights and a 32-page technical report. It was trained end to end on 8,192 Huawei Ascend 910C NPUs using MindSpore, with no Nvidia GPUs in the loop — the clearest full-stack domestic training run yet produced under export controls.
+Sam Altman published a statement arguing AI should expand human potential without diminishing agency, and that development of smarter systems will require explicit limits on how intelligent they can become relative to humans. He says those limits could loosen over time as alignment and monitorability improve, naming both as the immediate bottlenecks.
 
-Source: [@TheEastFrontier](https://x.com/TheEastFrontier/status/2127273949658583075)
+Source: [sama (X)](https://x.com/sama/status/2127475421830852976)
 
 ## Top stories
 
-### LeCun and Starcloud's CEO trade calculations over orbital data centers
+### LeCun calls the superintelligence-limits push 'intellectual arrogance'
 
-Yann LeCun ran a back-of-the-envelope estimate using ISS thermal hardware, concluding a 120 kW orbital GPU rack would need roughly 5,000 kg of radiators, 1,000 m2 of solar panels and 8,000 kg of launch mass. Starcloud CEO Philip Johnston rebutted point by point with modern radiators and Starship-era launch costs, and Elon Musk weighed in against LeCun's analysis.
+Yann LeCun sharply criticized the safety-limits statement from Altman and OpenAI, calling it 'intellectual arrogance dressed up as moral responsibility' and taking aim at safety-focused lab leaders like Anthropic's Dario Amodei. The exchange is a fresh flare-up of the lab-vs-lab safety debate.
 
-Source: [@ylecun](https://x.com/ylecun/status/2126914506026582279)
+Source: [ylecun (X)](https://x.com/ylecun/status/2127510872025100400)
 
-### Samsung emerges as a 2nm contender for Amazon's Graviton 6 and Google's Axion 3
+### Anthropic publishes lattice cryptography results from unreleased Claude models
 
-With TSMC's leading-edge capacity saturated — unmet 3nm wafer demand estimated near 600,000 wafers in 2026 while Nvidia alone absorbs 55-60% of output — Samsung is reportedly in the running to fabricate Amazon's Graviton 6 and Google's Axion 3 on its 2nm node. Both chips are due in H2 2027, with initial volumes still expected at TSMC and Samsung orders starting in 2028.
+Anthropic released four papers describing an algorithm, discovered with unreleased Claude models, that asymptotically speeds up quantum attacks on structured lattice problems underpinning ML-KEM and ML-DSA. The company stresses there is no practical threat to current deployments — it only matters for very large key sizes — and drafts were shared with outside cryptographers and the US government before publication.
 
-Source: [Wccftech](https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/)
+Source: [AnthropicAI (X)](https://x.com/AnthropicAI/status/2127538548119339339)
 
-### AI data centers move into downtown skyscrapers
+### Nuvacore raises $200M Series A at $2.2B to build AI inference CPUs
 
-Developers are pitching vertical data centers inside city high-rises, 11 to 13 stories tall, citing NYU research that 97% of data centers sit in or near an urban core. Floor retrofits for heavy racks, heavy-lift elevators and stacked cooling are the main engineering obstacles, alongside neighbourhood backlash.
+The ex-Apple and Nuvia founders behind Nuvacore — Gerard Williams, John Bruno and Ram Srinivasan — raised over $200M led by Coatue at a $2.2B valuation, with Arm as a strategic investor. The startup is building energy-efficient CPUs for AI inference workloads.
 
-Source: [Tom's Hardware](https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain)
+Source: [TechCrunch](https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/)
+
+### Amazon launches AI-native Docs, Sheets and Slides in AWS Quick
+
+Amazon added AI-native productivity apps to AWS Quick, its AI workspace for businesses, directly challenging Microsoft and Google. Quick Docs enters preview in December, with Sheets and Slides following in January 2027.
+
+Source: [TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)
 
 ## Research & Papers
 
-- **[PRFT: supervising only the reasoning prefix beats standard rejection fine-tuning](https://arxiv.org/abs/2611.37223)** — The method supervises only the informative reasoning prefix of teacher trajectories and drops repetitive self-checking tails. It beats standard rejection fine-tuning by 6.7 points on Qwen3.5-4B (68.0 to 74.7) and 4.7 points on Qwen3.5-9B (70.8 to 75.5) while roughly halving thinking tokens. *(arXiv)*
-- **[EngineTailor has coding agents build minimal complete inference engines](https://arxiv.org/abs/2611.37129)** — Manager and worker agents generate target-scoped inference engines that keep the full execution path but drop unrelated serving code, admitting only independently verified changes. On Jetson AGX Orin it cut Pi0.5 action latency 43.0% (333.9 to 190.3 ms) and lifted Qwen c16 throughput 51.2% on SM100. *(arXiv)*
-- **[Intern-Med assigns credit per reasoning step against clinical checkpoints](https://arxiv.org/abs/2611.37274)** — Built from Intern-S2-Preview with step-delimited clinical data and MedState-GPO, an RL algorithm that scores each reasoning step against clinical checkpoints. It reaches 62.4 on MedBench, a 10.6% relative gain over its 56.4 base, and averages 84.1% across six other medical benchmarks. *(arXiv)*
-- **[LEAP writes robot actions as Lean 4 proofs and machine-checks them before motion](https://huggingface.co/papers/2611.36564)** — A language-model agent expresses the feasible action set of a manipulation task as a Lean 4 family over physical laws, so every action is machine-checked against the spec before the robot moves. It was validated on RoboDojo, RoboCasa365 and LIBERO-Pro. *(HuggingFace)*
-- **[LongWM-Bench tests whether interactive world models remember where they have been](https://huggingface.co/papers/2611.36088)** — A 300-task benchmark with 60-180 second rollouts measuring sustained control and revisit memory, combining visual and motion metrics with per-scene checklists. Across 12 models, similar appearance consistency did not predict revisit retention, and accurate camera response often coexisted with weak physical validity. *(HuggingFace)*
+- **[SCRO-Bench finds MLLMs lack human-like spatial commonsense](https://arxiv.org/abs/2611.40964)** — The benchmark uses occlusion to test whether multimodal LLMs can infer unseen scene content the way humans do, reporting systematic gaps under partial visibility. *(arXiv)*
+- **[U-JEPA: multimodal alignment from predictive learning alone](https://arxiv.org/abs/2611.41048)** — An EMA teacher-student joint-embedding architecture learns aligned multimodal representations without contrastive objectives or negative samples. *(arXiv)*
+- **[Youtu-VL 2.0: native multimodal MoE with modality-aware routing and memory](https://arxiv.org/abs/2611.40926)** — Tencent's native multimodal architecture feeds Qwen3-VL features into a shared decoder interleaving KDA and gated DSA layers, with recurrent states and latent-compressed KV memory; released as Youtu-VL2.0-32B-A4B-Base. *(arXiv)*
+- **[JARVIS-Bench tests personal agents on real long-horizon daily traces](https://arxiv.org/abs/2611.40844)** — A benchmark built on real-user traces evaluates whether personal agents can anticipate needs and infer preferences never explicitly stated. *(arXiv)*
+- **[Frontier-aligned SFT targets late-task collapse in long-horizon agents](https://arxiv.org/abs/2611.40408)** — Instead of outcome-based GRPO or uniform distillation, the paper gives dense feedback on where long-horizon bottlenecks lie, improving recursive self-improvement of agents. *(arXiv)*
+
+## Open Source & Models
+
+- **[Mistral releases Clipstral, an open-weight multimodal retrieval model](https://x.com/AIAbove9/status/2127656027411595348)** — Clipstral aligns images, video clips and multilingual text so a scene described in words retrieves matching footage, reducing reliance on filenames. *(@AIAbove9 (X))*
+- **[BharatGen Patram 1.5: a 7.8B open-weight model for messy paperwork](https://x.com/unboxdailyhq/status/2127655268238635346)** — The India-focused model handles handwritten forms, faded scans and stamped bills with multilingual understanding, and runs locally on a 24 GB GPU. *(@unboxdailyhq (X))*
+- **[Open-weight models now take 33% of AI model spending, up from 19%](https://x.com/MaxshotAI/status/2127655183433752980)** — Spending data shows the open-weight share rising from roughly 19% in Jan-Jun to 33% in Jul-Nov, led by DeepSeek, Kimi/Moonshot, Zai and Qwen. *(@MaxshotAI (X))*
+- **[Revolut cut AI coding inference costs ~90% by self-hosting open weights](https://x.com/leomaaaaaa/status/2127655029708624359)** — Revolut moved coding workloads to open-weight models on its own GPUs, reserving closed frontier models for only the hardest tasks. *(@leomaaaaaa (X))*
+
+## YouTube & Video
+
+- **[Nvidia tightens security as Jensen Huang heads to Capitol Hill](https://www.youtube.com/watch?v=kxLUZJdRd3Q)** — Nvidia has reportedly tightened internal security protocols while its CEO prepares to testify before Congress amid escalating scrutiny of AI chip dominance and export policy. *(Bloomberg Technology)*
+- **[Dario Amodei calls for federal AI regulation](https://www.youtube.com/watch?v=XZsTtGeft4E)** — The Anthropic CEO publicly called for US federal AI regulation, a renewed push by a frontier-lab chief for national oversight of advanced AI systems. *(Bloomberg Technology)*
+- **[Nuvacore CEO outlines bid to challenge the biggest chipmakers](https://www.youtube.com/watch?v=s1AZs2a_pv8)** — The semiconductor startup's CEO discussed its strategy to take on Nvidia, AMD and Intel in the AI accelerator market. *(Bloomberg Technology)*
 
 ## Hardware & Robotics
 
-- **[Fire-suited robot dog endures 1,832°F blaze for 10 minutes](https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters)** — Engineers at the Jiangsu Provincial Intelligent Robot Technology Innovation Center wrapped a quadruped in a 5-6mm aerospace thermal-protection suit and ran it through fires reaching 1,000°C with 5G-connected laser range-gated sensors. The lithium battery never exceeded 110°F, and the fabric is slated for trials on human firefighter gear. *(Tom's Hardware)*
-- **[NextSilicon shows Arbel RISC-V server CPU test silicon at SC26](https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/)** — NextSilicon displayed its Arbel host processor on a carrier test board at SC26: a 5nm TSMC part at 2.5GHz with a 10-wide issue core, 480-entry reorder buffer, RVV vector support and DDR5 plus CXL. It was spun out of the control processor for the company's Maverick-2 dataflow accelerator. *(ServeTheHome)*
-- **[Data center developer Lian plans a $500m London IPO](https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/)** — AI data center developer Lian is planning an initial public offering of roughly $500 million in London, adding another capital-markets vehicle to the AI infrastructure buildout as UK investors weigh datacenter exposure. *(Data Center Dynamics)*
+- **[China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics)** — New MOFCOM announcements cover certain humanoid and legged robots, components, software and development technologies, and could disrupt global robotics supply chains. *(The Robot Report)*
+- **[Samsung prepares first humanoid robot reveal for CES in January](https://qz.com/samsung-first-humanoid-robot-ces-unveil-113026)** — Samsung is preparing to unveil its first internally developed humanoid robot, possibly at CES, marking its entry into the humanoid race, Bloomberg reports. *(Quartz)*
+- **[NVIDIA and partners power Israel's AI infrastructure buildout](https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout)** — NVIDIA, Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 Blackwell and Rubin GPUs plus Grace and Vera CPUs across AI factories phasing in through 2030; media estimates value the project at $20-30 billion. *(NVIDIA Newsroom)*
+- **[Generative Bionics unveils Gene.01 humanoid with full-body tactile sensing](https://www.therobotreport.com/generative-bionics-unveils-humanoid-robot-with-full-body-tactile-sensing/)** — The Italian company's humanoid, built in six months and unveiled at AMD Advancing AI 2026, pairs full-body smart-skin tactile sensing with physics-native AI; first industrial use case is a welding humanoid for Fincantieri shipyards. *(The Robot Report)*
+- **[Volvo tests AEON humanoid robots at Belgium plant ahead of 2027 rollout](https://interestingengineering.com/ai-robotics/volvo-trains-humanoid-robots-to-handle-factory-tasks-targets-production-in-2027)** — Volvo is training wheeled AEON humanoids to support factory workers with production tasks, targeting production integration in 2027. *(Interesting Engineering)*
 
-## Tools & Startups
+## Money & Markets
 
-- **[Wideband sells flat-fee coding-agent inference limited by speed, not tokens](https://wideband.dev/)** — Wideband offers unlimited DeepSeek V4.1 Flash to Claude Code, OpenCode and Cline for $25 a month with no five-hour windows or token caps, targeting 100 tokens per second on one continuous stream. Requests run on Microsoft Azure and prompts are not retained. *(Wideband)*
-- **[Kokoro-82M distilled into a 3.27M-parameter, 13 MB TTS model](https://huggingface.co/drmhse/nano-edge-tts-standalone)** — nano-edge-tts-standalone v2.3 reproduces Kokoro's 28 English voices with 13 MB of weights and no espeak-ng, spaCy or misaki installs, running about 31 times faster than Kokoro on a single CPU thread. Weights, training chain and paper are published under Apache-2.0. *(Hugging Face)*
-- **[Agents Director is a desktop workspace for AGENTS.md and CLAUDE.md files](https://github.com/candiun/agents-director)** — The open-source Tauri app edits agent instruction files with blueprints and reusable snippets, plus a Playground that runs two instruction variants against the same task to compare answers. Editing and library work stay offline; OpenAI-compatible models are optional. *(GitHub)*
-- **[Supalock scans vibe-coded Supabase apps for RLS gaps and secret leaks](https://github.com/hermes-lekkas/supalock)** — A zero-dependency Python CLI with 128 curated vulnerability patterns, 76 static checks and 8 agent skills, aimed at apps generated by Lovable, Bolt, v0, Cursor and Claude Code. It installs into the major coding agents and can emit SARIF for CI. *(GitHub)*
+- **[Qisuan Guangqi raises over RMB 500M for optical AI computing](https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/)** — The Shanghai startup building photonic computing chips for energy-efficient AI inference raised an angel-stage round led by a strategic tech investor with Baidu Ventures participating, bringing cumulative angel financing to nearly RMB 1 billion. *(Tech Startups)*
+- **[Ripik.ai raises $14M Series B for industrial vision AI](https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/)** — Gaja Capital led the round for the Noida-based startup, whose computer vision runs in 250+ steel, cement and mining plants; it is expanding into digital twins and robotics. *(Tech Startups)*
+- **[Alike raises $5.5M seed to coordinate AI coding agents](https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/)** — a16z's Speedrun program and Heartcore Capital backed the San Francisco/London startup building a coordination layer for multiple AI coding agents, alpha-tested with 100+ developers. *(Tech Startups)*
+- **[Guangxiang Technology raises for physical AI industrial robots](https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/)** — Primavera Capital led a pre-Series A worth several hundred million yuan for the Tsinghua-incubated maker of the Phi-Bot X1 adaptive industrial robot, validated on automotive production lines. *(Tech Startups)*
+- **[Caelus Space raises $3M pre-seed to predict building collapses from orbit](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/)** — Verdict Capital backed the Israeli startup, founded by ex-military officers, which applies AI to satellite imagery to predict structural instability, with three paying insurance customers. *(TechCrunch)*

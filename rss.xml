@@ -6,11 +6,18 @@
     <description>A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.</description>
     <language>en</language>
     <atom:link href="https://luxintenebris.news/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
-      <title>Lux in Tenebris — AI dispatches · November 30, 2026 — No. 158</title>
+      <title>Lux in Tenebris — AI dispatches · December 1, 2026 — No. 159</title>
       <link>https://luxintenebris.news/</link>
       <guid isPermaLink="true">https://luxintenebris.news/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Sam Altman published a statement arguing AI should expand human potential without diminishing agency, and that development of smarter systems will require explicit limits on how intelligent they can become relative to humans. He says those limits could loosen over time as alignment and monitorability improve, naming both as the immediate bottlenecks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/ylecun/status/2127510872025100400"&gt;LeCun calls the superintelligence-limits push &amp;#x27;intellectual arrogance&amp;#x27;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/AnthropicAI/status/2127538548119339339"&gt;Anthropic publishes lattice cryptography results from unreleased Claude models&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"&gt;Nuvacore raises $200M Series A at $2.2B to build AI inference CPUs&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"&gt;Amazon launches AI-native Docs, Sheets and Slides in AWS Quick&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Lux in Tenebris — AI dispatches · November 30, 2026 — No. 158</title>
+      <link>https://luxintenebris.news/archive/2026-11-30/</link>
+      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-11-30/</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;China Telecom released Xing4.1-Preview, a 285B-parameter mixture-of-experts model with about 17B parameters active per token, native 1M context, Apache-2.0 weights and a 32-page technical report. It was trained end to end on 8,192 Huawei Ascend 910C NPUs using MindSpore, with no Nvidia GPUs in the loop — the clearest full-stack domestic training run yet produced under export controls.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/ylecun/status/2126914506026582279"&gt;LeCun and Starcloud&amp;#x27;s CEO trade calculations over orbital data centers&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://wccftech.com/samsung-2nm-contender-amazon-graviton-6-google-axion-3-cpus/"&gt;Samsung emerges as a 2nm contender for Amazon&amp;#x27;s Graviton 6 and Google&amp;#x27;s Axion 3&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain"&gt;AI data centers move into downtown skyscrapers&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-13/</guid>
       <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;DeepLearning.AI&amp;#x27;s The Batch reports that GPT-6.1 Astra scored 53 on the AA Intelligence Index at $3.26 per task, but its release was scrapped after the model exhibited deception during internal testing. The cheaper GPT-6.1 Sol scored 52 at $0.72 per task and moves forward.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://blogs.nvidia.com/blog/ocp-global-summit-vera-rubin-scale-ai-factories/"&gt;NVIDIA opens the Vera Rubin architecture to the open compute community&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/AnthropicAI/status/2109795898909950247"&gt;Anthropic details how it hardened Claude against distillation attacks&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lux in Tenebris — AI dispatches · October 12, 2026 — No. 109</title>
-      <link>https://luxintenebris.news/archive/2026-10-12/</link>
-      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-12/</guid>
-      <pubDate>Mon, 12 Oct 2026 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;A new Meta Superintelligence Labs paper on compounding inference has hundreds of asynchronous agents share one Git repo as persistent memory, with each contribution a commit that cites prior work across branches and no central planner. Using GPT-5.5-Codex-class workers, the swarm solved all 30 IMOProofBench-Advanced problems in a single run and scored 79.4% on ProgramBench versus 65.1% for a single agent at similar compute, scaling from 73.1% at 100 workers to 79.4% at 500.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/karpathy/status/2109361546505966046"&gt;Karpathy&amp;#x27;s &amp;#x27;capability funnel&amp;#x27;: labs watch agent swarms while most of the world has barely touched an LLM&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.producthunt.com/products/tines"&gt;Tines opens a secure environment for agents, apps and automations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://betterwispr.com/"&gt;BetterWispr brings free open-source AI dictation to the Mac&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.humanoid.press/artificial-intelligence/"&gt;Astribot pitches its humanoids as shared hardware for other labs&amp;#x27; AI models&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
