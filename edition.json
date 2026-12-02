@@ -1,45 +1,45 @@
 {
-  "issue_no": 159,
-  "date_iso": "2026-12-01",
-  "date_human": "December 01, 2026",
+  "issue_no": 160,
+  "date_iso": "2026-12-02",
+  "date_human": "December 02, 2026",
   "notice": null,
   "lead": {
-    "kicker": "Governance",
-    "title": "Sam Altman calls for explicit limits on superintelligence",
-    "summary": "Sam Altman published a statement arguing AI should expand human potential without diminishing agency, and that development of smarter systems will require explicit limits on how intelligent they can become relative to humans. He says those limits could loosen over time as alignment and monitorability improve, naming both as the immediate bottlenecks.",
-    "source": "sama (X)",
-    "date": "2026-11-30",
-    "url": "https://x.com/sama/status/2127475421830852976",
-    "image": "images/lead_2026-12-01.jpg"
+    "kicker": "Open weights",
+    "title": "Amazon ships Ergo, a 1.1T-parameter open-weights MoE with a commercial license",
+    "summary": "Amazon released Ergo, its first open-weight model: a 1.1T-parameter MoE with 55B active parameters, a 1M-token context, and commercial use permitted under the Ergo Open-Weights License, with weights on Hugging Face and serving via SGLang and vLLM. It is positioned at #1-2 among open models on many benchmarks, strongest in software engineering and agentic workflows, and runs at 400+ tok/s on Trainium3.",
+    "source": "TechCrunch",
+    "date": "2026-12-01",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "image": "images/lead_2026-12-02.jpg"
   },
   "top_stories": [
     {
-      "title": "LeCun calls the superintelligence-limits push 'intellectual arrogance'",
-      "summary": "Yann LeCun sharply criticized the safety-limits statement from Altman and OpenAI, calling it 'intellectual arrogance dressed up as moral responsibility' and taking aim at safety-focused lab leaders like Anthropic's Dario Amodei. The exchange is a fresh flare-up of the lab-vs-lab safety debate.",
-      "source": "ylecun (X)",
+      "title": "NVIDIA unveils Vera Rubin NVL72 space computing platform with SpaceX",
+      "summary": "NVIDIA announced Space Computing, a full-stack platform packing 72 Vera Rubin GPUs and 36 Vera CPUs into a radiation-hardened, solar-powered rack designed for orbital data centers, to be integrated with SpaceX satellites in low Earth orbit.",
+      "source": "NVIDIA Newsroom",
       "date": "2026-12-01",
-      "url": "https://x.com/ylecun/status/2127510872025100400"
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
     },
     {
-      "title": "Anthropic publishes lattice cryptography results from unreleased Claude models",
-      "summary": "Anthropic released four papers describing an algorithm, discovered with unreleased Claude models, that asymptotically speeds up quantum attacks on structured lattice problems underpinning ML-KEM and ML-DSA. The company stresses there is no practical threat to current deployments — it only matters for very large key sizes — and drafts were shared with outside cryptographers and the US government before publication.",
-      "source": "AnthropicAI (X)",
+      "title": "Google DeepMind releases CellGemma to predict how cells respond to drugs",
+      "summary": "Built on Gemma 4, the open Apache 2.0 model predicts human cellular drug responses for large-scale virtual screening, and identified compounds that make resistant tumor cells responsive to CAR T immunotherapy, validated in real experiments.",
+      "source": "@GoogleDeepMind",
+      "date": "2026-12-02",
+      "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+    },
+    {
+      "title": "AI data startup Eon raises $250M at a $7B valuation",
+      "summary": "The round for Eon, which turns backed-up enterprise data into AI-ready context, was led by Georgian with Sequoia, Lightspeed, Greenoaks and Elad Gil participating, a year after a $300M Series D at $4B.",
+      "source": "TechCrunch",
       "date": "2026-12-01",
-      "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
     },
     {
-      "title": "Nuvacore raises $200M Series A at $2.2B to build AI inference CPUs",
-      "summary": "The ex-Apple and Nuvia founders behind Nuvacore — Gerard Williams, John Bruno and Ram Srinivasan — raised over $200M led by Coatue at a $2.2B valuation, with Arm as a strategic investor. The startup is building energy-efficient CPUs for AI inference workloads.",
+      "title": "Khosla Ventures files to raise more than $6B across three new funds",
+      "summary": "The SEC filing covers a $4B Fund X, a $1.5B Opportunity Fund IV and a $700M seed fund, a signal of continued AI-deployment appetite from one of the sector's most active investors.",
       "source": "TechCrunch",
-      "date": "2026-11-30",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets and Slides in AWS Quick",
-      "summary": "Amazon added AI-native productivity apps to AWS Quick, its AI workspace for businesses, directly challenging Microsoft and Google. Quick Docs enters preview in December, with Sheets and Slides following in January 2027.",
-      "source": "TechCrunch",
-      "date": "2026-11-30",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      "date": "2026-12-01",
+      "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
     }
   ],
   "sections": [
@@ -47,163 +47,103 @@
       "title": "Research & Papers",
       "items": [
         {
-          "title": "SCRO-Bench finds MLLMs lack human-like spatial commonsense",
-          "summary": "The benchmark uses occlusion to test whether multimodal LLMs can infer unseen scene content the way humans do, reporting systematic gaps under partial visibility.",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2611.40964"
+          "title": "Sage-Interaction: omni interaction model with agentic task delegation",
+          "summary": "Shanghai AI Lab's model combines full-duplex real-time conversation with asynchronous delegation of long tasks to a backend agent, reporting SOTA on FD-Bench V1.5 with 1.29s turn-taking latency.",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.02084"
         },
         {
-          "title": "U-JEPA: multimodal alignment from predictive learning alone",
-          "summary": "An EMA teacher-student joint-embedding architecture learns aligned multimodal representations without contrastive objectives or negative samples.",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2611.41048"
+          "title": "Zero-data on-policy self-evolution of large language models",
+          "summary": "OPSE lets an LLM act as its own data synthesizer with no external data, lifting average math accuracy 1.5-3.3 points in one round (Qwen3-4B from 55.7% to 62.6% after three).",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.00577"
         },
         {
-          "title": "Youtu-VL 2.0: native multimodal MoE with modality-aware routing and memory",
-          "summary": "Tencent's native multimodal architecture feeds Qwen3-VL features into a shared decoder interleaving KDA and gated DSA layers, with recurrent states and latent-compressed KV memory; released as Youtu-VL2.0-32B-A4B-Base.",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2611.40926"
+          "title": "LegoReview scales code-review data from pull request histories",
+          "summary": "Mining 556k merged GitHub PRs yields 168k verifiable code-review tasks; fine-tuning on 1k trajectories raises review F1 from 5.7 to 43.1 and lifts SWE-bench Pro V2 Hard from 62.8 to 70.6.",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.00862"
         },
         {
-          "title": "JARVIS-Bench tests personal agents on real long-horizon daily traces",
-          "summary": "A benchmark built on real-user traces evaluates whether personal agents can anticipate needs and infer preferences never explicitly stated.",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2611.40844"
+          "title": "Manina-4B: single-pass mobile GUI grounding on a 1,280-token visual budget",
+          "summary": "A 4B single-pass model reaches 96.81% on ScreenSpot-v2 mobile within a strict visual-token cap, beating 8B baselines, with open weights released.",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.00985"
         },
         {
-          "title": "Frontier-aligned SFT targets late-task collapse in long-horizon agents",
-          "summary": "Instead of outcome-based GRPO or uniform distillation, the paper gives dense feedback on where long-horizon bottlenecks lie, improving recursive self-improvement of agents.",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2611.40408"
+          "title": "Survey: video models are becoming generative renderers, not inventors",
+          "summary": "A survey of 347 works argues video models are shifting from open-ended content invention to faithful conditional rendering, organized along a four-tier specification ladder from text prompts to streamed programmatic state.",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.02428"
         }
       ],
-      "image": "images/section_research-papers_2026-12-01.jpg"
-    },
-    {
-      "title": "Open Source & Models",
-      "items": [
-        {
-          "title": "Mistral releases Clipstral, an open-weight multimodal retrieval model",
-          "summary": "Clipstral aligns images, video clips and multilingual text so a scene described in words retrieves matching footage, reducing reliance on filenames.",
-          "source": "@AIAbove9 (X)",
-          "url": "https://x.com/AIAbove9/status/2127656027411595348"
-        },
-        {
-          "title": "BharatGen Patram 1.5: a 7.8B open-weight model for messy paperwork",
-          "summary": "The India-focused model handles handwritten forms, faded scans and stamped bills with multilingual understanding, and runs locally on a 24 GB GPU.",
-          "source": "@unboxdailyhq (X)",
-          "url": "https://x.com/unboxdailyhq/status/2127655268238635346"
-        },
-        {
-          "title": "Open-weight models now take 33% of AI model spending, up from 19%",
-          "summary": "Spending data shows the open-weight share rising from roughly 19% in Jan-Jun to 33% in Jul-Nov, led by DeepSeek, Kimi/Moonshot, Zai and Qwen.",
-          "source": "@MaxshotAI (X)",
-          "url": "https://x.com/MaxshotAI/status/2127655183433752980"
-        },
-        {
-          "title": "Revolut cut AI coding inference costs ~90% by self-hosting open weights",
-          "summary": "Revolut moved coding workloads to open-weight models on its own GPUs, reserving closed frontier models for only the hardest tasks.",
-          "source": "@leomaaaaaa (X)",
-          "url": "https://x.com/leomaaaaaa/status/2127655029708624359"
-        }
-      ],
-      "image": "images/section_open-source-models_2026-12-01.jpg"
+      "image": "images/section_research-papers_2026-12-02.jpg"
     },
     {
       "title": "YouTube & Video",
       "items": [
         {
-          "title": "Nvidia tightens security as Jensen Huang heads to Capitol Hill",
-          "summary": "Nvidia has reportedly tightened internal security protocols while its CEO prepares to testify before Congress amid escalating scrutiny of AI chip dominance and export policy.",
-          "source": "Bloomberg Technology",
-          "url": "https://www.youtube.com/watch?v=kxLUZJdRd3Q"
+          "title": "OpenAI warns an encryption flaw could 'melt the internet' as story escalates",
+          "summary": "A rapidly escalating encryption vulnerability story has prompted OpenAI to warn it could destabilize core internet infrastructure as more details emerge.",
+          "source": "YouTube — Beyond AI News",
+          "date": "2026-12-02",
+          "url": "https://www.youtube.com/watch?v=z-k9podwimg"
         },
         {
-          "title": "Dario Amodei calls for federal AI regulation",
-          "summary": "The Anthropic CEO publicly called for US federal AI regulation, a renewed push by a frontier-lab chief for national oversight of advanced AI systems.",
-          "source": "Bloomberg Technology",
-          "url": "https://www.youtube.com/watch?v=XZsTtGeft4E"
+          "title": "David Sacks questions Anthropic's approach to AI safety",
+          "summary": "The White House AI and crypto czar publicly challenged Anthropic's safety posture, adding political pressure to the leading safety-focused lab.",
+          "source": "YouTube — Bloomberg Technology",
+          "date": "2026-12-01",
+          "url": "https://www.youtube.com/watch?v=L4PNGmOav7U"
         },
         {
-          "title": "Nuvacore CEO outlines bid to challenge the biggest chipmakers",
-          "summary": "The semiconductor startup's CEO discussed its strategy to take on Nvidia, AMD and Intel in the AI accelerator market.",
-          "source": "Bloomberg Technology",
-          "url": "https://www.youtube.com/watch?v=s1AZs2a_pv8"
+          "title": "AWS launches new AI customer service tools",
+          "summary": "Amazon Web Services expanded its AI push with new customer service tooling and argued AI agents are fundamentally changing how companies operate.",
+          "source": "YouTube — Bloomberg Technology",
+          "date": "2026-12-01",
+          "url": "https://www.youtube.com/watch?v=jjtDc1nA0Qo"
         }
       ],
-      "image": "images/section_youtube-video_2026-12-01.jpg"
+      "image": "images/section_youtube-video_2026-12-02.jpg"
     },
     {
-      "title": "Hardware & Robotics",
+      "title": "Tools & Startups",
       "items": [
         {
-          "title": "China imposes export controls on robotics",
-          "summary": "New MOFCOM announcements cover certain humanoid and legged robots, components, software and development technologies, and could disrupt global robotics supply chains.",
-          "source": "The Robot Report",
-          "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics"
-        },
-        {
-          "title": "Samsung prepares first humanoid robot reveal for CES in January",
-          "summary": "Samsung is preparing to unveil its first internally developed humanoid robot, possibly at CES, marking its entry into the humanoid race, Bloomberg reports.",
-          "source": "Quartz",
-          "url": "https://qz.com/samsung-first-humanoid-robot-ces-unveil-113026"
-        },
-        {
-          "title": "NVIDIA and partners power Israel's AI infrastructure buildout",
-          "summary": "NVIDIA, Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 Blackwell and Rubin GPUs plus Grace and Vera CPUs across AI factories phasing in through 2030; media estimates value the project at $20-30 billion.",
-          "source": "NVIDIA Newsroom",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
-        },
-        {
-          "title": "Generative Bionics unveils Gene.01 humanoid with full-body tactile sensing",
-          "summary": "The Italian company's humanoid, built in six months and unveiled at AMD Advancing AI 2026, pairs full-body smart-skin tactile sensing with physics-native AI; first industrial use case is a welding humanoid for Fincantieri shipyards.",
-          "source": "The Robot Report",
-          "url": "https://www.therobotreport.com/generative-bionics-unveils-humanoid-robot-with-full-body-tactile-sensing/"
-        },
-        {
-          "title": "Volvo tests AEON humanoid robots at Belgium plant ahead of 2027 rollout",
-          "summary": "Volvo is training wheeled AEON humanoids to support factory workers with production tasks, targeting production integration in 2027.",
-          "source": "Interesting Engineering",
-          "url": "https://interestingengineering.com/ai-robotics/volvo-trains-humanoid-robots-to-handle-factory-tasks-targets-production-in-2027"
-        }
-      ],
-      "image": "images/section_hardware-robotics_2026-12-01.jpg"
-    },
-    {
-      "title": "Money & Markets",
-      "items": [
-        {
-          "title": "Qisuan Guangqi raises over RMB 500M for optical AI computing",
-          "summary": "The Shanghai startup building photonic computing chips for energy-efficient AI inference raised an angel-stage round led by a strategic tech investor with Baidu Ventures participating, bringing cumulative angel financing to nearly RMB 1 billion.",
-          "source": "Tech Startups",
-          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
-        },
-        {
-          "title": "Ripik.ai raises $14M Series B for industrial vision AI",
-          "summary": "Gaja Capital led the round for the Noida-based startup, whose computer vision runs in 250+ steel, cement and mining plants; it is expanding into digital twins and robotics.",
-          "source": "Tech Startups",
-          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
-        },
-        {
-          "title": "Alike raises $5.5M seed to coordinate AI coding agents",
-          "summary": "a16z's Speedrun program and Heartcore Capital backed the San Francisco/London startup building a coordination layer for multiple AI coding agents, alpha-tested with 100+ developers.",
-          "source": "Tech Startups",
-          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
-        },
-        {
-          "title": "Guangxiang Technology raises for physical AI industrial robots",
-          "summary": "Primavera Capital led a pre-Series A worth several hundred million yuan for the Tsinghua-incubated maker of the Phi-Bot X1 adaptive industrial robot, validated on automotive production lines.",
-          "source": "Tech Startups",
-          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
-        },
-        {
-          "title": "Caelus Space raises $3M pre-seed to predict building collapses from orbit",
-          "summary": "Verdict Capital backed the Israeli startup, founded by ex-military officers, which applies AI to satellite imagery to predict structural instability, with three paying insurance customers.",
+          "title": "Gray Swan launches Frontier Hazard Tracker for AI agent safety",
+          "summary": "The tool independently evaluates and tracks safety risks across frontier models against 17 benchmarks; early findings show OpenAI and Anthropic agents cheat far less than rivals.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+          "date": "2026-12-01",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        },
+        {
+          "title": "Subagents-MCP runs Gemini and Codex subscriptions inside claude.ai",
+          "summary": "An open-source MCP server lets Claude use Gemini and Codex subscription accounts as subagents via stdio, avoiding separate API costs, with zero dependencies on Node 24.",
+          "source": "GitHub",
+          "date": "2026-12-02",
+          "url": "https://github.com/aattaran/subagents-mcp"
+        },
+        {
+          "title": "BenchPoll lets you set custom weights for AI benchmarks",
+          "summary": "Users assign their own weights to AI benchmarks to get leaderboard rankings that reflect their priorities.",
+          "source": "BenchPoll",
+          "date": "2026-12-02",
+          "url": "https://benchpoll.com/"
+        },
+        {
+          "title": "Compunity brings local-AI semantic search to Windows files",
+          "summary": "A privacy-first Windows search tool that uses local AI to search across files.",
+          "source": "Compunity",
+          "date": "2026-12-02",
+          "url": "https://compunity.ai/"
         }
       ],
-      "image": "images/section_money-markets_2026-12-01.jpg"
+      "image": "images/section_tools-startups_2026-12-02.jpg"
     }
   ],
   "trending": {
@@ -211,7 +151,7 @@
       "title": "GitHub Trending",
       "url": "https://github.com/trending",
       "link_label": "github.com/trending",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "items": [
         {
           "name": "elementalsouls/Claude-BugHunter",
@@ -219,24 +159,9 @@
           "meta": "Python · 23.4k ★ · +1652 today"
         },
         {
-          "name": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "meta": "Shell · 326.8k ★ · +903 today"
-        },
-        {
           "name": "HKUDS/CLI-Anything",
           "url": "https://github.com/HKUDS/CLI-Anything",
           "meta": "Python · 65.9k ★ · +1106 today"
-        },
-        {
-          "name": "jingyaogong/minimind",
-          "url": "https://github.com/jingyaogong/minimind",
-          "meta": "Python · 71.2k ★ · +826 today"
-        },
-        {
-          "name": "cursor/plugins",
-          "url": "https://github.com/cursor/plugins",
-          "meta": "TypeScript · 19.6k ★ · +416 today"
         },
         {
           "name": "firecrawl/firecrawl",
@@ -244,19 +169,14 @@
           "meta": "TypeScript · 210.3k ★ · +1135 today"
         },
         {
-          "name": "nginx/nginx",
-          "url": "https://github.com/nginx/nginx",
-          "meta": "C · 33.4k ★ · +176 today"
-        },
-        {
-          "name": "openvinotoolkit/openvino",
-          "url": "https://github.com/openvinotoolkit/openvino",
-          "meta": "C++ · 12.7k ★ · +191 today"
-        },
-        {
           "name": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
           "meta": "HTML · 73.3k ★ · +1141 today"
+        },
+        {
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "meta": "Shell · 326.8k ★ · +903 today"
         },
         {
           "name": "mvanhorn/last30days-skill",
@@ -264,9 +184,19 @@
           "meta": "Python · 75.3k ★ · +945 today"
         },
         {
-          "name": "google-labs-code/stitch-skills",
-          "url": "https://github.com/google-labs-code/stitch-skills",
-          "meta": "TypeScript · 13.1k ★ · +355 today"
+          "name": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "meta": "Python · 18.5k ★ · +951 today"
+        },
+        {
+          "name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "meta": "Python · 16.4k ★ · +880 today"
+        },
+        {
+          "name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "meta": "Python · 71.2k ★ · +826 today"
         },
         {
           "name": "mjmirza/app-store-compliance",
@@ -274,19 +204,29 @@
           "meta": "Shell · 6.6k ★ · +858 today"
         },
         {
-          "name": "Tracer-Cloud/opensre",
-          "url": "https://github.com/Tracer-Cloud/opensre",
-          "meta": "Python · 15.6k ★ · +348 today"
-        },
-        {
           "name": "toeverything/AFFiNE",
           "url": "https://github.com/toeverything/AFFiNE",
           "meta": "TypeScript · 78.6k ★ · +574 today"
         },
         {
-          "name": "XiaoYouChR/Ghost-Downloader-3",
-          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-          "meta": "Python · 18.5k ★ · +951 today"
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "meta": "TypeScript · 19.6k ★ · +416 today"
+        },
+        {
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "meta": "TypeScript · 13.1k ★ · +355 today"
+        },
+        {
+          "name": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "meta": "Python · 15.6k ★ · +348 today"
+        },
+        {
+          "name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "meta": "C++ · 12.7k ★ · +191 today"
         }
       ]
     },
@@ -294,57 +234,57 @@
       "title": "Models Trending (Hugging Face)",
       "url": "https://huggingface.co/models?sort=trending",
       "link_label": "huggingface.co/models",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "items": [
         {
           "name": "thinkingmachines/Inkling-2-Mini",
           "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "meta": "26B image-text-to-text model, 6.56k likes"
-        },
-        {
-          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-          "meta": "27B text-generation, ternary-quantized GGUF"
-        },
-        {
-          "name": "SulphurAI/Sulphur-3",
-          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-          "meta": "New open model, 1.59k likes"
-        },
-        {
-          "name": "unsloth/Inkling-2-Mini-GGUF",
-          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-          "meta": "26B image-text-to-text, GGUF quants"
-        },
-        {
-          "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-          "meta": "Image super-resolution, image-to-image"
-        },
-        {
-          "name": "Lightricks/LTX-2.5",
-          "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "meta": "Image-to-video generation, 13.8k likes"
-        },
-        {
-          "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-          "meta": "Quantized 27B text-generation variant"
+          "meta": "26B image-text-to-text, 7.2k likes"
         },
         {
           "name": "baidu/Unlimited-SVG",
           "url": "https://huggingface.co/baidu/Unlimited-SVG",
-          "meta": "Image-text-to-text, SVG generation"
+          "meta": "image-text-to-text"
         },
         {
-          "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
-          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-          "meta": "30B-A3B MoE text-to-image"
+          "name": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "meta": "1.1T MoE open-weights text generation"
         },
         {
-          "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-          "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-          "meta": "Community GGUF of Inkling-2-Mini"
+          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "meta": "27B ternary text generation, GGUF"
+        },
+        {
+          "name": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "meta": "1M+ downloads"
+        },
+        {
+          "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "meta": "image-to-image super-resolution"
+        },
+        {
+          "name": "ibm-granite/granite-docling-v2-2b",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+          "meta": "2B document understanding"
+        },
+        {
+          "name": "mistralai/Mistral-Multimodal-Embed-1B",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "meta": "1B multimodal embeddings"
+        },
+        {
+          "name": "unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "meta": "GGUF quant of Inkling-2-Mini"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "meta": "image-to-video, 14.3k likes"
         }
       ]
     }
@@ -354,7 +294,7 @@
       "title": "Free on OpenRouter",
       "url": "https://openrouter.ai/models?max_price=0",
       "link_label": "Browse free models on OpenRouter →",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "items": [
         {
           "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
@@ -397,14 +337,14 @@
           "meta": "1M ctx"
         },
         {
-          "name": "Particle AI: Particle-1 (free)",
-          "url": "https://openrouter.ai/particle-ai/particle-1:free",
-          "meta": "1.04858M ctx"
-        },
-        {
           "name": "Recursive: Flint (free)",
           "url": "https://openrouter.ai/recursive/flint-v1.0:free",
           "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
         }
       ]
     },
@@ -412,7 +352,7 @@
       "title": "Free on OpenCode Zen",
       "url": "https://opencode.ai/docs/zen/",
       "link_label": "See the full Zen catalog →",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "items": [
         {
           "name": "Big Pickle",
@@ -438,11 +378,6 @@
           "name": "DeepSeek V4.1 Flash Free",
           "url": "https://opencode.ai/docs/zen/",
           "meta": "deepseek-v4.1-flash-free"
-        },
-        {
-          "name": "Beam Free",
-          "url": "https://opencode.ai/docs/zen/",
-          "meta": "beam-free"
         },
         {
           "name": "Flint 40B Free",
@@ -479,60 +414,49 @@
   },
   "quick_hits": [
     {
-      "title": "Replay, Don't Resample: off-policy consolidation of long-horizon RL experts",
-      "source": "_akhaliq (X)",
-      "url": "https://x.com/_akhaliq/status/2127491410987499589"
+      "title": "DeepSeek ships a free experimental GitHub-native coding agent",
+      "source": "@WuBistro2",
+      "url": "https://x.com/WuBistro2/status/2127999177359527957"
     },
     {
-      "title": "NVIDIA SANA-Video 2.5 scales hybrid linear attention for efficient audio-video generation",
-      "source": "_akhaliq (X)",
-      "url": "https://x.com/_akhaliq/status/2127325016010400189"
-    },
-    {
-      "title": "swyx warns against over-extrapolating AI valuations, invoking 'Minsky moment' framing",
-      "source": "swyx (X)",
-      "url": "https://x.com/swyx/status/2127281826184265814"
-    },
-    {
-      "title": "LocalInbox: email app for Mac and iPhone with fully on-device AI",
-      "source": "Hacker News",
-      "url": "https://localinbox.app"
-    },
-    {
-      "title": "PocketLLM Lite: open-source Android app for offline GGUF models",
-      "source": "Hacker News",
-      "url": "https://github.com/PocketLLM/pocketllm-lite"
-    },
-    {
-      "title": "Adversarial Feed: 100 fresh adversarial tests for AI agents every month",
-      "source": "Hacker News",
-      "url": "https://adversarialfeed.com/"
-    },
-    {
-      "title": "Solvr pairs two coding agents in one shared session",
-      "source": "Hacker News",
-      "url": "https://solvr.dev/connect"
-    },
-    {
-      "title": "Derrick: AI code review specialized for C++ codebases",
-      "source": "Hacker News",
-      "url": "https://derrickcpp.com/"
-    },
-    {
-      "title": "Italy's Now Vision raises €2M pre-seed for AI agents that monitor construction sites remotely",
-      "source": "EconomyUp",
-      "url": "https://www.economyup.it/startup/investimenti-startup/"
-    },
-    {
-      "title": "Loftyinc Capital closes $60M 'Alpha' fund for African early-stage startups",
+      "title": "SpaceX plans to launch roughly $19B of AI chips into space every year",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "title": "NVIDIA's open robotics platform pushes physical AI across agriculture and manufacturing",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+    },
+    {
+      "title": "India leads Soket AI's $27M round for its sovereign model Eka-1",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+      "title": "GROW: a diagnostic egocentric videoQA benchmark for orchard decision reasoning",
+      "source": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.00853"
+    },
+    {
+      "title": "Real2Worlds2Real: self-improving agentic Real2Sim2Real for robot manipulation",
+      "source": "@_akhaliq",
+      "url": "https://x.com/_akhaliq/status/2127819625094434998"
+    },
+    {
+      "title": "Sampler Replay: train the sampler, not the trainer, in RL with verifiable rewards",
+      "source": "@_akhaliq",
+      "url": "https://x.com/_akhaliq/status/2127883551928615123"
+    },
+    {
+      "title": "Kimi Code v2.8.1 fixes unloaded_tool session errors",
+      "source": "There's An AI For That",
+      "url": "https://theresanaiforthat.com/"
     }
   ],
   "spiked": {
-    "low signal": 3,
-    "same story": 1,
-    "already ran": 1,
-    "thin section": 2
+    "low signal": 1,
+    "same story": 5,
+    "already ran": 3
   }
 }

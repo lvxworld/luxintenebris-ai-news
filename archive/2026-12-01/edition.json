@@ -1,0 +1,538 @@
+{
+  "issue_no": 159,
+  "date_iso": "2026-12-01",
+  "date_human": "December 01, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "Governance",
+    "title": "Sam Altman calls for explicit limits on superintelligence",
+    "summary": "Sam Altman published a statement arguing AI should expand human potential without diminishing agency, and that development of smarter systems will require explicit limits on how intelligent they can become relative to humans. He says those limits could loosen over time as alignment and monitorability improve, naming both as the immediate bottlenecks.",
+    "source": "sama (X)",
+    "date": "2026-11-30",
+    "url": "https://x.com/sama/status/2127475421830852976",
+    "image": "images/lead_2026-12-01.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "LeCun calls the superintelligence-limits push 'intellectual arrogance'",
+      "summary": "Yann LeCun sharply criticized the safety-limits statement from Altman and OpenAI, calling it 'intellectual arrogance dressed up as moral responsibility' and taking aim at safety-focused lab leaders like Anthropic's Dario Amodei. The exchange is a fresh flare-up of the lab-vs-lab safety debate.",
+      "source": "ylecun (X)",
+      "date": "2026-12-01",
+      "url": "https://x.com/ylecun/status/2127510872025100400"
+    },
+    {
+      "title": "Anthropic publishes lattice cryptography results from unreleased Claude models",
+      "summary": "Anthropic released four papers describing an algorithm, discovered with unreleased Claude models, that asymptotically speeds up quantum attacks on structured lattice problems underpinning ML-KEM and ML-DSA. The company stresses there is no practical threat to current deployments — it only matters for very large key sizes — and drafts were shared with outside cryptographers and the US government before publication.",
+      "source": "AnthropicAI (X)",
+      "date": "2026-12-01",
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+    },
+    {
+      "title": "Nuvacore raises $200M Series A at $2.2B to build AI inference CPUs",
+      "summary": "The ex-Apple and Nuvia founders behind Nuvacore — Gerard Williams, John Bruno and Ram Srinivasan — raised over $200M led by Coatue at a $2.2B valuation, with Arm as a strategic investor. The startup is building energy-efficient CPUs for AI inference workloads.",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets and Slides in AWS Quick",
+      "summary": "Amazon added AI-native productivity apps to AWS Quick, its AI workspace for businesses, directly challenging Microsoft and Google. Quick Docs enters preview in December, with Sheets and Slides following in January 2027.",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "SCRO-Bench finds MLLMs lack human-like spatial commonsense",
+          "summary": "The benchmark uses occlusion to test whether multimodal LLMs can infer unseen scene content the way humans do, reporting systematic gaps under partial visibility.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40964"
+        },
+        {
+          "title": "U-JEPA: multimodal alignment from predictive learning alone",
+          "summary": "An EMA teacher-student joint-embedding architecture learns aligned multimodal representations without contrastive objectives or negative samples.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41048"
+        },
+        {
+          "title": "Youtu-VL 2.0: native multimodal MoE with modality-aware routing and memory",
+          "summary": "Tencent's native multimodal architecture feeds Qwen3-VL features into a shared decoder interleaving KDA and gated DSA layers, with recurrent states and latent-compressed KV memory; released as Youtu-VL2.0-32B-A4B-Base.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40926"
+        },
+        {
+          "title": "JARVIS-Bench tests personal agents on real long-horizon daily traces",
+          "summary": "A benchmark built on real-user traces evaluates whether personal agents can anticipate needs and infer preferences never explicitly stated.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40844"
+        },
+        {
+          "title": "Frontier-aligned SFT targets late-task collapse in long-horizon agents",
+          "summary": "Instead of outcome-based GRPO or uniform distillation, the paper gives dense feedback on where long-horizon bottlenecks lie, improving recursive self-improvement of agents.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40408"
+        }
+      ],
+      "image": "images/section_research-papers_2026-12-01.jpg"
+    },
+    {
+      "title": "Open Source & Models",
+      "items": [
+        {
+          "title": "Mistral releases Clipstral, an open-weight multimodal retrieval model",
+          "summary": "Clipstral aligns images, video clips and multilingual text so a scene described in words retrieves matching footage, reducing reliance on filenames.",
+          "source": "@AIAbove9 (X)",
+          "url": "https://x.com/AIAbove9/status/2127656027411595348"
+        },
+        {
+          "title": "BharatGen Patram 1.5: a 7.8B open-weight model for messy paperwork",
+          "summary": "The India-focused model handles handwritten forms, faded scans and stamped bills with multilingual understanding, and runs locally on a 24 GB GPU.",
+          "source": "@unboxdailyhq (X)",
+          "url": "https://x.com/unboxdailyhq/status/2127655268238635346"
+        },
+        {
+          "title": "Open-weight models now take 33% of AI model spending, up from 19%",
+          "summary": "Spending data shows the open-weight share rising from roughly 19% in Jan-Jun to 33% in Jul-Nov, led by DeepSeek, Kimi/Moonshot, Zai and Qwen.",
+          "source": "@MaxshotAI (X)",
+          "url": "https://x.com/MaxshotAI/status/2127655183433752980"
+        },
+        {
+          "title": "Revolut cut AI coding inference costs ~90% by self-hosting open weights",
+          "summary": "Revolut moved coding workloads to open-weight models on its own GPUs, reserving closed frontier models for only the hardest tasks.",
+          "source": "@leomaaaaaa (X)",
+          "url": "https://x.com/leomaaaaaa/status/2127655029708624359"
+        }
+      ],
+      "image": "images/section_open-source-models_2026-12-01.jpg"
+    },
+    {
+      "title": "YouTube & Video",
+      "items": [
+        {
+          "title": "Nvidia tightens security as Jensen Huang heads to Capitol Hill",
+          "summary": "Nvidia has reportedly tightened internal security protocols while its CEO prepares to testify before Congress amid escalating scrutiny of AI chip dominance and export policy.",
+          "source": "Bloomberg Technology",
+          "url": "https://www.youtube.com/watch?v=kxLUZJdRd3Q"
+        },
+        {
+          "title": "Dario Amodei calls for federal AI regulation",
+          "summary": "The Anthropic CEO publicly called for US federal AI regulation, a renewed push by a frontier-lab chief for national oversight of advanced AI systems.",
+          "source": "Bloomberg Technology",
+          "url": "https://www.youtube.com/watch?v=XZsTtGeft4E"
+        },
+        {
+          "title": "Nuvacore CEO outlines bid to challenge the biggest chipmakers",
+          "summary": "The semiconductor startup's CEO discussed its strategy to take on Nvidia, AMD and Intel in the AI accelerator market.",
+          "source": "Bloomberg Technology",
+          "url": "https://www.youtube.com/watch?v=s1AZs2a_pv8"
+        }
+      ],
+      "image": "images/section_youtube-video_2026-12-01.jpg"
+    },
+    {
+      "title": "Hardware & Robotics",
+      "items": [
+        {
+          "title": "China imposes export controls on robotics",
+          "summary": "New MOFCOM announcements cover certain humanoid and legged robots, components, software and development technologies, and could disrupt global robotics supply chains.",
+          "source": "The Robot Report",
+          "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics"
+        },
+        {
+          "title": "Samsung prepares first humanoid robot reveal for CES in January",
+          "summary": "Samsung is preparing to unveil its first internally developed humanoid robot, possibly at CES, marking its entry into the humanoid race, Bloomberg reports.",
+          "source": "Quartz",
+          "url": "https://qz.com/samsung-first-humanoid-robot-ces-unveil-113026"
+        },
+        {
+          "title": "NVIDIA and partners power Israel's AI infrastructure buildout",
+          "summary": "NVIDIA, Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 Blackwell and Rubin GPUs plus Grace and Vera CPUs across AI factories phasing in through 2030; media estimates value the project at $20-30 billion.",
+          "source": "NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+        },
+        {
+          "title": "Generative Bionics unveils Gene.01 humanoid with full-body tactile sensing",
+          "summary": "The Italian company's humanoid, built in six months and unveiled at AMD Advancing AI 2026, pairs full-body smart-skin tactile sensing with physics-native AI; first industrial use case is a welding humanoid for Fincantieri shipyards.",
+          "source": "The Robot Report",
+          "url": "https://www.therobotreport.com/generative-bionics-unveils-humanoid-robot-with-full-body-tactile-sensing/"
+        },
+        {
+          "title": "Volvo tests AEON humanoid robots at Belgium plant ahead of 2027 rollout",
+          "summary": "Volvo is training wheeled AEON humanoids to support factory workers with production tasks, targeting production integration in 2027.",
+          "source": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/volvo-trains-humanoid-robots-to-handle-factory-tasks-targets-production-in-2027"
+        }
+      ],
+      "image": "images/section_hardware-robotics_2026-12-01.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "Qisuan Guangqi raises over RMB 500M for optical AI computing",
+          "summary": "The Shanghai startup building photonic computing chips for energy-efficient AI inference raised an angel-stage round led by a strategic tech investor with Baidu Ventures participating, bringing cumulative angel financing to nearly RMB 1 billion.",
+          "source": "Tech Startups",
+          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
+        },
+        {
+          "title": "Ripik.ai raises $14M Series B for industrial vision AI",
+          "summary": "Gaja Capital led the round for the Noida-based startup, whose computer vision runs in 250+ steel, cement and mining plants; it is expanding into digital twins and robotics.",
+          "source": "Tech Startups",
+          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
+        },
+        {
+          "title": "Alike raises $5.5M seed to coordinate AI coding agents",
+          "summary": "a16z's Speedrun program and Heartcore Capital backed the San Francisco/London startup building a coordination layer for multiple AI coding agents, alpha-tested with 100+ developers.",
+          "source": "Tech Startups",
+          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
+        },
+        {
+          "title": "Guangxiang Technology raises for physical AI industrial robots",
+          "summary": "Primavera Capital led a pre-Series A worth several hundred million yuan for the Tsinghua-incubated maker of the Phi-Bot X1 adaptive industrial robot, validated on automotive production lines.",
+          "source": "Tech Startups",
+          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
+        },
+        {
+          "title": "Caelus Space raises $3M pre-seed to predict building collapses from orbit",
+          "summary": "Verdict Capital backed the Israeli startup, founded by ex-military officers, which applies AI to satellite imagery to predict structural instability, with three paying insurance customers.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+        }
+      ],
+      "image": "images/section_money-markets_2026-12-01.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "meta": "Python · 23.4k ★ · +1652 today"
+        },
+        {
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "meta": "Shell · 326.8k ★ · +903 today"
+        },
+        {
+          "name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "meta": "Python · 65.9k ★ · +1106 today"
+        },
+        {
+          "name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "meta": "Python · 71.2k ★ · +826 today"
+        },
+        {
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "meta": "TypeScript · 19.6k ★ · +416 today"
+        },
+        {
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "meta": "TypeScript · 210.3k ★ · +1135 today"
+        },
+        {
+          "name": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "meta": "C · 33.4k ★ · +176 today"
+        },
+        {
+          "name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "meta": "C++ · 12.7k ★ · +191 today"
+        },
+        {
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "meta": "HTML · 73.3k ★ · +1141 today"
+        },
+        {
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "meta": "Python · 75.3k ★ · +945 today"
+        },
+        {
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "meta": "TypeScript · 13.1k ★ · +355 today"
+        },
+        {
+          "name": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "meta": "Shell · 6.6k ★ · +858 today"
+        },
+        {
+          "name": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "meta": "Python · 15.6k ★ · +348 today"
+        },
+        {
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "meta": "TypeScript · 78.6k ★ · +574 today"
+        },
+        {
+          "name": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "meta": "Python · 18.5k ★ · +951 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "meta": "26B image-text-to-text model, 6.56k likes"
+        },
+        {
+          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "meta": "27B text-generation, ternary-quantized GGUF"
+        },
+        {
+          "name": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "meta": "New open model, 1.59k likes"
+        },
+        {
+          "name": "unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "meta": "26B image-text-to-text, GGUF quants"
+        },
+        {
+          "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "meta": "Image super-resolution, image-to-image"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "meta": "Image-to-video generation, 13.8k likes"
+        },
+        {
+          "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+          "meta": "Quantized 27B text-generation variant"
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "meta": "Image-text-to-text, SVG generation"
+        },
+        {
+          "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+          "meta": "30B-A3B MoE text-to-image"
+        },
+        {
+          "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+          "meta": "Community GGUF of Inkling-2-Mini"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+          "meta": "1.024M ctx"
+        },
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+          "meta": "262K ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Beam Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "beam-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "Replay, Don't Resample: off-policy consolidation of long-horizon RL experts",
+      "source": "_akhaliq (X)",
+      "url": "https://x.com/_akhaliq/status/2127491410987499589"
+    },
+    {
+      "title": "NVIDIA SANA-Video 2.5 scales hybrid linear attention for efficient audio-video generation",
+      "source": "_akhaliq (X)",
+      "url": "https://x.com/_akhaliq/status/2127325016010400189"
+    },
+    {
+      "title": "swyx warns against over-extrapolating AI valuations, invoking 'Minsky moment' framing",
+      "source": "swyx (X)",
+      "url": "https://x.com/swyx/status/2127281826184265814"
+    },
+    {
+      "title": "LocalInbox: email app for Mac and iPhone with fully on-device AI",
+      "source": "Hacker News",
+      "url": "https://localinbox.app"
+    },
+    {
+      "title": "PocketLLM Lite: open-source Android app for offline GGUF models",
+      "source": "Hacker News",
+      "url": "https://github.com/PocketLLM/pocketllm-lite"
+    },
+    {
+      "title": "Adversarial Feed: 100 fresh adversarial tests for AI agents every month",
+      "source": "Hacker News",
+      "url": "https://adversarialfeed.com/"
+    },
+    {
+      "title": "Solvr pairs two coding agents in one shared session",
+      "source": "Hacker News",
+      "url": "https://solvr.dev/connect"
+    },
+    {
+      "title": "Derrick: AI code review specialized for C++ codebases",
+      "source": "Hacker News",
+      "url": "https://derrickcpp.com/"
+    },
+    {
+      "title": "Italy's Now Vision raises €2M pre-seed for AI agents that monitor construction sites remotely",
+      "source": "EconomyUp",
+      "url": "https://www.economyup.it/startup/investimenti-startup/"
+    },
+    {
+      "title": "Loftyinc Capital closes $60M 'Alpha' fund for African early-stage startups",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+    }
+  ],
+  "spiked": {
+    "low signal": 3,
+    "same story": 1,
+    "already ran": 1,
+    "thin section": 2
+  }
+}

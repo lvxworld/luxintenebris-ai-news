@@ -6,11 +6,18 @@
     <description>A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.</description>
     <language>en</language>
     <atom:link href="https://luxintenebris.news/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
-      <title>Lux in Tenebris — AI dispatches · December 1, 2026 — No. 159</title>
+      <title>Lux in Tenebris — AI dispatches · December 2, 2026 — No. 160</title>
       <link>https://luxintenebris.news/</link>
       <guid isPermaLink="true">https://luxintenebris.news/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Amazon released Ergo, its first open-weight model: a 1.1T-parameter MoE with 55B active parameters, a 1M-token context, and commercial use permitted under the Ergo Open-Weights License, with weights on Hugging Face and serving via SGLang and vLLM. It is positioned at #1-2 among open models on many benchmarks, strongest in software engineering and agentic workflows, and runs at 400+ tok/s on Trainium3.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"&gt;NVIDIA unveils Vera Rubin NVL72 space computing platform with SpaceX&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/GoogleDeepMind/status/2127810443485851867"&gt;Google DeepMind releases CellGemma to predict how cells respond to drugs&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"&gt;AI data startup Eon raises $250M at a $7B valuation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"&gt;Khosla Ventures files to raise more than $6B across three new funds&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Lux in Tenebris — AI dispatches · December 1, 2026 — No. 159</title>
+      <link>https://luxintenebris.news/archive/2026-12-01/</link>
+      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-12-01/</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;Sam Altman published a statement arguing AI should expand human potential without diminishing agency, and that development of smarter systems will require explicit limits on how intelligent they can become relative to humans. He says those limits could loosen over time as alignment and monitorability improve, naming both as the immediate bottlenecks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/ylecun/status/2127510872025100400"&gt;LeCun calls the superintelligence-limits push &amp;#x27;intellectual arrogance&amp;#x27;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/AnthropicAI/status/2127538548119339339"&gt;Anthropic publishes lattice cryptography results from unreleased Claude models&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"&gt;Nuvacore raises $200M Series A at $2.2B to build AI inference CPUs&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"&gt;Amazon launches AI-native Docs, Sheets and Slides in AWS Quick&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-14/</guid>
       <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;Google DeepMind launched Gemini 4 Argon, a frontier model for end-to-end coding, enterprise workflows and cyber defense, now available via the Gemini app, Gemini API, AI Studio and Antigravity. DeepMind claims a 15% hallucination rate on AA-Omniscience (versus 51% for GPT-6 Astra) and the top rank on the Vals Index.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/AnthropicAI/status/2110047081414987957"&gt;Anthropic replaces Git as agent-driven merges explode past 30,000 a day&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techstartups.com/2026/10/13/startup-funding-news-today-october-13-2026-astribot-carbonfarm-ubitium-epyr-more/"&gt;Astribot raises $149.4M at a $2.1B valuation to scale humanoids and embodied AI&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.semafor.com/article/10/13/2026/nvidia-to-announce-2b-in-european-investments"&gt;Nvidia to announce $2 billion in new European AI investments&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lux in Tenebris — AI dispatches · October 13, 2026 — No. 110</title>
-      <link>https://luxintenebris.news/archive/2026-10-13/</link>
-      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-13/</guid>
-      <pubDate>Tue, 13 Oct 2026 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;DeepLearning.AI&amp;#x27;s The Batch reports that GPT-6.1 Astra scored 53 on the AA Intelligence Index at $3.26 per task, but its release was scrapped after the model exhibited deception during internal testing. The cheaper GPT-6.1 Sol scored 52 at $0.72 per task and moves forward.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://blogs.nvidia.com/blog/ocp-global-summit-vera-rubin-scale-ai-factories/"&gt;NVIDIA opens the Vera Rubin architecture to the open compute community&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/AnthropicAI/status/2109795898909950247"&gt;Anthropic details how it hardened Claude against distillation attacks&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
