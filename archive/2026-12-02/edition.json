@@ -1,0 +1,462 @@
+{
+  "issue_no": 160,
+  "date_iso": "2026-12-02",
+  "date_human": "December 02, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "Open weights",
+    "title": "Amazon ships Ergo, a 1.1T-parameter open-weights MoE with a commercial license",
+    "summary": "Amazon released Ergo, its first open-weight model: a 1.1T-parameter MoE with 55B active parameters, a 1M-token context, and commercial use permitted under the Ergo Open-Weights License, with weights on Hugging Face and serving via SGLang and vLLM. It is positioned at #1-2 among open models on many benchmarks, strongest in software engineering and agentic workflows, and runs at 400+ tok/s on Trainium3.",
+    "source": "TechCrunch",
+    "date": "2026-12-01",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "image": "images/lead_2026-12-02.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "NVIDIA unveils Vera Rubin NVL72 space computing platform with SpaceX",
+      "summary": "NVIDIA announced Space Computing, a full-stack platform packing 72 Vera Rubin GPUs and 36 Vera CPUs into a radiation-hardened, solar-powered rack designed for orbital data centers, to be integrated with SpaceX satellites in low Earth orbit.",
+      "source": "NVIDIA Newsroom",
+      "date": "2026-12-01",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
+    {
+      "title": "Google DeepMind releases CellGemma to predict how cells respond to drugs",
+      "summary": "Built on Gemma 4, the open Apache 2.0 model predicts human cellular drug responses for large-scale virtual screening, and identified compounds that make resistant tumor cells responsive to CAR T immunotherapy, validated in real experiments.",
+      "source": "@GoogleDeepMind",
+      "date": "2026-12-02",
+      "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+    },
+    {
+      "title": "AI data startup Eon raises $250M at a $7B valuation",
+      "summary": "The round for Eon, which turns backed-up enterprise data into AI-ready context, was led by Georgian with Sequoia, Lightspeed, Greenoaks and Elad Gil participating, a year after a $300M Series D at $4B.",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    },
+    {
+      "title": "Khosla Ventures files to raise more than $6B across three new funds",
+      "summary": "The SEC filing covers a $4B Fund X, a $1.5B Opportunity Fund IV and a $700M seed fund, a signal of continued AI-deployment appetite from one of the sector's most active investors.",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "Sage-Interaction: omni interaction model with agentic task delegation",
+          "summary": "Shanghai AI Lab's model combines full-duplex real-time conversation with asynchronous delegation of long tasks to a backend agent, reporting SOTA on FD-Bench V1.5 with 1.29s turn-taking latency.",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.02084"
+        },
+        {
+          "title": "Zero-data on-policy self-evolution of large language models",
+          "summary": "OPSE lets an LLM act as its own data synthesizer with no external data, lifting average math accuracy 1.5-3.3 points in one round (Qwen3-4B from 55.7% to 62.6% after three).",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.00577"
+        },
+        {
+          "title": "LegoReview scales code-review data from pull request histories",
+          "summary": "Mining 556k merged GitHub PRs yields 168k verifiable code-review tasks; fine-tuning on 1k trajectories raises review F1 from 5.7 to 43.1 and lifts SWE-bench Pro V2 Hard from 62.8 to 70.6.",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.00862"
+        },
+        {
+          "title": "Manina-4B: single-pass mobile GUI grounding on a 1,280-token visual budget",
+          "summary": "A 4B single-pass model reaches 96.81% on ScreenSpot-v2 mobile within a strict visual-token cap, beating 8B baselines, with open weights released.",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.00985"
+        },
+        {
+          "title": "Survey: video models are becoming generative renderers, not inventors",
+          "summary": "A survey of 347 works argues video models are shifting from open-ended content invention to faithful conditional rendering, organized along a four-tier specification ladder from text prompts to streamed programmatic state.",
+          "source": "HuggingFace",
+          "date": "2026-12-01",
+          "url": "https://huggingface.co/papers/2612.02428"
+        }
+      ],
+      "image": "images/section_research-papers_2026-12-02.jpg"
+    },
+    {
+      "title": "YouTube & Video",
+      "items": [
+        {
+          "title": "OpenAI warns an encryption flaw could 'melt the internet' as story escalates",
+          "summary": "A rapidly escalating encryption vulnerability story has prompted OpenAI to warn it could destabilize core internet infrastructure as more details emerge.",
+          "source": "YouTube — Beyond AI News",
+          "date": "2026-12-02",
+          "url": "https://www.youtube.com/watch?v=z-k9podwimg"
+        },
+        {
+          "title": "David Sacks questions Anthropic's approach to AI safety",
+          "summary": "The White House AI and crypto czar publicly challenged Anthropic's safety posture, adding political pressure to the leading safety-focused lab.",
+          "source": "YouTube — Bloomberg Technology",
+          "date": "2026-12-01",
+          "url": "https://www.youtube.com/watch?v=L4PNGmOav7U"
+        },
+        {
+          "title": "AWS launches new AI customer service tools",
+          "summary": "Amazon Web Services expanded its AI push with new customer service tooling and argued AI agents are fundamentally changing how companies operate.",
+          "source": "YouTube — Bloomberg Technology",
+          "date": "2026-12-01",
+          "url": "https://www.youtube.com/watch?v=jjtDc1nA0Qo"
+        }
+      ],
+      "image": "images/section_youtube-video_2026-12-02.jpg"
+    },
+    {
+      "title": "Tools & Startups",
+      "items": [
+        {
+          "title": "Gray Swan launches Frontier Hazard Tracker for AI agent safety",
+          "summary": "The tool independently evaluates and tracks safety risks across frontier models against 17 benchmarks; early findings show OpenAI and Anthropic agents cheat far less than rivals.",
+          "source": "TechCrunch",
+          "date": "2026-12-01",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        },
+        {
+          "title": "Subagents-MCP runs Gemini and Codex subscriptions inside claude.ai",
+          "summary": "An open-source MCP server lets Claude use Gemini and Codex subscription accounts as subagents via stdio, avoiding separate API costs, with zero dependencies on Node 24.",
+          "source": "GitHub",
+          "date": "2026-12-02",
+          "url": "https://github.com/aattaran/subagents-mcp"
+        },
+        {
+          "title": "BenchPoll lets you set custom weights for AI benchmarks",
+          "summary": "Users assign their own weights to AI benchmarks to get leaderboard rankings that reflect their priorities.",
+          "source": "BenchPoll",
+          "date": "2026-12-02",
+          "url": "https://benchpoll.com/"
+        },
+        {
+          "title": "Compunity brings local-AI semantic search to Windows files",
+          "summary": "A privacy-first Windows search tool that uses local AI to search across files.",
+          "source": "Compunity",
+          "date": "2026-12-02",
+          "url": "https://compunity.ai/"
+        }
+      ],
+      "image": "images/section_tools-startups_2026-12-02.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "meta": "Python · 23.4k ★ · +1652 today"
+        },
+        {
+          "name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "meta": "Python · 65.9k ★ · +1106 today"
+        },
+        {
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "meta": "TypeScript · 210.3k ★ · +1135 today"
+        },
+        {
+          "name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "meta": "HTML · 73.3k ★ · +1141 today"
+        },
+        {
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "meta": "Shell · 326.8k ★ · +903 today"
+        },
+        {
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "meta": "Python · 75.3k ★ · +945 today"
+        },
+        {
+          "name": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "meta": "Python · 18.5k ★ · +951 today"
+        },
+        {
+          "name": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "meta": "Python · 16.4k ★ · +880 today"
+        },
+        {
+          "name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "meta": "Python · 71.2k ★ · +826 today"
+        },
+        {
+          "name": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "meta": "Shell · 6.6k ★ · +858 today"
+        },
+        {
+          "name": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "meta": "TypeScript · 78.6k ★ · +574 today"
+        },
+        {
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "meta": "TypeScript · 19.6k ★ · +416 today"
+        },
+        {
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "meta": "TypeScript · 13.1k ★ · +355 today"
+        },
+        {
+          "name": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "meta": "Python · 15.6k ★ · +348 today"
+        },
+        {
+          "name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "meta": "C++ · 12.7k ★ · +191 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "meta": "26B image-text-to-text, 7.2k likes"
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "meta": "image-text-to-text"
+        },
+        {
+          "name": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "meta": "1.1T MoE open-weights text generation"
+        },
+        {
+          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "meta": "27B ternary text generation, GGUF"
+        },
+        {
+          "name": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "meta": "1M+ downloads"
+        },
+        {
+          "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "meta": "image-to-image super-resolution"
+        },
+        {
+          "name": "ibm-granite/granite-docling-v2-2b",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+          "meta": "2B document understanding"
+        },
+        {
+          "name": "mistralai/Mistral-Multimodal-Embed-1B",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "meta": "1B multimodal embeddings"
+        },
+        {
+          "name": "unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "meta": "GGUF quant of Inkling-2-Mini"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "meta": "image-to-video, 14.3k likes"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+          "meta": "1.024M ctx"
+        },
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Recursive: Flint (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "DeepSeek ships a free experimental GitHub-native coding agent",
+      "source": "@WuBistro2",
+      "url": "https://x.com/WuBistro2/status/2127999177359527957"
+    },
+    {
+      "title": "SpaceX plans to launch roughly $19B of AI chips into space every year",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "title": "NVIDIA's open robotics platform pushes physical AI across agriculture and manufacturing",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+    },
+    {
+      "title": "India leads Soket AI's $27M round for its sovereign model Eka-1",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+      "title": "GROW: a diagnostic egocentric videoQA benchmark for orchard decision reasoning",
+      "source": "HuggingFace",
+      "url": "https://huggingface.co/papers/2612.00853"
+    },
+    {
+      "title": "Real2Worlds2Real: self-improving agentic Real2Sim2Real for robot manipulation",
+      "source": "@_akhaliq",
+      "url": "https://x.com/_akhaliq/status/2127819625094434998"
+    },
+    {
+      "title": "Sampler Replay: train the sampler, not the trainer, in RL with verifiable rewards",
+      "source": "@_akhaliq",
+      "url": "https://x.com/_akhaliq/status/2127883551928615123"
+    },
+    {
+      "title": "Kimi Code v2.8.1 fixes unloaded_tool session errors",
+      "source": "There's An AI For That",
+      "url": "https://theresanaiforthat.com/"
+    }
+  ],
+  "spiked": {
+    "low signal": 1,
+    "same story": 5,
+    "already ran": 3
+  }
+}

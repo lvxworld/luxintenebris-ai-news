@@ -6,11 +6,18 @@
     <description>A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.</description>
     <language>en</language>
     <atom:link href="https://luxintenebris.news/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
-      <title>Lux in Tenebris — AI dispatches · December 2, 2026 — No. 160</title>
+      <title>Lux in Tenebris — AI dispatches · December 3, 2026 — No. 161</title>
       <link>https://luxintenebris.news/</link>
       <guid isPermaLink="true">https://luxintenebris.news/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;In closed-door congressional testimony, the Nvidia CEO acknowledged some advanced AI chips were diverted to China, reversing years of denials from the company. Lawmakers called it a major reversal as scrutiny of US export controls intensifies.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/OpenAI/status/2128275305320399293"&gt;OpenAI and Build (formerly Cursor) reach new agreement, keeping models including Astra available&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/OpenAI/status/2127922309256388620"&gt;OpenAI launches GPT-6.2 Cyber with AWS partnership and $25M in credits&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=_uakNjlJ718"&gt;AI model credited with solving 49-year-old math problem behind internet encryption&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"&gt;Sequoia, Index and Bessemer back Ora&amp;#x27;s $75M bet to make the web ready for AI agents&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Lux in Tenebris — AI dispatches · December 2, 2026 — No. 160</title>
+      <link>https://luxintenebris.news/archive/2026-12-02/</link>
+      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-12-02/</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;Amazon released Ergo, its first open-weight model: a 1.1T-parameter MoE with 55B active parameters, a 1M-token context, and commercial use permitted under the Ergo Open-Weights License, with weights on Hugging Face and serving via SGLang and vLLM. It is positioned at #1-2 among open models on many benchmarks, strongest in software engineering and agentic workflows, and runs at 400+ tok/s on Trainium3.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"&gt;NVIDIA unveils Vera Rubin NVL72 space computing platform with SpaceX&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/GoogleDeepMind/status/2127810443485851867"&gt;Google DeepMind releases CellGemma to predict how cells respond to drugs&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"&gt;AI data startup Eon raises $250M at a $7B valuation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"&gt;Khosla Ventures files to raise more than $6B across three new funds&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-15/</guid>
       <pubDate>Thu, 15 Oct 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;The major overhaul introduces a client/server service shared by the TUI, web and desktop clients, a rebuilt API, and &amp;#x27;Code Mode&amp;#x27;, which compiles MCP servers into callable functions. Background subagents and shell tasks ship alongside 80+ internal plugins, and the release hit the front page of Hacker News within hours.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/omarsar0/status/2110467939057168849"&gt;Microsoft&amp;#x27;s AutoEnvScaling lets an agent design its own RL training environments&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.crn.com/news/components-peripherals/2026/6-big-intel-amd-and-nvidia-ai-data-center-announcements-at-ocp-2026"&gt;Intel, AMD and Nvidia detail AI data center hardware at OCP 2026&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.producthunt.com/products/perplexity-ai"&gt;Perplexity launches Automations in its Computer product&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/GoogleDeepMind/status/2110421873242861711"&gt;DeepMind grants 10,000 scientists free access to Gemini 4 Argon&amp;#x27;s highest tier&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lux in Tenebris — AI dispatches · October 14, 2026 — No. 111</title>
-      <link>https://luxintenebris.news/archive/2026-10-14/</link>
-      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-14/</guid>
-      <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;Google DeepMind launched Gemini 4 Argon, a frontier model for end-to-end coding, enterprise workflows and cyber defense, now available via the Gemini app, Gemini API, AI Studio and Antigravity. DeepMind claims a 15% hallucination rate on AA-Omniscience (versus 51% for GPT-6 Astra) and the top rank on the Vals Index.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/AnthropicAI/status/2110047081414987957"&gt;Anthropic replaces Git as agent-driven merges explode past 30,000 a day&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techstartups.com/2026/10/13/startup-funding-news-today-october-13-2026-astribot-carbonfarm-ubitium-epyr-more/"&gt;Astribot raises $149.4M at a $2.1B valuation to scale humanoids and embodied AI&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.semafor.com/article/10/13/2026/nvidia-to-announce-2b-in-european-investments"&gt;Nvidia to announce $2 billion in new European AI investments&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
