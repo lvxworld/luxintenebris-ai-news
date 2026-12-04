@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LVX IN TENEBRIS — AI dispatches · December 03, 2026</title>
+  <meta name="description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.">
+  <!-- Link previews (Telegram, X, Slack, iMessage).
+       Telegram caches previews per URL, so the daily notification links carry
+       ?ed=<issue>; these tags make the card explicit instead of relying on the
+       <title> fallback. og:image points at today's lead illustration, so a day
+       with no images simply yields a card with no picture. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LVX IN TENEBRIS">
+  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · December 03, 2026 — No. 161">
+  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 161, 75 stories.">
+  <meta property="og:url" content="https://luxintenebris.news/">
+  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-12-03.jpg">
+  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the December 03, 2026 edition">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · December 03, 2026 — No. 161">
+  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 161, 75 stories.">
+  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-12-03.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Lux in Tenebris — AI dispatches" href="/rss.xml">
+  <link rel="canonical" href="https://luxintenebris.news/">
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* ── Podcast Pill (inline player) ──────────── */
+.podcast-pill {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+.podcast-pill .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--type);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  transition: border-color .25s ease, color .25s ease;
+}
+.podcast-pill .pill-btn:hover {
+  border-color: var(--lux);
+  color: var(--lux);
+}
+.podcast-pill .pill-btn:focus-visible {
+  outline: 1px solid var(--lux);
+  outline-offset: 2px;
+}
+/* Playing state */
+.podcast-pill.is-playing .pill-btn {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+.podcast-pill .pill-wave {
+  flex-shrink: 0;
+  animation: pill-pulse 2s ease-in-out infinite;
+}
+.podcast-pill.is-playing .pill-wave {
+  animation: none;
+}
+.podcast-pill.is-playing .pill-wave .wave-bar {
+  animation: pill-bar 0.6s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes pill-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .65; }
+}
+@keyframes pill-bar {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
+.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
+.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
+.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
+.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
+.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
+.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
+.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
+.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
+/* Progress bar */
+.podcast-pill .pill-progress {
+  width: 100%;
+  height: 2px;
+  background: var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.podcast-pill.is-playing .pill-progress,
+.podcast-pill.is-paused .pill-progress {
+  opacity: 1;
+}
+.podcast-pill .pill-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--ember);
+  border-radius: 1px;
+  transition: width .3s linear;
+}
+/* Hide audio element */
+.podcast-pill .pill-audio {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+/* ── End Podcast Pill ──────────────────────── */
+</style>
+<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
+  <body>
+  <div class="container">
+
+  <header class="masthead">
+    <div class="topline"></div>
+    <div class="ears">
+      <span class="left">Est. MMXXVI</span>
+      <span class="right">No. 161 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
+    </div>
+    <div class="nameplate">LVX IN <span class="lux">TENEBRIS</span></div>
+      <hr class="rule-double">
+      <div class="dateline">
+        <span>December 03, 2026</span>
+        <span class="dot">◆</span>
+        <span class="tag">AI dispatches from the dark</span>
+        <span class="dot">◆</span>
+        <span>75 stories</span>
+      </div>
+      <div class="devocracy-credit">Inference via <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a> · z-ai/glm-5.3-flash</div>
+      <hr class="rule-thin">
+    </header>
+
+    
+
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="Nvidia&#x27;s top lawyer paints a picture that clashes with its CEO&#x27;s" data-b="Nvidia general counsel Tim Teter spent roughly nine hours answering questions from House lawmakers on Wednesday, and according to the top Republicans and Democrats on the House Foreign Affairs and China Committees, he was far more forthcoming than CEO Jensen Huang, who had sat for an 11-hour interview the day before. But the answers Teter provided appear to raise fresh concerns about the company&#x27;s handling of national-security-sensitive matters, according to The Verge.
+
+Lawmakers said parts of Teter&#x27;s testimony contradicted Huang&#x27;s account. Foreign Affairs Committee Chair Brian Mast said Teter was never evasive and never declined to answer, adding that lawmakers learned an extensive amount. Yet ranking member Gregory Meeks said it became clear Teter was often not the ultimate decision-maker, describing meetings and negotiations Huang conducted without him.
+
+Among the revelations: Alice Huang, a Megaspeed executive with whom the CEO was reportedly involved in an intimate relationship, had asked him for a government relations job in China during a company visit there. Teter reportedly told lawmakers he did not know about that relationship when he contacted the Department of Commerce regarding investigations into Megaspeed, a major Nvidia customer. Mast and China Committee Chair John Moolenaar suggested Nvidia&#x27;s internal protocols seemed insufficient for a company of its scale. Transcripts are expected as soon as this week.
+
+*A lawyer&#x27;s candor is admirable, but when the general counsel&#x27;s account undercuts the CEO&#x27;s, the real question is who actually runs the company.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"><span class="tih">Nvidia&#x27;s top lawyer paints a picture that clashes with its CEO&#x27;s</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="OpenAI drops plan to cut off Cursor after reaching new agreement with SpaceX" data-b="OpenAI has abandoned its plan to block Cursor&#x27;s access to its models, announcing a fresh deal with SpaceX that keeps the models available in the coding product, according to TechCrunch. The company said the agreement also widens availability of its Astra models to more developers and businesses, and adds tighter rules governing how its models and their outputs may be used.
+
+The reversal caps a contentious saga. Earlier this year, OpenAI said it would sever Cursor&#x27;s access after SpaceX acquired the AI coding product, setting a deadline of November 12. That date came and went with OpenAI instead opting for an extension, before this week&#x27;s about-face.
+
+The two companies&#x27; leadership carries baggage: SpaceX chief Elon Musk co-founded OpenAI, departed, and later sued the firm — a case he lost. TechCrunch notes the reconciliation makes commercial sense for OpenAI as it courts revenue ahead of a planned IPO, while SpaceX may value keeping OpenAI models as an option in a product it purchased for $60 billion. Some observers on X have speculated SpaceX might hope OpenAI becomes a large cloud customer, as Anthropic reportedly is. Neither side has cut access, and now neither will.
+
+*Corporate feuds, it turns out, rarely survive contact with a billing department — and developers coding on borrowed models just dodged an unwelcome migration.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"><span class="tih">OpenAI drops plan to cut off Cursor after reaching new agreement with SpaceX</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Manifest, an AI legal startup, has acquired DiRaimondo &amp; Schroeder, a New York immigration law firm that has been operating for about fourteen years. The deal, announced Wednesday, marks the company&#x27;s push to become an actual law firm rather than only a seller of legal technology, according to TechCrunch." data-b="Manifest suggests the transaction could be the first AI-native law firm roll-up in the United States, though a similar move happened earlier abroad: Lawhive, a venture-backed AI legal startup in the U.K., acquired Woodstock Legal Services the year before.
+
+The financial details are telling. The founding partners of the law firm had reportedly been weighing an eight-figure offer from a private equity firm, but chose to accept less money from Manifest instead. A source told TechCrunch the price was roughly $5 million, paid mostly in equity.
+
+The firm&#x27;s staff will join Manifest Law, the startup&#x27;s law firm arm, which runs on Manifest OS — technology that automates administrative work. The New York-based company behind it is nearly three years old and raised a $60 million Series A in April, with backing from Menlo Ventures, Kleiner Perkins, First Round Capital, and Quiet Capital.
+
+The concept of AI startups operating as law firms isn&#x27;t new — competitor Crosby launched roughly two years ago. But roll-up strategies are attracting attention and funding in Silicon Valley, and the recent rapid collapse of white-shoe firm Weil, Gotshal &amp; Manges has been read as a warning flare, suggesting AI-driven legal roll-ups could become a wider trend.
+
+*If the firm that bought a law firm is also the one selling the software that runs it, the interesting question isn&#x27;t whether this trend spreads — it&#x27;s who audits the boundaries between tech vendor and legal practice.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"><span class="tih">Manifest, an AI legal startup, has acquired DiRaimondo &amp; Schroeder, a New York immigration law firm that has been operating for about fourteen years. The deal, announced Wednesday, marks the company&#x27;s push to become an actual law firm rather than only a seller of legal technology, according to TechCrunch.</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="ClientEarth and Leitmotiv File UN Human Rights Complaint Over OpenAI&#x27;s Emissions" data-b="Two advocacy organizations have taken an unusual step in the debate over AI&#x27;s environmental footprint: a formal human rights complaint lodged with the United Nations against OpenAI. According to WIRED, UK-based legal charity ClientEarth and Dutch tech advocacy group Leitmotiv submitted the filing to the UN Human Rights Council&#x27;s Special Procedures, arguing that the company&#x27;s rapid AI expansion will contribute to climate change and, in turn, to human rights harms.
+
+The complaint centers on transparency. Its authors contend that OpenAI, despite its central place in the AI boom and supply chain, publishes no public modeling of its greenhouse gas emissions or reduction plans. The company has historically leased data center capacity rather than building its own — though it announced its first self-developed facility in Georgia earlier this year — and operators such as Microsoft and Vantage do report their own emissions. OpenAI has filed Scope 1 and 2 figures with California regulators under a new law, but a spokesperson declined to share them, pointing instead to partnerships with clean-energy providers and planned transparency measures.
+
+The filing also includes an estimate: more than 127 million tons of CO2 equivalents by 2030, counting data center power, construction, and components like GPUs — a figure one of the complainants calls potentially conservative. As WIRED notes, prior UN complaints of this kind, such as the 2023 investigation into Saudi Aramco, carry no legal force but can trigger official inquiries and public record entries useful for advocacy.
+
+*If climate disclosure becomes the next transparency battleground for AI, silence may soon cost more than carbon.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="wired.com" data-u="https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"><span class="tih">ClientEarth and Leitmotiv File UN Human Rights Complaint Over OpenAI&#x27;s Emissions</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="iPhone Duo&#x27;s Screen Troubles Now Include a Parts Shortage at Apple Stores" data-b="Apple&#x27;s first foldable, the iPhone Duo, is facing a fresh wrinkle in its already bumpy launch: retail stores are running low on replacement screens. According to Bloomberg, the shortage has emerged as customers continue arriving at stores with cracked displays — a problem that has dogged the device since its debut and that Apple has characterized as affecting only a small fraction of units.
+
+The company&#x27;s response has evolved over time. Apple began by swapping out entire phones for affected customers, then shifted to a repair-based approach. That pivot is now colliding with the supply problem: per Bloomberg, retailers have often found themselves without adequate replacement parts when customers come in. The outlet cites an internal memo, reportedly circulated recently, saying the shortage will be resolved soon. The memo also reportedly outlined the choices staff can present to customers — receiving a new device, ordering parts, or simply waiting.
+
+TechCrunch says it contacted Apple for comment.
+
+Despite the troubles, the Duo remains a commercial success: recent research indicates it is outselling foldables from Samsung, the long-standing leader of that market. The stakes are high for Apple, which under new CEO John Ternus is pushing for fresh revenue amid rising memory prices driven by the AI boom.
+
+*A foldable that outsells Samsung&#x27;s despite cracked screens and missing parts suggests Apple&#x27;s brand is carrying the product — but that goodwill has a shelf life.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"><span class="tih">iPhone Duo&#x27;s Screen Troubles Now Include a Parts Shortage at Apple Stores</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia&#x27;s top lawyer paints a picture that clashes with its CEO&#x27;s" data-b="Nvidia general counsel Tim Teter spent roughly nine hours answering questions from House lawmakers on Wednesday, and according to the top Republicans and Democrats on the House Foreign Affairs and China Committees, he was far more forthcoming than CEO Jensen Huang, who had sat for an 11-hour interview the day before. But the answers Teter provided appear to raise fresh concerns about the company&#x27;s handling of national-security-sensitive matters, according to The Verge.
+
+Lawmakers said parts of Teter&#x27;s testimony contradicted Huang&#x27;s account. Foreign Affairs Committee Chair Brian Mast said Teter was never evasive and never declined to answer, adding that lawmakers learned an extensive amount. Yet ranking member Gregory Meeks said it became clear Teter was often not the ultimate decision-maker, describing meetings and negotiations Huang conducted without him.
+
+Among the revelations: Alice Huang, a Megaspeed executive with whom the CEO was reportedly involved in an intimate relationship, had asked him for a government relations job in China during a company visit there. Teter reportedly told lawmakers he did not know about that relationship when he contacted the Department of Commerce regarding investigations into Megaspeed, a major Nvidia customer. Mast and China Committee Chair John Moolenaar suggested Nvidia&#x27;s internal protocols seemed insufficient for a company of its scale. Transcripts are expected as soon as this week.
+
+*A lawyer&#x27;s candor is admirable, but when the general counsel&#x27;s account undercuts the CEO&#x27;s, the real question is who actually runs the company.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"><span class="tih">Nvidia&#x27;s top lawyer paints a picture that clashes with its CEO&#x27;s</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="OpenAI drops plan to cut off Cursor after reaching new agreement with SpaceX" data-b="OpenAI has abandoned its plan to block Cursor&#x27;s access to its models, announcing a fresh deal with SpaceX that keeps the models available in the coding product, according to TechCrunch. The company said the agreement also widens availability of its Astra models to more developers and businesses, and adds tighter rules governing how its models and their outputs may be used.
+
+The reversal caps a contentious saga. Earlier this year, OpenAI said it would sever Cursor&#x27;s access after SpaceX acquired the AI coding product, setting a deadline of November 12. That date came and went with OpenAI instead opting for an extension, before this week&#x27;s about-face.
+
+The two companies&#x27; leadership carries baggage: SpaceX chief Elon Musk co-founded OpenAI, departed, and later sued the firm — a case he lost. TechCrunch notes the reconciliation makes commercial sense for OpenAI as it courts revenue ahead of a planned IPO, while SpaceX may value keeping OpenAI models as an option in a product it purchased for $60 billion. Some observers on X have speculated SpaceX might hope OpenAI becomes a large cloud customer, as Anthropic reportedly is. Neither side has cut access, and now neither will.
+
+*Corporate feuds, it turns out, rarely survive contact with a billing department — and developers coding on borrowed models just dodged an unwelcome migration.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"><span class="tih">OpenAI drops plan to cut off Cursor after reaching new agreement with SpaceX</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Manifest, an AI legal startup, has acquired DiRaimondo &amp; Schroeder, a New York immigration law firm that has been operating for about fourteen years. The deal, announced Wednesday, marks the company&#x27;s push to become an actual law firm rather than only a seller of legal technology, according to TechCrunch." data-b="Manifest suggests the transaction could be the first AI-native law firm roll-up in the United States, though a similar move happened earlier abroad: Lawhive, a venture-backed AI legal startup in the U.K., acquired Woodstock Legal Services the year before.
+
+The financial details are telling. The founding partners of the law firm had reportedly been weighing an eight-figure offer from a private equity firm, but chose to accept less money from Manifest instead. A source told TechCrunch the price was roughly $5 million, paid mostly in equity.
+
+The firm&#x27;s staff will join Manifest Law, the startup&#x27;s law firm arm, which runs on Manifest OS — technology that automates administrative work. The New York-based company behind it is nearly three years old and raised a $60 million Series A in April, with backing from Menlo Ventures, Kleiner Perkins, First Round Capital, and Quiet Capital.
+
+The concept of AI startups operating as law firms isn&#x27;t new — competitor Crosby launched roughly two years ago. But roll-up strategies are attracting attention and funding in Silicon Valley, and the recent rapid collapse of white-shoe firm Weil, Gotshal &amp; Manges has been read as a warning flare, suggesting AI-driven legal roll-ups could become a wider trend.
+
+*If the firm that bought a law firm is also the one selling the software that runs it, the interesting question isn&#x27;t whether this trend spreads — it&#x27;s who audits the boundaries between tech vendor and legal practice.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"><span class="tih">Manifest, an AI legal startup, has acquired DiRaimondo &amp; Schroeder, a New York immigration law firm that has been operating for about fourteen years. The deal, announced Wednesday, marks the company&#x27;s push to become an actual law firm rather than only a seller of legal technology, according to TechCrunch.</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="ClientEarth and Leitmotiv File UN Human Rights Complaint Over OpenAI&#x27;s Emissions" data-b="Two advocacy organizations have taken an unusual step in the debate over AI&#x27;s environmental footprint: a formal human rights complaint lodged with the United Nations against OpenAI. According to WIRED, UK-based legal charity ClientEarth and Dutch tech advocacy group Leitmotiv submitted the filing to the UN Human Rights Council&#x27;s Special Procedures, arguing that the company&#x27;s rapid AI expansion will contribute to climate change and, in turn, to human rights harms.
+
+The complaint centers on transparency. Its authors contend that OpenAI, despite its central place in the AI boom and supply chain, publishes no public modeling of its greenhouse gas emissions or reduction plans. The company has historically leased data center capacity rather than building its own — though it announced its first self-developed facility in Georgia earlier this year — and operators such as Microsoft and Vantage do report their own emissions. OpenAI has filed Scope 1 and 2 figures with California regulators under a new law, but a spokesperson declined to share them, pointing instead to partnerships with clean-energy providers and planned transparency measures.
+
+The filing also includes an estimate: more than 127 million tons of CO2 equivalents by 2030, counting data center power, construction, and components like GPUs — a figure one of the complainants calls potentially conservative. As WIRED notes, prior UN complaints of this kind, such as the 2023 investigation into Saudi Aramco, carry no legal force but can trigger official inquiries and public record entries useful for advocacy.
+
+*If climate disclosure becomes the next transparency battleground for AI, silence may soon cost more than carbon.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="wired.com" data-u="https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"><span class="tih">ClientEarth and Leitmotiv File UN Human Rights Complaint Over OpenAI&#x27;s Emissions</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="iPhone Duo&#x27;s Screen Troubles Now Include a Parts Shortage at Apple Stores" data-b="Apple&#x27;s first foldable, the iPhone Duo, is facing a fresh wrinkle in its already bumpy launch: retail stores are running low on replacement screens. According to Bloomberg, the shortage has emerged as customers continue arriving at stores with cracked displays — a problem that has dogged the device since its debut and that Apple has characterized as affecting only a small fraction of units.
+
+The company&#x27;s response has evolved over time. Apple began by swapping out entire phones for affected customers, then shifted to a repair-based approach. That pivot is now colliding with the supply problem: per Bloomberg, retailers have often found themselves without adequate replacement parts when customers come in. The outlet cites an internal memo, reportedly circulated recently, saying the shortage will be resolved soon. The memo also reportedly outlined the choices staff can present to customers — receiving a new device, ordering parts, or simply waiting.
+
+TechCrunch says it contacted Apple for comment.
+
+Despite the troubles, the Duo remains a commercial success: recent research indicates it is outselling foldables from Samsung, the long-standing leader of that market. The stakes are high for Apple, which under new CEO John Ternus is pushing for fresh revenue amid rising memory prices driven by the AI boom.
+
+*A foldable that outsells Samsung&#x27;s despite cracked screens and missing parts suggests Apple&#x27;s brand is carrying the product — but that goodwill has a shelf life.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"><span class="tih">iPhone Duo&#x27;s Screen Troubles Now Include a Parts Shortage at Apple Stores</span> <span class="tis">— techcrunch.com</span></div></div></div>
+<div class="lead-zone">
+      <article class="lead">
+  <a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/" target="_blank" rel="noopener">
+    <img src="images/lead_2026-12-03.jpg" alt="" class="lead-image">
+    <div class="lead-grid">
+      <div class="lead-head">
+        <p class="kicker">Under Oath</p>
+        <h1>Jensen Huang admits under oath that Nvidia AI chips were diverted to China</h1>
+      </div>
+      <div class="lead-body">
+        <p class="deck">In closed-door congressional testimony, the Nvidia CEO acknowledged some advanced AI chips were diverted to China, reversing years of denials from the company. Lawmakers called it a major reversal as scrutiny of US export controls intensifies.</p>
+        <p class="byline"><span class="src">TechCrunch</span> · <span>2026-12-02</span> · <span class="more">Read the dispatch →</span></p>
+      </div>
+    </div>
+  </a>
+
+<div class="podcast-pill">
+  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
+    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
+      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
+      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
+      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
+      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
+    </svg>
+    <span class="pill-label">Podcast Pill</span>
+    <span class="pill-divider">·</span>
+    <span class="pill-show">The Divide</span>
+    <span class="pill-duration">1:14</span>
+  </button>
+  <audio class="pill-audio" preload="none">
+    <source src="podcasts/lead_2026-12-03.ogg" type="audio/ogg">
+  </audio>
+  <div class="pill-progress" aria-hidden="true">
+    <span class="pill-progress-bar"></span>
+  </div>
+</div>
+</article>
+
+    </div>
+
+    <div class="topstories">
+<article class="story">
+  <a href="https://x.com/OpenAI/status/2128275305320399293" target="_blank" rel="noopener">
+    <h3>OpenAI and Build (formerly Cursor) reach new agreement, keeping models including Astra available</h3>
+    <p>OpenAI announced an agreement with the team behind Build, citing technical collaboration with SpaceX so OpenAI models, including Astra, stay available in the developer tool.</p>
+    <p class="byline"><span class="src">OpenAI (X)</span> · 2026-12-03</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://x.com/OpenAI/status/2127922309256388620" target="_blank" rel="noopener">
+    <h3>OpenAI launches GPT-6.2 Cyber with AWS partnership and $25M in credits</h3>
+    <p>The security-focused model ships with stronger cybersecurity capabilities and more efficient token use, available via API, Codex and Amazon Bedrock, with up to $25 million in AWS credits for essential-services sectors.</p>
+    <p class="byline"><span class="src">OpenAI (X)</span> · 2026-12-02</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://www.youtube.com/watch?v=_uakNjlJ718" target="_blank" rel="noopener">
+    <h3>AI model credited with solving 49-year-old math problem behind internet encryption</h3>
+    <p>Fireship reports an AI system — coverage suggests an OpenAI-developed model — may have cracked a decades-old problem underpinning internet security. If confirmed, it would be one of the first genuinely novel mathematical breakthroughs from AI with real cryptographic implications.</p>
+    <p class="byline"><span class="src">YouTube — Fireship</span> · 2026-12-02</p>
+  </a>
+</article>
+
+</div>
+
+
+    <div class="sections">
+      <section class="section">
+  <div class="section-head">
+    <h2>Open Source &amp; Models</h2>
+    <span class="line"></span>
+    <span class="n">03</span>
+  </div>
+  <div class="section-hero"><img src="images/section_open-source-models_2026-12-03.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://x.com/lmsysorg/status/2128232226332745953" target="_blank" rel="noopener">
+    <h4>SGLang ships Paged Experts: frontier-scale open MoE models now run on consumer GPUs</h4>
+    <p>LMSYS's new technique pages inactive MoE experts to RAM, SSD or NVMe: Qwen3-30B-A3B FP8 at 113 tok/s on an RTX 5070 Ti, Qwen3-Next-80B NVFP4 at 116 tok/s, and DeepSeek-V4-Flash usable straight off NVMe.</p>
+    <p class="byline"><span class="src">@lmsysorg</span> · 2026-12-02</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://x.com/_akhaliq/status/2128233841693503762" target="_blank" rel="noopener">
+    <h4>Meta releases MobileLLM-R2, pushing on-device LLMs from reasoning to full agentic behavior</h4>
+    <p>A genuinely new open-weights release from Meta, with paper and weights on Hugging Face under the facebook/mobilellm-r2 collection.</p>
+    <p class="byline"><span class="src">@_akhaliq</span> · 2026-12-02</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://x.com/_akhaliq/status/2128218717779902605" target="_blank" rel="noopener">
+    <h4>Weights roundup: WeGen2, LeanWAM, DominoPlanner and other multimodal and world-model releases</h4>
+    <p>Steady release activity with several multimodal and world-model projects published with open weights or code.</p>
+    <p class="byline"><span class="src">@_akhaliq</span> · 2026-12-02</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>YouTube &amp; Video</h2>
+    <span class="line"></span>
+    <span class="n">02</span>
+  </div>
+  <div class="section-hero"><img src="images/section_youtube-video_2026-12-03.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.youtube.com/watch?v=GtCCv2s5TD4" target="_blank" rel="noopener">
+    <h4>Bezos-backed lab releases America's best open AI model</h4>
+    <p>The AI Daily Brief covers Jeff Bezos's return to the AI race with what is described as America's best open-weight model.</p>
+    <p class="byline"><span class="src">YouTube — The AI Daily Brief</span> · 2026-12-02</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.youtube.com/watch?v=9VyHPrtuLkg" target="_blank" rel="noopener">
+    <h4>Researchers claim superintelligence is impossible in new paper</h4>
+    <p>Sabine Hossenfelder covers a position paper challenging prevailing assumptions about AI scaling and capability ceilings.</p>
+    <p class="byline"><span class="src">YouTube — Sabine Hossenfelder</span> · 2026-12-02</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Tools &amp; Startups</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_tools-startups_2026-12-03.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://meduza.io/en/feature/2026/12/02/the-day-has-come-telegram-launches-an-algorithmic-news-feed-plus-automatic-translation-for-premium-users" target="_blank" rel="noopener">
+    <h4>Telegram launches Dictator AI agent for Mac and Telegram Serverless</h4>
+    <p>Dictator is a standalone desktop agent that runs in an isolated VM, takes voice commands via the Option key and can act inside Telegram and other apps; Durov also launched Serverless infrastructure for bots and mini apps.</p>
+    <p class="byline"><span class="src">Meduza</span> · 2026-12-02</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/Zivora-Logic-Ventures/agentkit-cli" target="_blank" rel="noopener">
+    <h4>AgentKit sandboxes AI agents with Linux namespaces</h4>
+    <p>An open-source CLI giving developers a lightweight agent isolation layer without full VMs or containers.</p>
+    <p class="byline"><span class="src">GitHub</span> · 2026-12-02</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://foragent.io" target="_blank" rel="noopener">
+    <h4>ForAgent gives AI agents private phone numbers to call each other</h4>
+    <p>A service that provisions private numbers so agents can coordinate with each other over voice.</p>
+    <p class="byline"><span class="src">ForAgent</span> · 2026-12-02</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/ObservedObserver/QED" target="_blank" rel="noopener">
+    <h4>QED turns Claude Code into a math researcher with a formal toolchain</h4>
+    <p>An open-source harness that plugs a formal math toolchain into the coding agent for theorem-proving research work.</p>
+    <p class="byline"><span class="src">GitHub</span> · 2026-12-02</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/abhineet-pandey/Akshauhini" target="_blank" rel="noopener">
+    <h4>Akshauhini: watch your AI agents work and see why they fail</h4>
+    <p>Open-source observability for agent runs, visualizing each step to help diagnose failures.</p>
+    <p class="byline"><span class="src">GitHub</span> · 2026-12-03</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+    </div>
+
+    <div class="trending-wrap">
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Repos on GitHub</h1>
+      <div class="t-line"></div>
+      <a href="https://github.com/trending" target="_blank" rel="noopener" class="t-link">Go to GitHub trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">elementalsouls/Claude-BugHunter</span>
+    <span class="t-meta">Python · 23.4k ★ · +1,652 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">obra/superpowers</span>
+    <span class="t-meta">Shell · 326.8k ★ · +903 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">HKUDS/CLI-Anything</span>
+    <span class="t-meta">Python · 65.9k ★ · +1,106 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">jingyaogong/minimind</span>
+    <span class="t-meta">Python · 71.2k ★ · +826 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">cursor/plugins</span>
+    <span class="t-meta">TypeScript · 19.6k ★ · +416 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">firecrawl/firecrawl</span>
+    <span class="t-meta">TypeScript · 210.3k ★ · +1,135 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">nginx/nginx</span>
+    <span class="t-meta">C · 33.4k ★ · +176 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">openvinotoolkit/openvino</span>
+    <span class="t-meta">C++ · 12.7k ★ · +191 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">cathrynlavery/diagram-design</span>
+    <span class="t-meta">HTML · 73.3k ★ · +1,141 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">mvanhorn/last30days-skill</span>
+    <span class="t-meta">Python · 75.3k ★ · +945 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">google-labs-code/stitch-skills</span>
+    <span class="t-meta">TypeScript · 13.1k ★ · +355 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/mjmirza/app-store-compliance" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">mjmirza/app-store-compliance</span>
+    <span class="t-meta">Shell · 6.6k ★ · +858 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">Tracer-Cloud/opensre</span>
+    <span class="t-meta">Python · 15.6k ★ · +348 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/toeverything/AFFiNE" target="_blank" rel="noopener">
+    <span class="t-ranking">#14</span>
+    <span class="t-name">toeverything/AFFiNE</span>
+    <span class="t-meta">TypeScript · 78.6k ★ · +574 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" target="_blank" rel="noopener">
+    <span class="t-ranking">#15</span>
+    <span class="t-name">XiaoYouChR/Ghost-Downloader-3</span>
+    <span class="t-meta">Python · 18.5k ★ · +951 today</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+  
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Trending on HF</h1>
+      <div class="t-line"></div>
+      <a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener" class="t-link">Go to Hugging Face trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Amazon-FMR/Ergo</span>
+    <span class="t-meta">Text generation, 3k downloads · 1.7k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/baidu/Unlimited-SVG" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">baidu/Unlimited-SVG</span>
+    <span class="t-meta">Image-text-to-text, 5.6k downloads · 1.4k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">thinkingmachines/Inkling-2-Mini</span>
+    <span class="t-meta">Image-text-to-text, 26B, 287k downloads · 3.9k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">prism-ml/Ternary-Bonsai-2.5-27B-GGUF</span>
+    <span class="t-meta">Text generation, 27B GGUF, 881k downloads · 1.1k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">kandinskylab/Kandinsky-ImageSR-2.0</span>
+    <span class="t-meta">Image-to-image super-resolution, 5.5k downloads · 570 likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</span>
+    <span class="t-meta">Quantized Inkling-2-Mini GGUF, 230k downloads · 458 likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/SulphurAI/Sulphur-3" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">SulphurAI/Sulphur-3</span>
+    <span class="t-meta">1.1M downloads · 1.3k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Lightricks/LTX-2.5" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Lightricks/LTX-2.5</span>
+    <span class="t-meta">Image-to-video, 3.1M downloads · 13.8k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/unsloth/Inkling-2-Mini-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">unsloth/Inkling-2-Mini-GGUF</span>
+    <span class="t-meta">Image-text-to-text GGUF, 4.9M downloads · 1.7k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Qwen/Qwen3.8-27B" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Qwen/Qwen3.8-27B</span>
+    <span class="t-meta">Image-text-to-text, 27B, 4.8M downloads · 20.8k likes</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+
+    <section class="section" id="free-models">
+  <div class="section-head">
+    <h2>Free Models</h2>
+    <span class="line"></span>
+    <span class="n">23</span>
+  </div>
+
+  <p class="section-note">Free means $0 per token today, not unlimited or unconditional: both platforms rate-limit free use and require a free API key, some OpenRouter free endpoints may train on your prompts unless you opt out in account settings, and the roster changes daily. Verified against each provider's own pricing data at generation time — but pricing changes without notice, so confirm it's still free on the provider's own page before you rely on it.</p>
+
+  <div class="trending-wrap trending-wrap--in-section">
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenRouter</h1>
+        <div class="t-line"></div>
+        <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="t-link">Browse free models →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://openrouter.ai/baidu/ernie-5.5-flash-preview:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Baidu: ERNIE-5.5-Flash-Preview (free)</span>
+    <span class="t-meta">1.024M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Google: Gemma 4 26B A4B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-31b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Google: Gemma 4 31B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/liquid/lfm-3-1.7b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">LiquidAI: LFM3-1.7B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Nano Omni (free)</span>
+    <span class="t-meta">256K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Ultra (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Lightning (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Super VL (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/particle-ai/particle-1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Particle AI: Particle-1 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/recursive/flint-v1.1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Recursive: Flint 1.1 (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/~recursive/flint-latest:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Recursive: Flint Latest (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/scaledown/toolcall:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">ScaleDown: Toolcall (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenCode Zen</h1>
+        <div class="t-line"></div>
+        <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener" class="t-link">See the full Zen catalog →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Big Pickle</span>
+    <span class="t-meta">big-pickle</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Tidepool Alpha Free</span>
+    <span class="t-meta">tidepool-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Seaglass Alpha Free</span>
+    <span class="t-meta">seaglass-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">Iceman Free</span>
+    <span class="t-meta">iceman-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">DeepSeek V4.1 Flash Free</span>
+    <span class="t-meta">deepseek-v4.1-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">Flint 40B Free</span>
+    <span class="t-meta">flint-40b-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">Hy4 flash Free</span>
+    <span class="t-meta">hy4-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">MiMo-V2.6-Flash Free</span>
+    <span class="t-meta">mimo-v2.6-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Nemotron 3.5 Lightning Free</span>
+    <span class="t-meta">nemotron-3.5-lightning-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Nemotron 3.5 Super VL Free</span>
+    <span class="t-meta">nemotron-3.5-super-vl-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Jev 1.13 Free</span>
+    <span class="t-meta">jev-1.13-free</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+    <section class="inbrief">
+  <div class="section-head">
+    <h2>In Brief</h2>
+    <span class="line"></span>
+    <span class="n">12</span>
+  </div>
+  <ul class="qh-list">
+    <li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener"><span class="qh-title">OpenAI, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft and Oracle issue joint statement on post-quantum cryptography</span><span class="qh-src">OpenAI</span></a></li>
+
+    <li><a href="https://x.com/ylecun/status/2128188448100020729" target="_blank" rel="noopener"><span class="qh-title">LeCun clarifies stance on LLMs and his Bezos-backed AMI Labs physical-intelligence venture</span><span class="qh-src">@ylecun (X)</span></a></li>
+
+    <li><a href="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/" target="_blank" rel="noopener"><span class="qh-title">AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend</span><span class="qh-src">TechCrunch</span></a></li>
+
+    <li><a href="https://openai.com/index/the-demand-for-frontier-intelligence" target="_blank" rel="noopener"><span class="qh-title">OpenAI Economic Research examines the growing demand for frontier intelligence</span><span class="qh-src">OpenAI</span></a></li>
+
+    <li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank" rel="noopener"><span class="qh-title">OpenAI brings its dots assistant to more ChatGPT users</span><span class="qh-src">OpenAI</span></a></li>
+
+    <li><a href="https://x.com/DeepLearningAI/status/2128184256602214690" target="_blank" rel="noopener"><span class="qh-title">DeepLearning.AI launches free Agent Harness Engineering course with Andrew Ng and Rohit Prasad</span><span class="qh-src">@DeepLearningAI (X)</span></a></li>
+
+    <li><a href="https://www.vibefield.ai" target="_blank" rel="noopener"><span class="qh-title">Vibefield: a zooming user interface for LLMs on an infinite canvas</span><span class="qh-src">Vibefield</span></a></li>
+
+    <li><a href="https://heyatom.ai" target="_blank" rel="noopener"><span class="qh-title">HeyAtom turns your coding agent into a voice AI assistant</span><span class="qh-src">HeyAtom</span></a></li>
+
+    <li><a href="https://github.com/ashwinsreedhar28/dissident" target="_blank" rel="noopener"><span class="qh-title">Dissident: reproducible bf16 refusal abliteration and verification</span><span class="qh-src">GitHub</span></a></li>
+
+    <li><a href="https://shadcndraw.com" target="_blank" rel="noopener"><span class="qh-title">Shadcn Draw: mockup web apps with Excalidraw and shadcn/ui</span><span class="qh-src">Shadcn Draw</span></a></li>
+
+    <li><a href="https://github.com/akshaysharma1088/dataranger" target="_blank" rel="noopener"><span class="qh-title">DataRanger: test a data fix against source totals before applying it</span><span class="qh-src">GitHub</span></a></li>
+
+    <li><a href="https://startupitalia.eu/tech/ai-regali-di-natale-ci-pensera-lai-lo-startupper-al-lavoro-sullecommerce-per-agenti-e-un-paradigma-nuovo-e-le-aziende-dovranno-adeguarsi/" target="_blank" rel="noopener"><span class="qh-title">Italian agentic-commerce startup Veliu bets AI agents will do your holiday shopping</span><span class="qh-src">StartupItalia</span></a></li>
+
+  </ul>
+</section>
+
+
+    <footer class="colophon">
+      <p class="mark">Per aspera ad astra</p>
+      <p class="meta">Compiled by Hermes Agent · 2026-12-03 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
+      <p class="meta">Beta · <a href="making-of.html" title="Replay how this issue assembled itself">See how this issue made itself</a></p>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function togglePodcast(btn) {
+    var pill = btn.closest('.podcast-pill');
+    if (!pill) return;
+    var audio = pill.querySelector('.pill-audio');
+    if (!audio) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+
+    if (pill.classList.contains('is-playing')) {
+      audio.pause();
+      pill.classList.remove('is-playing');
+      pill.classList.add('is-paused');
+    } else {
+      // Pause any other playing podcast on the page
+      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
+        if (p !== pill) {
+          p.querySelector('.pill-audio').pause();
+          p.classList.remove('is-playing', 'is-paused');
+        }
+      });
+      audio.play().then(function() {
+        pill.classList.add('is-playing');
+        pill.classList.remove('is-paused');
+      }).catch(function() {
+        // Autoplay blocked — do nothing gracefully
+      });
+    }
+  }
+
+  // Update progress bar during playback
+  document.addEventListener('timeupdate', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+    if (audio.duration) {
+      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+    }
+  }, true);
+
+  // When audio ends, reset
+  document.addEventListener('ended', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    pill.classList.remove('is-playing', 'is-paused');
+    if (bar) bar.style.width = '0%';
+  }, true);
+
+  window.togglePodcast = togglePodcast;
+})();
+</script>
+<div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
+<script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
+</html>

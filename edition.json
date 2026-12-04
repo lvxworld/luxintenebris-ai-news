@@ -1,298 +1,357 @@
 {
-  "issue_no": 161,
-  "date_iso": "2026-12-03",
-  "date_human": "December 03, 2026",
+  "issue_no": 162,
+  "date_iso": "2026-12-04",
+  "date_human": "December 04, 2026",
   "notice": null,
   "lead": {
-    "kicker": "Under Oath",
-    "title": "Jensen Huang admits under oath that Nvidia AI chips were diverted to China",
-    "summary": "In closed-door congressional testimony, the Nvidia CEO acknowledged some advanced AI chips were diverted to China, reversing years of denials from the company. Lawmakers called it a major reversal as scrutiny of US export controls intensifies.",
+    "kicker": "Inference money",
+    "title": "Baseten raises $3B at a $30B valuation as inference infrastructure demand triples revenue",
+    "summary": "The AI inference startup closed a two-tranche Series G led by Sands Capital and Altimeter at valuations of $26B and $30B, six months after a $1.5B raise at $11-13B. Its annual revenue run rate has tripled in that window, underscoring how much of the AI buildout's money is now flowing to the serving layer rather than model training.",
     "source": "TechCrunch",
-    "date": "2026-12-02",
-    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "image": "images/lead_2026-12-03.jpg"
+    "date": "2026-12-03",
+    "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "image": "images/lead_2026-12-04.jpg"
   },
   "top_stories": [
     {
-      "title": "OpenAI and Build (formerly Cursor) reach new agreement, keeping models including Astra available",
-      "summary": "OpenAI announced an agreement with the team behind Build, citing technical collaboration with SpaceX so OpenAI models, including Astra, stay available in the developer tool.",
-      "source": "OpenAI (X)",
-      "url": "https://x.com/OpenAI/status/2128275305320399293",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "OpenAI launches GPT-6.2 Cyber with AWS partnership and $25M in credits",
-      "summary": "The security-focused model ships with stronger cybersecurity capabilities and more efficient token use, available via API, Codex and Amazon Bedrock, with up to $25 million in AWS credits for essential-services sectors.",
-      "source": "OpenAI (X)",
-      "url": "https://x.com/OpenAI/status/2127922309256388620",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "AI model credited with solving 49-year-old math problem behind internet encryption",
-      "summary": "Fireship reports an AI system — coverage suggests an OpenAI-developed model — may have cracked a decades-old problem underpinning internet security. If confirmed, it would be one of the first genuinely novel mathematical breakthroughs from AI with real cryptographic implications.",
-      "source": "YouTube — Fireship",
-      "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Sequoia, Index and Bessemer back Ora's $75M bet to make the web ready for AI agents",
-      "summary": "The seed-plus-Series-A round values the agent-readiness infrastructure startup at $435M, with angels including Andrew Ng, Marc Benioff and Aravind Srinivas.",
+      "title": "Cognition reaches $78B valuation just three months after hitting $48B",
+      "summary": "The maker of Devin raised over $3B from Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, with annualized revenue up from ~$900M to $1.4B.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "date": "2026-12-02"
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    },
+    {
+      "title": "Google DeepMind launches MedGemma 2, its most capable open health AI model",
+      "summary": "Built on Gemma 4, MedGemma 2 ships as a 26B model (4B active) plus a compact E4B version for offline on-device use, available on Hugging Face and Google AI Edge.",
+      "source": "Google DeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2128536778009108496"
+    },
+    {
+      "title": "Ai2 releases MolmoWeb 2, open-weight visual web agents up to 27B",
+      "summary": "The 4B/9B/27B agents are trained with RL for complex browsing tasks and ship with weights, training data and code; the 27B model reportedly solves 75.3% of Online-Mind2Web.",
+      "source": "Allen Institute for AI",
+      "url": "https://allenai.org/blog/molmoweb2"
+    },
+    {
+      "title": "OpenAI expands AI agents to ChatGPT Plus users worldwide, adds ChatGPT Wallet",
+      "summary": "Agents are now available globally to Plus subscribers, with the ability to complete online purchases through a new ChatGPT Wallet built with major credit card partners.",
+      "source": "Economic Times",
+      "url": "https://m.economictimes.com/tech/artificial-intelligence/openai-expands-ai-agents-to-chatgpt-plus-users-globally/articleshow/136388258.cms"
     }
   ],
   "sections": [
     {
-      "title": "Open Source & Models",
-      "image": "images/section_open-source-models_2026-12-03.jpg",
+      "title": "Research & Papers",
       "items": [
         {
-          "title": "SGLang ships Paged Experts: frontier-scale open MoE models now run on consumer GPUs",
-          "summary": "LMSYS's new technique pages inactive MoE experts to RAM, SSD or NVMe: Qwen3-30B-A3B FP8 at 113 tok/s on an RTX 5070 Ti, Qwen3-Next-80B NVFP4 at 116 tok/s, and DeepSeek-V4-Flash usable straight off NVMe.",
-          "source": "@lmsysorg",
-          "url": "https://x.com/lmsysorg/status/2128232226332745953",
-          "date": "2026-12-02"
+          "title": "Adaptive reasoning for vision-language-action models: think less, act better",
+          "summary": "Instead of emitting long chain-of-thought at every control step, the robot policy learns when reasoning is needed, improving performance and generalization while cutting reasoning overhead.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05733"
         },
         {
-          "title": "Meta releases MobileLLM-R2, pushing on-device LLMs from reasoning to full agentic behavior",
-          "summary": "A genuinely new open-weights release from Meta, with paper and weights on Hugging Face under the facebook/mobilellm-r2 collection.",
-          "source": "@_akhaliq",
-          "url": "https://x.com/_akhaliq/status/2128233841693503762",
-          "date": "2026-12-02"
+          "title": "A survey of LLM agent trajectory analysis, from failure attribution to enhancement",
+          "summary": "Covers how to attribute failures in nondeterministic, multi-turn, tool-using agent runs and how to turn that diagnosis into concrete enhancements.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05702"
         },
         {
-          "title": "Weights roundup: WeGen2, LeanWAM, DominoPlanner and other multimodal and world-model releases",
-          "summary": "Steady release activity with several multimodal and world-model projects published with open weights or code.",
-          "source": "@_akhaliq",
-          "url": "https://x.com/_akhaliq/status/2128218717779902605",
-          "date": "2026-12-02"
+          "title": "Thoughtful Prediction: a data-efficient pretraining objective",
+          "summary": "Proposes learning more per document than next-token compression, targeting the mismatch between compute growth and the supply of human-written web data.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05253"
+        },
+        {
+          "title": "RubricRobustness shows rubric-based LLM benchmarks break under simple perturbations",
+          "summary": "Expert-curated rubric evaluators for long-form reasoning prove sensitive to trivial rewrites of responses, questioning their reliability as benchmarks.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05184"
+        },
+        {
+          "title": "RLVR makes agents win more, but not necessarily reason more reliably",
+          "summary": "RL from verifiable rewards improves interactive task success without improving the reliability of visible reasoning across turns, separating outcome gains from reasoning quality.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06002"
         }
-      ]
+      ],
+      "image": "images/section_research-papers_2026-12-04.jpg"
     },
     {
-      "title": "YouTube & Video",
-      "image": "images/section_youtube-video_2026-12-03.jpg",
+      "title": "Open Source & Models",
       "items": [
         {
-          "title": "Bezos-backed lab releases America's best open AI model",
-          "summary": "The AI Daily Brief covers Jeff Bezos's return to the AI race with what is described as America's best open-weight model.",
-          "source": "YouTube — The AI Daily Brief",
-          "url": "https://www.youtube.com/watch?v=GtCCv2s5TD4",
-          "date": "2026-12-02"
+          "title": "StepFun releases Step-5: a 600B MoE with 1M context, served on Together AI",
+          "summary": "The new flagship has ~27B active parameters per token, targets agentic work and coding, and adds vision; Together AI is the launch partner. Weights appear proprietary.",
+          "source": "@togethercompute",
+          "url": "https://x.com/togethercompute/status/2128287507166933280"
         },
         {
-          "title": "Researchers claim superintelligence is impossible in new paper",
-          "summary": "Sabine Hossenfelder covers a position paper challenging prevailing assumptions about AI scaling and capability ceilings.",
-          "source": "YouTube — Sabine Hossenfelder",
-          "url": "https://www.youtube.com/watch?v=9VyHPrtuLkg",
-          "date": "2026-12-02"
+          "title": "Nous Research ships OpenShell plugin (beta) for Hermes Agent",
+          "summary": "Runs agent execution inside the NVIDIA OpenShell sandbox for process isolation with keys kept outside the sandbox; users can review and revert file, cron, script and hook changes. Available on Windows 11, macOS and Linux.",
+          "source": "@NousResearch",
+          "url": "https://x.com/NousResearch/status/2128613249595699212"
+        },
+        {
+          "title": "HF papers roundup: RoMA robot policies, PaddleOCR-VL-1.8, pixel-space VLMs, Synchro video world model",
+          "summary": "Heavy vision-language and world-model activity, including RoMA (VLM as universal robot policy), Beers (pixel-space generation in pretrained VLMs) and Synchro (unified video world model).",
+          "source": "@_akhaliq",
+          "url": "https://x.com/_akhaliq/status/2128579025300025471"
         }
-      ]
+      ],
+      "image": "images/section_open-source-models_2026-12-04.jpg"
+    },
+    {
+      "title": "Hardware & Robotics",
+      "items": [
+        {
+          "title": "China unveils lifelike humanoid robot soldier ahead of Airshow China",
+          "summary": "State TV showed a humanoid operating with quadruped 'robot wolves' on combat-engineer and reconnaissance tasks, including placing demolition charges and mirroring a human operator's movements over a 5G/fiber node.",
+          "source": "Global Times",
+          "url": "https://www.globaltimes.cn/page/202612/1375547.shtml"
+        },
+        {
+          "title": "Congressman accuses Nvidia and Trump of violating constitutional restrictions on GPU export fees",
+          "summary": "House Foreign Affairs ranking member Gregory Meeks charged the administration with evading constitutional limits over GPU export license fees tied to H200 and AMD chip sales to China.",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks"
+        },
+        {
+          "title": "China proposes an 'emotions kill switch' for robot companions",
+          "summary": "Draft regulations would require companion robots to include a one-click emotional-mode shutdown, as the world's largest humanoid producer moves to regulate human-robot emotional bonds.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+        }
+      ],
+      "image": "images/section_hardware-robotics_2026-12-04.jpg"
     },
     {
       "title": "Tools & Startups",
-      "image": "images/section_tools-startups_2026-12-03.jpg",
       "items": [
         {
-          "title": "Telegram launches Dictator AI agent for Mac and Telegram Serverless",
-          "summary": "Dictator is a standalone desktop agent that runs in an isolated VM, takes voice commands via the Option key and can act inside Telegram and other apps; Durov also launched Serverless infrastructure for bots and mini apps.",
-          "source": "Meduza",
-          "url": "https://meduza.io/en/feature/2026/12/02/the-day-has-come-telegram-launches-an-algorithmic-news-feed-plus-automatic-translation-for-premium-users",
-          "date": "2026-12-02"
+          "title": "Melon: an open-source browser with built-in agent orchestration",
+          "summary": "A new open-source browser that ships agent orchestration and remote development support out of the box.",
+          "source": "Hacker News",
+          "url": "https://melon.surf/"
         },
         {
-          "title": "AgentKit sandboxes AI agents with Linux namespaces",
-          "summary": "An open-source CLI giving developers a lightweight agent isolation layer without full VMs or containers.",
+          "title": "Readback: control Claude Code by voice",
+          "summary": "Reads Claude Code output aloud and lets developers approve its prompts by voice for hands-free coding sessions.",
           "source": "GitHub",
-          "url": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
-          "date": "2026-12-02"
+          "url": "https://github.com/badedokun/readback"
         },
         {
-          "title": "ForAgent gives AI agents private phone numbers to call each other",
-          "summary": "A service that provisions private numbers so agents can coordinate with each other over voice.",
-          "source": "ForAgent",
-          "url": "https://foragent.io",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "QED turns Claude Code into a math researcher with a formal toolchain",
-          "summary": "An open-source harness that plugs a formal math toolchain into the coding agent for theorem-proving research work.",
+          "title": "Linedesk: a self-hosted open-source AI phone receptionist",
+          "summary": "Handles inbound calls on infrastructure you control, with no hosted service required.",
           "source": "GitHub",
-          "url": "https://github.com/ObservedObserver/QED",
-          "date": "2026-12-02"
+          "url": "https://github.com/linedesk/linedesk"
         },
         {
-          "title": "Akshauhini: watch your AI agents work and see why they fail",
-          "summary": "Open-source observability for agent runs, visualizing each step to help diagnose failures.",
+          "title": "DNey Guard blocks sensitive data before it reaches ChatGPT or Claude",
+          "summary": "A Chrome extension that detects and intercepts sensitive data before it is pasted into AI chatbots.",
           "source": "GitHub",
-          "url": "https://github.com/abhineet-pandey/Akshauhini",
-          "date": "2026-12-03"
+          "url": "https://github.com/gkasinath2020/dney-guard-chrome"
+        },
+        {
+          "title": "Warm worktrees cuts build time and disk use for coding agents",
+          "summary": "Reduces build time and disk usage when running coding agents across multiple Git worktrees.",
+          "source": "GitHub",
+          "url": "https://github.com/theblixguy/warm-worktrees"
         }
-      ]
+      ],
+      "image": "images/section_tools-startups_2026-12-04.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+          "summary": "The Belgium-based AI developer-security platform raised a $370M Series C led by PSG Equity, with revenue up 400% in ten months to ~$100M.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        }
+      ],
+      "image": "images/section_money-markets_2026-12-04.jpg"
     }
   ],
-  "trending": {
-    "github": {
-      "title": "GitHub Trending",
-      "url": "https://github.com/trending",
-      "link_label": "github.com/trending",
-      "date": "2026-12-03",
-      "items": [
-        {"name": "elementalsouls/Claude-BugHunter", "url": "https://github.com/elementalsouls/Claude-BugHunter", "meta": "Python · 23.4k ★ · +1,652 today"},
-        {"name": "obra/superpowers", "url": "https://github.com/obra/superpowers", "meta": "Shell · 326.8k ★ · +903 today"},
-        {"name": "HKUDS/CLI-Anything", "url": "https://github.com/HKUDS/CLI-Anything", "meta": "Python · 65.9k ★ · +1,106 today"},
-        {"name": "jingyaogong/minimind", "url": "https://github.com/jingyaogong/minimind", "meta": "Python · 71.2k ★ · +826 today"},
-        {"name": "cursor/plugins", "url": "https://github.com/cursor/plugins", "meta": "TypeScript · 19.6k ★ · +416 today"},
-        {"name": "firecrawl/firecrawl", "url": "https://github.com/firecrawl/firecrawl", "meta": "TypeScript · 210.3k ★ · +1,135 today"},
-        {"name": "nginx/nginx", "url": "https://github.com/nginx/nginx", "meta": "C · 33.4k ★ · +176 today"},
-        {"name": "openvinotoolkit/openvino", "url": "https://github.com/openvinotoolkit/openvino", "meta": "C++ · 12.7k ★ · +191 today"},
-        {"name": "cathrynlavery/diagram-design", "url": "https://github.com/cathrynlavery/diagram-design", "meta": "HTML · 73.3k ★ · +1,141 today"},
-        {"name": "mvanhorn/last30days-skill", "url": "https://github.com/mvanhorn/last30days-skill", "meta": "Python · 75.3k ★ · +945 today"},
-        {"name": "google-labs-code/stitch-skills", "url": "https://github.com/google-labs-code/stitch-skills", "meta": "TypeScript · 13.1k ★ · +355 today"},
-        {"name": "mjmirza/app-store-compliance", "url": "https://github.com/mjmirza/app-store-compliance", "meta": "Shell · 6.6k ★ · +858 today"},
-        {"name": "Tracer-Cloud/opensre", "url": "https://github.com/Tracer-Cloud/opensre", "meta": "Python · 15.6k ★ · +348 today"},
-        {"name": "toeverything/AFFiNE", "url": "https://github.com/toeverything/AFFiNE", "meta": "TypeScript · 78.6k ★ · +574 today"},
-        {"name": "XiaoYouChR/Ghost-Downloader-3", "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3", "meta": "Python · 18.5k ★ · +951 today"}
-      ]
+  "trending": null,
+  "quick_hits": [
+    {
+      "title": "OpenAI publishes its thinking on measuring alignment before model releases",
+      "source": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2128551052429635794"
     },
-    "huggingface": {
-      "title": "Models Trending (Hugging Face)",
-      "url": "https://huggingface.co/models?sort=trending",
-      "link_label": "huggingface.co/models",
-      "date": "2026-12-03",
-      "items": [
-        {"name": "Amazon-FMR/Ergo", "url": "https://huggingface.co/Amazon-FMR/Ergo", "meta": "Text generation, 3k downloads · 1.7k likes"},
-        {"name": "baidu/Unlimited-SVG", "url": "https://huggingface.co/baidu/Unlimited-SVG", "meta": "Image-text-to-text, 5.6k downloads · 1.4k likes"},
-        {"name": "thinkingmachines/Inkling-2-Mini", "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini", "meta": "Image-text-to-text, 26B, 287k downloads · 3.9k likes"},
-        {"name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF", "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF", "meta": "Text generation, 27B GGUF, 881k downloads · 1.1k likes"},
-        {"name": "kandinskylab/Kandinsky-ImageSR-2.0", "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0", "meta": "Image-to-image super-resolution, 5.5k downloads · 570 likes"},
-        {"name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF", "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF", "meta": "Quantized Inkling-2-Mini GGUF, 230k downloads · 458 likes"},
-        {"name": "SulphurAI/Sulphur-3", "url": "https://huggingface.co/SulphurAI/Sulphur-3", "meta": "1.1M downloads · 1.3k likes"},
-        {"name": "Lightricks/LTX-2.5", "url": "https://huggingface.co/Lightricks/LTX-2.5", "meta": "Image-to-video, 3.1M downloads · 13.8k likes"},
-        {"name": "unsloth/Inkling-2-Mini-GGUF", "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF", "meta": "Image-text-to-text GGUF, 4.9M downloads · 1.7k likes"},
-        {"name": "Qwen/Qwen3.8-27B", "url": "https://huggingface.co/Qwen/Qwen3.8-27B", "meta": "Image-text-to-text, 27B, 4.8M downloads · 20.8k likes"}
-      ]
+    {
+      "title": "OpenAI Foundation commits $100M to 'Frontier for All' nonprofit initiative",
+      "source": "OpenAI",
+      "url": "https://x.com/OpenAI/status/2128580034936087028"
+    },
+    {
+      "title": "Meta trains LLMs with Reinforcement Learning from Ecosystem Feedback for ads retrieval, +2.79% on App Ads topline",
+      "source": "@omarsar0",
+      "url": "https://x.com/omarsar0/status/2128511583378866287"
+    },
+    {
+      "title": "ShellBench leaderboard shows GPT-6 Astra, Claude Fable 5.2 and GPT-6.1 Sol within a point on everyday tasks",
+      "source": "@omarsar0",
+      "url": "https://x.com/omarsar0/status/2128545228244005236"
+    },
+    {
+      "title": "ElevenLabs details its voice-agent stack: model routing for trust, memory and cost",
+      "source": "@omarsar0",
+      "url": "https://x.com/omarsar0/status/2128607206891241945"
+    },
+    {
+      "title": "a16z-backed codos_ai launches Argus, claiming #1 on EnterpriseRAG at 99.2% accuracy",
+      "source": "@omarsar0",
+      "url": "https://x.com/omarsar0/status/2128555272415420511"
+    },
+    {
+      "title": "PaddleOCR-VL-1.8 ships higher accuracy, faster inference and broader language coverage",
+      "source": "@_akhaliq",
+      "url": "https://x.com/_akhaliq/status/2128406211007770772"
+    },
+    {
+      "title": "New headphones can decode silent thoughts using AI",
+      "source": "YouTube — Matt Wolfe",
+      "url": "https://www.youtube.com/watch?v=XLluTk3LyKY"
     }
-  },
+  ],
   "free_models": {
     "openrouter": {
       "title": "Free on OpenRouter",
       "url": "https://openrouter.ai/models?max_price=0",
       "link_label": "Browse free models on OpenRouter →",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "items": [
-        {"name": "Baidu: ERNIE-5.5-Flash-Preview (free)", "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free", "meta": "1.024M ctx"},
-        {"name": "Google: Gemma 4 26B A4B (free)", "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free", "meta": "262K ctx"},
-        {"name": "Google: Gemma 4 31B (free)", "url": "https://openrouter.ai/google/gemma-4-31b-it:free", "meta": "262K ctx"},
-        {"name": "LiquidAI: LFM3-1.7B (free)", "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free", "meta": "262K ctx"},
-        {"name": "NVIDIA: Nemotron 3 Nano Omni (free)", "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "meta": "256K ctx"},
-        {"name": "NVIDIA: Nemotron 3 Ultra (free)", "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free", "meta": "1M ctx"},
-        {"name": "NVIDIA: Nemotron 3.5 Lightning (free)", "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free", "meta": "1M ctx"},
-        {"name": "NVIDIA: Nemotron 3.5 Super VL (free)", "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free", "meta": "1M ctx"},
-        {"name": "Particle AI: Particle-1 (free)", "url": "https://openrouter.ai/particle-ai/particle-1:free", "meta": "1.04858M ctx"},
-        {"name": "Recursive: Flint 1.1 (free)", "url": "https://openrouter.ai/recursive/flint-v1.1:free", "meta": "262K ctx"},
-        {"name": "Recursive: Flint Latest (free)", "url": "https://openrouter.ai/~recursive/flint-latest:free", "meta": "262K ctx"},
-        {"name": "ScaleDown: Toolcall (free)", "url": "https://openrouter.ai/scaledown/toolcall:free", "meta": "1M ctx"}
+        {
+          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+          "meta": "1.024M ctx"
+        },
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint 1.1 (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Recursive: Flint Latest (free)",
+          "url": "https://openrouter.ai/~recursive/flint-latest:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
+        }
       ]
     },
     "opencode_zen": {
       "title": "Free on OpenCode Zen",
       "url": "https://opencode.ai/docs/zen/",
       "link_label": "See the full Zen catalog →",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "items": [
-        {"name": "Big Pickle", "url": "https://opencode.ai/docs/zen/", "meta": "big-pickle"},
-        {"name": "Tidepool Alpha Free", "url": "https://opencode.ai/docs/zen/", "meta": "tidepool-alpha-free"},
-        {"name": "Seaglass Alpha Free", "url": "https://opencode.ai/docs/zen/", "meta": "seaglass-alpha-free"},
-        {"name": "Iceman Free", "url": "https://opencode.ai/docs/zen/", "meta": "iceman-free"},
-        {"name": "DeepSeek V4.1 Flash Free", "url": "https://opencode.ai/docs/zen/", "meta": "deepseek-v4.1-flash-free"},
-        {"name": "Flint 40B Free", "url": "https://opencode.ai/docs/zen/", "meta": "flint-40b-free"},
-        {"name": "Hy4 flash Free", "url": "https://opencode.ai/docs/zen/", "meta": "hy4-flash-free"},
-        {"name": "MiMo-V2.6-Flash Free", "url": "https://opencode.ai/docs/zen/", "meta": "mimo-v2.6-flash-free"},
-        {"name": "Nemotron 3.5 Lightning Free", "url": "https://opencode.ai/docs/zen/", "meta": "nemotron-3.5-lightning-free"},
-        {"name": "Nemotron 3.5 Super VL Free", "url": "https://opencode.ai/docs/zen/", "meta": "nemotron-3.5-super-vl-free"},
-        {"name": "Jev 1.13 Free", "url": "https://opencode.ai/docs/zen/", "meta": "jev-1.13-free"}
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
       ]
     }
   },
-  "quick_hits": [
-    {
-      "title": "OpenAI, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft and Oracle issue joint statement on post-quantum cryptography",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "LeCun clarifies stance on LLMs and his Bezos-backed AMI Labs physical-intelligence venture",
-      "source": "@ylecun (X)",
-      "url": "https://x.com/ylecun/status/2128188448100020729",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "OpenAI Economic Research examines the growing demand for frontier intelligence",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "OpenAI brings its dots assistant to more ChatGPT users",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "DeepLearning.AI launches free Agent Harness Engineering course with Andrew Ng and Rohit Prasad",
-      "source": "@DeepLearningAI (X)",
-      "url": "https://x.com/DeepLearningAI/status/2128184256602214690",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Vibefield: a zooming user interface for LLMs on an infinite canvas",
-      "source": "Vibefield",
-      "url": "https://www.vibefield.ai",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "HeyAtom turns your coding agent into a voice AI assistant",
-      "source": "HeyAtom",
-      "url": "https://heyatom.ai",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Dissident: reproducible bf16 refusal abliteration and verification",
-      "source": "GitHub",
-      "url": "https://github.com/ashwinsreedhar28/dissident",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Shadcn Draw: mockup web apps with Excalidraw and shadcn/ui",
-      "source": "Shadcn Draw",
-      "url": "https://shadcndraw.com",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "DataRanger: test a data fix against source totals before applying it",
-      "source": "GitHub",
-      "url": "https://github.com/akshaysharma1088/dataranger",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Italian agentic-commerce startup Veliu bets AI agents will do your holiday shopping",
-      "source": "StartupItalia",
-      "url": "https://startupitalia.eu/tech/ai-regali-di-natale-ci-pensera-lai-lo-startupper-al-lavoro-sullecommerce-per-agenti-e-un-paradigma-nuovo-e-le-aziende-dovranno-adeguarsi/",
-      "date": "2026-12-03"
-    }
-  ],
   "spiked": {
-    "duplicate url": 3,
+    "same story": 5,
     "already ran": 1,
-    "thin section": 2
+    "low signal": 2,
+    "thin section": 1
   }
 }
