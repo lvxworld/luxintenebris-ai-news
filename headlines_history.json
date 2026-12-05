@@ -4,204 +4,6 @@
   },
   "headlines": [
     {
-      "text": "Do tool calls execute as intended? Measuring intent-execution correspondence in LLM agents",
-      "source": "arXiv",
-      "date": "2026-10-06",
-      "issue": 103
-    },
-    {
-      "text": "Safe context switching for agents in the wild via orthogonal adaptation",
-      "source": "arXiv",
-      "date": "2026-10-06",
-      "issue": 103
-    },
-    {
-      "text": "Benchmarking jailbreak guardrails for embodied agents",
-      "source": "arXiv",
-      "date": "2026-10-06",
-      "issue": 103
-    },
-    {
-      "text": "OpenAI Discusses $30B Fundraising Round at $1.4T Valuation",
-      "source": "EIA",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "DeepSeek to Raise Over $12B in Tencent-Backed Funding Round",
-      "source": "TheNextWeb",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "OpenAI Releases Frontier Model Mathematical Results",
-      "source": "OpenAI",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "OpenAI Launches Decisions API in Public Beta",
-      "source": "omarsar0",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Google DeepMind Releases EmbeddingGemma 2",
-      "source": "GoogleDeepMind",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "GUI-HARVEST: Self-Improving GUI Agents Through Evidence-Driven Harness Evolution",
-      "source": "HuggingFace",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "HuatuoGPT-3: RL-Only Domain Adaptation from Base Models",
-      "source": "HuggingFace",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Knowing When Not to Answer: Cross-Domain Multi-Turn Generalization of Underspecification Signals",
-      "source": "arXiv",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs",
-      "source": "arXiv",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Toward Alignment Scaling Laws: A Framework and First Preregistered Measurements",
-      "source": "arXiv",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "AMD Ryzen AI Max Pro 495 Powers Dozens of AI Mini PCs and Workstations",
-      "source": "WCCFTech",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "TwelveLabs Releases Pegasus 1.6 for First-Person Video Understanding",
-      "source": "The Robot Report",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "FireDome Builds Autonomous 'Artillery' for Wildfire Defense",
-      "source": "The Robot Report",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Underdog: Fully On-Device Private AI Assistant from Conway Research",
-      "source": "TechCrunch",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "FastRouter.ai: Intelligent LLM Routing for Cost, Latency, and Quality",
-      "source": "Product Hunt",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Cloudflare Web Search API Gives AI Agents Access to Live Internet Data",
-      "source": "Product Hunt",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "devpit: A Native Control Room for Your Claude Code Agents",
-      "source": "Product Hunt",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "OpenBot: Tag Specialized Agents Like Friends or Employees",
-      "source": "Product Hunt",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Nous Research Launches Hermes Index Agent Benchmark",
-      "source": "NousResearch",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Xiaomi MiMo-V2.6-Pro Leads Open Weights After RL Fix for Test Cheating",
-      "source": "DeepLearningAI",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Anthropic Expands Cyber Verification Program for Security Researchers",
-      "source": "AnthropicAI",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Jev-as-a-Judge Framework for Full Agent Trajectory Evaluation",
-      "source": "omarsar0",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Agent Benchmark Verifier Audit Finds 206 Bugs in Zapier AutomationBench",
-      "source": "omarsar0",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "ALoDLM: Adaptively Looped Diffusion Language Models",
-      "source": "@_akhaliq",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "OmniReasoning: Pushing the Limits of Audio-Visual Joint Reasoning",
-      "source": "@_akhaliq",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Lambda to Raise $4B in Pre-IPO Round Ahead of Planned IPO",
-      "source": "TechCrunch",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Flai Raises $27M Series A for AI Dealership Software",
-      "source": "TechCrunch",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "Ex-Ramp Engineers Raise $25M for AI Ad Platform Melius",
-      "source": "TechCrunch",
-      "date": "2026-10-07",
-      "issue": 104
-    },
-    {
-      "text": "OpenAI rolls out GPT-6 with Intelligent UI across all tiers",
-      "source": "OpenAI",
-      "date": "2026-10-08",
-      "issue": 105
-    },
-    {
-      "text": "Google DeepMind makes SynthID Detector publicly available for cross-platform AI content provenance",
-      "source": "GoogleDeepMind",
-      "date": "2026-10-08",
-      "issue": 105
-    },
-    {
       "text": "SpaceX wants to borrow $40 billion to buy Nvidia AI chips as infrastructure demand surges",
       "source": "24/7 Wall St.",
       "date": "2026-10-08",
@@ -12002,6 +11804,204 @@
       "source": "YouTube \u2014 Matt Wolfe",
       "date": "2026-12-04",
       "issue": 162
+    },
+    {
+      "text": "Alibaba ships Qwen 4, and the ecosystem adopted it on day one",
+      "source": "Hugging Face / X",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "AI chip stocks slide after report OpenAI revenue stalled near $50B",
+      "source": "Yahoo Finance",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "TSMC breaks ground on fifth Arizona fab with Trump, Cook and Su in attendance",
+      "source": "CNBC",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Meta CTO Bosworth details Muse, Meta's new AI platform",
+      "source": "Bloomberg Technology",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Anthropic opens up its pretraining loss trends and frontier pacing research",
+      "source": "Anthropic (X)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Agentic Geometric Perception: tool-composing agents beat monolithic 3D models",
+      "source": "Hugging Face papers",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Signals, Not Verdicts: stateful runtime protection for tool-using agents",
+      "source": "Hugging Face papers",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Expressive video diffusion world models trained from scratch in under 50 GPU hours",
+      "source": "arXiv",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "WBench-Long stress-tests interactive world models over minute-to-hour horizons",
+      "source": "Hugging Face papers",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Emergent symbols or reasoning shortcuts? A critical re-examination",
+      "source": "arXiv",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "PLAIDEval brings comparable instruction-following scores across benchmarks",
+      "source": "arXiv",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Sara Hooker: 'owning your AI' is now every company's question",
+      "source": "Together AI (X)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Kimi k3.1 pro opens up for post-training on Together AI",
+      "source": "Together AI (X)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Hugging Face launches an integrated OCI/Docker container registry",
+      "source": "Hugging Face (X)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Google launches Pillowfort, an AI experiment for building games from text or sketches",
+      "source": "Android Authority",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Gemini API rolls out mid-conversation system instructions",
+      "source": "Gemini API (X)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Show HN: Stk, an agent-native web framework with a built-in verification loop",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Show HN: ArsGuard, an open-source prompt-injection detector for AI agents",
+      "source": "GitHub",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Show HN: Dex by SuperDurable \u2014 durable execution with zero dependencies",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Panthalassa raises $250M for wave-powered AI data centers at sea",
+      "source": "Tech Startups",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Method Security raises $140M Series B to automate cyber defense",
+      "source": "Tech Startups",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Pangram raises $50M Series A to detect AI-generated content",
+      "source": "Tech Startups",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Hiverge announces full $40M Series A for AI algorithm discovery",
+      "source": "Tech Startups",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Services company raises $1.5B for forward-deployed engineering",
+      "source": "swyx (X)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Grok Bot 1.0 breakdown shows AI bots handling Jira, PRs and onboarding in Slack",
+      "source": "swyx (X)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Kioxia and NVIDIA demo 1.1PB of flash behind 72 Blackwell GPUs in one GB200 NVL72 rack",
+      "source": "TechRadar",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Google DeepMind presents new institute and research program at NeurIPS 2026",
+      "source": "GoogleDeepMind (X)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Matt Wolfe rounds up the week: 'Did AI Just Break The Entire Internet?'",
+      "source": "Matt Wolfe (YouTube)",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Navigli: 'we must change the criteria we use to measure AI progress' \u2014 Sapienza professor on benchmarks and the Italian ecosystem",
+      "source": "AI4Business",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Show HN: Ferrow, a local-first Markdown vault with reversible AI agents",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Show HN: Dani, a team of AI agents that works on your own computer",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Show HN: Tmpmail \u2014 disposable email in one command, a TUI or a desktop app",
+      "source": "GitHub",
+      "date": "2026-12-05",
+      "issue": 163
+    },
+    {
+      "text": "Show HN: NeuroGit-GFN \u2014 edit LLM knowledge and behavior, tracked like Git",
+      "source": "Hacker News",
+      "date": "2026-12-05",
+      "issue": 163
     }
   ]
 }

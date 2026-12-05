@@ -1,68 +1,67 @@
-# Lux in Tenebris — AI dispatches · December 4, 2026
+# Lux in Tenebris — AI dispatches · December 5, 2026
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
-> Issue No. 162 · https://luxintenebris.news/
+> Issue No. 163 · https://luxintenebris.news/
 
-## Lead Inference money: Baseten raises $3B at a $30B valuation as inference infrastructure demand triples revenue
+## Lead Open weights: Alibaba ships Qwen 4, and the ecosystem adopted it on day one
 
-The AI inference startup closed a two-tranche Series G led by Sands Capital and Altimeter at valuations of $26B and $30B, six months after a $1.5B raise at $11-13B. Its annual revenue run rate has tripled in that window, underscoring how much of the AI buildout's money is now flowing to the serving layer rather than model training.
+The Qwen team released Qwen 4 with same-day support in Transformers, llama.cpp, Llama.cpp stacks and MLX, plus day-one quantizations including GGUF and FP8. Community benchmarks point to coding performance competitive with frontier closed models while remaining runnable on a single 24 GB GPU, and abliterated community variants hit the Hub within hours.
 
-Source: [TechCrunch](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/)
+Source: [Hugging Face / X](https://x.com/huggingface/status/2128682577812914188)
 
 ## Top stories
 
-### Cognition reaches $78B valuation just three months after hitting $48B
+### AI chip stocks slide after report OpenAI revenue stalled near $50B
 
-The maker of Devin raised over $3B from Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, with annualized revenue up from ~$900M to $1.4B.
+Global AI chip names fell Friday after a WSJ report that OpenAI's annualized revenue has stalled at about $50 billion, nearly 20% below its internal Q4 target. Nvidia, AMD, Micron, Broadcom and CoreWeave dropped roughly 4-7% in premarket trading.
 
-Source: [TechCrunch](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
+Source: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/openai-revenue-warning-sends-nvidia-153700256.html)
 
-### Google DeepMind launches MedGemma 2, its most capable open health AI model
+### TSMC breaks ground on fifth Arizona fab with Trump, Cook and Su in attendance
 
-Built on Gemma 4, MedGemma 2 ships as a 26B model (4B active) plus a compact E4B version for offline on-device use, available on Hugging Face and Google AI Edge.
+TSMC held a Dec 4 ceremony in Phoenix for its fifth advanced fab and expanded South Campus, which the company says will support 40,000 construction jobs.
 
-Source: [Google DeepMind](https://x.com/GoogleDeepMind/status/2128536778009108496)
+Source: [CNBC](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html)
 
-### Ai2 releases MolmoWeb 2, open-weight visual web agents up to 27B
+### Meta CTO Bosworth details Muse, Meta's new AI platform
 
-The 4B/9B/27B agents are trained with RL for complex browsing tasks and ship with weights, training data and code; the 27B model reportedly solves 75.3% of Online-Mind2Web.
+Andrew Bosworth gave Bloomberg the first detailed look at Muse, Meta's AI-driven product push, in a sit-down interview; a companion segment covers the Muse Charm hardware accessory.
 
-Source: [Allen Institute for AI](https://allenai.org/blog/molmoweb2)
+Source: [Bloomberg Technology](https://www.youtube.com/watch?v=ZaJeXX0SlEo)
 
-### OpenAI expands AI agents to ChatGPT Plus users worldwide, adds ChatGPT Wallet
+### Anthropic opens up its pretraining loss trends and frontier pacing research
 
-Agents are now available globally to Plus subscribers, with the ability to complete online purchases through a new ChatGPT Wallet built with major credit card partners.
+Chief Science Officer Jared Kaplan shared Anthropic's internal pretraining loss trends and argued for new standards, like an effective capabilities index, alongside loss curves for tracking frontier progress. The post drew over 11k likes and 2.7M views.
 
-Source: [Economic Times](https://m.economictimes.com/tech/artificial-intelligence/openai-expands-ai-agents-to-chatgpt-plus-users-globally/articleshow/136388258.cms)
+Source: [Anthropic (X)](https://x.com/AnthropicAI/status/2128932614069444731)
 
 ## Research & Papers
 
-- **[Adaptive reasoning for vision-language-action models: think less, act better](https://arxiv.org/abs/2612.05733)** — Instead of emitting long chain-of-thought at every control step, the robot policy learns when reasoning is needed, improving performance and generalization while cutting reasoning overhead. *(arXiv)*
-- **[A survey of LLM agent trajectory analysis, from failure attribution to enhancement](https://arxiv.org/abs/2612.05702)** — Covers how to attribute failures in nondeterministic, multi-turn, tool-using agent runs and how to turn that diagnosis into concrete enhancements. *(arXiv)*
-- **[Thoughtful Prediction: a data-efficient pretraining objective](https://arxiv.org/abs/2612.05253)** — Proposes learning more per document than next-token compression, targeting the mismatch between compute growth and the supply of human-written web data. *(arXiv)*
-- **[RubricRobustness shows rubric-based LLM benchmarks break under simple perturbations](https://arxiv.org/abs/2612.05184)** — Expert-curated rubric evaluators for long-form reasoning prove sensitive to trivial rewrites of responses, questioning their reliability as benchmarks. *(arXiv)*
-- **[RLVR makes agents win more, but not necessarily reason more reliably](https://arxiv.org/abs/2612.06002)** — RL from verifiable rewards improves interactive task success without improving the reliability of visible reasoning across turns, separating outcome gains from reasoning quality. *(arXiv)*
+- **[Agentic Geometric Perception: tool-composing agents beat monolithic 3D models](https://huggingface.co/papers/2612.06322)** — Agents that dynamically compose tools for 3D structure and motion recovery outperform fixed pipelines and monolithic models on geometric perception from visual observations. *(Hugging Face papers)*
+- **[Signals, Not Verdicts: stateful runtime protection for tool-using agents](https://huggingface.co/papers/2612.06137)** — A monitoring design that decouples context handling from verdict generation for tool-using agents, cutting false alarms from truncated transcripts while enabling flexible blocking policies. *(Hugging Face papers)*
+- **[Expressive video diffusion world models trained from scratch in under 50 GPU hours](https://arxiv.org/abs/2612.06312)** — Autoregressive video diffusion world models trained from scratch for under 50 GPU-hours reach competitive simulation quality, making world-model training accessible beyond well-funded labs. *(arXiv)*
+- **[WBench-Long stress-tests interactive world models over minute-to-hour horizons](https://huggingface.co/papers/2612.05396)** — 840 first-person navigation sessions across 120 environments evaluate interactive world models on navigation-command following and spatial memory far beyond the few-minute range of prior benchmarks. *(Hugging Face papers)*
+- **[Emergent symbols or reasoning shortcuts? A critical re-examination](https://arxiv.org/abs/2612.06114)** — Apparent variable-binding behavior behind claims that LLMs spontaneously form symbolic representations can arise from reasoning shortcuts on simple pattern tasks, the paper argues. *(arXiv)*
+- **[PLAIDEval brings comparable instruction-following scores across benchmarks](https://arxiv.org/abs/2612.06258)** — An analysis of 11 instruction-following benchmarks identifies testing gaps and introduces a prompt-level dataset with uniform verifiers across controlled constraint axes. *(arXiv)*
 
 ## Open Source & Models
 
-- **[StepFun releases Step-5: a 600B MoE with 1M context, served on Together AI](https://x.com/togethercompute/status/2128287507166933280)** — The new flagship has ~27B active parameters per token, targets agentic work and coding, and adds vision; Together AI is the launch partner. Weights appear proprietary. *(@togethercompute)*
-- **[Nous Research ships OpenShell plugin (beta) for Hermes Agent](https://x.com/NousResearch/status/2128613249595699212)** — Runs agent execution inside the NVIDIA OpenShell sandbox for process isolation with keys kept outside the sandbox; users can review and revert file, cron, script and hook changes. Available on Windows 11, macOS and Linux. *(@NousResearch)*
-- **[HF papers roundup: RoMA robot policies, PaddleOCR-VL-1.8, pixel-space VLMs, Synchro video world model](https://x.com/_akhaliq/status/2128579025300025471)** — Heavy vision-language and world-model activity, including RoMA (VLM as universal robot policy), Beers (pixel-space generation in pretrained VLMs) and Synchro (unified video world model). *(@_akhaliq)*
-
-## Hardware & Robotics
-
-- **[China unveils lifelike humanoid robot soldier ahead of Airshow China](https://www.globaltimes.cn/page/202612/1375547.shtml)** — State TV showed a humanoid operating with quadruped 'robot wolves' on combat-engineer and reconnaissance tasks, including placing demolition charges and mirroring a human operator's movements over a 5G/fiber node. *(Global Times)*
-- **[Congressman accuses Nvidia and Trump of violating constitutional restrictions on GPU export fees](https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks)** — House Foreign Affairs ranking member Gregory Meeks charged the administration with evading constitutional limits over GPU export license fees tied to H200 and AMD chip sales to China. *(Tom's Hardware)*
-- **[China proposes an 'emotions kill switch' for robot companions](https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions)** — Draft regulations would require companion robots to include a one-click emotional-mode shutdown, as the world's largest humanoid producer moves to regulate human-robot emotional bonds. *(The Guardian)*
+- **[Sara Hooker: 'owning your AI' is now every company's question](https://x.com/togethercompute/status/2128958441612058725)** — The Together AI post argues open weights have become strategically critical in 2026 — the path to controllable, customizable AI rather than dependency on closed providers. *(Together AI (X))*
+- **[Kimi k3.1 pro opens up for post-training on Together AI](https://x.com/togethercompute/status/2128661017773195453)** — Kimi k3.1 pro is now available for SFT and RL on Together AI's platform, letting teams run their own training loops on top of the model. *(Together AI (X))*
+- **[Hugging Face launches an integrated OCI/Docker container registry](https://x.com/huggingface/status/2128879369602867696)** — The Hub now hosts containers alongside models, datasets and Spaces, using Xet chunk-level deduplication for large inference images with CDN delivery and Docker, Kubernetes and GitHub Actions compatibility. *(Hugging Face (X))*
 
 ## Tools & Startups
 
-- **[Melon: an open-source browser with built-in agent orchestration](https://melon.surf/)** — A new open-source browser that ships agent orchestration and remote development support out of the box. *(Hacker News)*
-- **[Readback: control Claude Code by voice](https://github.com/badedokun/readback)** — Reads Claude Code output aloud and lets developers approve its prompts by voice for hands-free coding sessions. *(GitHub)*
-- **[Linedesk: a self-hosted open-source AI phone receptionist](https://github.com/linedesk/linedesk)** — Handles inbound calls on infrastructure you control, with no hosted service required. *(GitHub)*
-- **[DNey Guard blocks sensitive data before it reaches ChatGPT or Claude](https://github.com/gkasinath2020/dney-guard-chrome)** — A Chrome extension that detects and intercepts sensitive data before it is pasted into AI chatbots. *(GitHub)*
-- **[Warm worktrees cuts build time and disk use for coding agents](https://github.com/theblixguy/warm-worktrees)** — Reduces build time and disk usage when running coding agents across multiple Git worktrees. *(GitHub)*
+- **[Google launches Pillowfort, an AI experiment for building games from text or sketches](https://www.androidauthority.com/google-pillowfort-build-3d-games-ai-3742947/)** — Pillowfort lets anyone create games from a text idea, a hand-drawn sketch, or by remixing someone else's game. *(Android Authority)*
+- **[Gemini API rolls out mid-conversation system instructions](https://x.com/_philschmid/status/2128766079128473762)** — System prompts, tools and constraints can now change dynamically mid-session while preserving caching of earlier turns — useful for steering agents through authentication flows or outages. *(Gemini API (X))*
+- **[Show HN: Stk, an agent-native web framework with a built-in verification loop](https://stkit.dev/)** — A web framework designed for AI agents that ships with a built-in verification loop for agent-generated code. *(Hacker News)*
+- **[Show HN: ArsGuard, an open-source prompt-injection detector for AI agents](https://github.com/arsentev-ai/arsguard)** — An open-source tool that detects prompt-injection attacks against AI agents. *(GitHub)*
+- **[Show HN: Dex by SuperDurable — durable execution with zero dependencies](https://superdurable.io/)** — A lightweight durable-execution engine that runs workflows with zero dependencies. *(Hacker News)*
 
 ## Money & Markets
 
-- **[Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)** — The Belgium-based AI developer-security platform raised a $370M Series C led by PSG Equity, with revenue up 400% in ten months to ~$100M. *(TechCrunch)*
+- **[Panthalassa raises $250M for wave-powered AI data centers at sea](https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/)** — The $250M Series B extension at a reported $1.95B valuation was led by Resilience Reserve, ARENA Private Wealth, 8090 Industries and Hanwha Asset Management (USA), bringing total funding to at least $390M. *(Tech Startups)*
+- **[Method Security raises $140M Series B to automate cyber defense](https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/)** — Co-led by Elad Gil and Thrive Capital at a $1.4B valuation, with a16z, General Catalyst and Blackstone participating; its AI-powered continuous security testing targets government and Fortune 100 customers. *(Tech Startups)*
+- **[Pangram raises $50M Series A to detect AI-generated content](https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/)** — The round was led by Andreessen Horowitz for the AI-content detection platform identifying synthetic text, imagery and video; total raised now $63M. *(Tech Startups)*
+- **[Hiverge announces full $40M Series A for AI algorithm discovery](https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/)** — The Cambridge, UK startup founded by ex-DeepMind researchers uses AI agents to discover better-performing algorithms; Plural led with Nvidia participating. *(Tech Startups)*
+- **[Services company raises $1.5B for forward-deployed engineering](https://x.com/swyx/status/2128964891298144590)** — A services-oriented company with Anthropic connections raised $1.5B from Ant, Blackstone, Hellman & Friedman and Goldman Sachs, supporting a roughly 100-person team in one of tech's fastest-growing job categories. *(swyx (X))*

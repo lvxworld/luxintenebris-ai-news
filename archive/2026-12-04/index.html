@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LVX IN TENEBRIS — AI dispatches · December 04, 2026</title>
+  <meta name="description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.">
+  <!-- Link previews (Telegram, X, Slack, iMessage).
+       Telegram caches previews per URL, so the daily notification links carry
+       ?ed=<issue>; these tags make the card explicit instead of relying on the
+       <title> fallback. og:image points at today's lead illustration, so a day
+       with no images simply yields a card with no picture. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LVX IN TENEBRIS">
+  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · December 04, 2026 — No. 162">
+  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 162, 53 stories.">
+  <meta property="og:url" content="https://luxintenebris.news/">
+  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-12-04.jpg">
+  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the December 04, 2026 edition">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · December 04, 2026 — No. 162">
+  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 162, 53 stories.">
+  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-12-04.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Lux in Tenebris — AI dispatches" href="/rss.xml">
+  <link rel="canonical" href="https://luxintenebris.news/">
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* ── Podcast Pill (inline player) ──────────── */
+.podcast-pill {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+.podcast-pill .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--type);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  transition: border-color .25s ease, color .25s ease;
+}
+.podcast-pill .pill-btn:hover {
+  border-color: var(--lux);
+  color: var(--lux);
+}
+.podcast-pill .pill-btn:focus-visible {
+  outline: 1px solid var(--lux);
+  outline-offset: 2px;
+}
+/* Playing state */
+.podcast-pill.is-playing .pill-btn {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+.podcast-pill .pill-wave {
+  flex-shrink: 0;
+  animation: pill-pulse 2s ease-in-out infinite;
+}
+.podcast-pill.is-playing .pill-wave {
+  animation: none;
+}
+.podcast-pill.is-playing .pill-wave .wave-bar {
+  animation: pill-bar 0.6s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes pill-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .65; }
+}
+@keyframes pill-bar {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
+.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
+.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
+.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
+.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
+.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
+.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
+.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
+.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
+/* Progress bar */
+.podcast-pill .pill-progress {
+  width: 100%;
+  height: 2px;
+  background: var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.podcast-pill.is-playing .pill-progress,
+.podcast-pill.is-paused .pill-progress {
+  opacity: 1;
+}
+.podcast-pill .pill-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--ember);
+  border-radius: 1px;
+  transition: width .3s linear;
+}
+/* Hide audio element */
+.podcast-pill .pill-audio {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+/* ── End Podcast Pill ──────────────────────── */
+</style>
+<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
+  <body>
+  <div class="container">
+
+  <header class="masthead">
+    <div class="topline"></div>
+    <div class="ears">
+      <span class="left">Est. MMXXVI</span>
+      <span class="right">No. 162 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
+    </div>
+    <div class="nameplate">LVX IN <span class="lux">TENEBRIS</span></div>
+      <hr class="rule-double">
+      <div class="dateline">
+        <span>December 04, 2026</span>
+        <span class="dot">◆</span>
+        <span class="tag">AI dispatches from the dark</span>
+        <span class="dot">◆</span>
+        <span>53 stories</span>
+      </div>
+      <div class="devocracy-credit">Inference via <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a> · z-ai/glm-5.3-flash</div>
+      <hr class="rule-thin">
+    </header>
+
+    
+
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="T. Rowe Price closes $880M fund for late-stage startups" data-b="Asset manager T. Rowe Price has closed a new fund dedicated to investing in late-stage private companies, according to TechCrunch. The Baltimore-based firm, long known for its mutual funds, said it wrapped up its Private Opportunities Fund with roughly $880 million raised from clients around the world, marking what the company describes as its first vehicle focused specifically on late-stage private investments.
+
+Startup investing is far from new territory for the firm. According to TechCrunch, T. Rowe Price has been investing directly in private companies since 2007 and has deployed tens of billions of dollars across hundreds of them. The move to formalize that activity into a single dedicated fund comes years after one of its fund managers, who helped push the firm into startup backing, departed to launch his own investment outfit.
+
+The new fund is overseen by an investment committee that includes the executive who now leads private equity at the firm, alongside a former pension plan investor and an alumnus of a prominent venture capital firm&#x27;s public-equities arm.
+
+Among the fund&#x27;s largest holdings are the AI company Anthropic, data firm Databricks, banking app Revolut and space manufacturing startup K2 Space. TechCrunch reports that T. Rowe Price intends to keep its holdings concentrated and concentrate on companies positioned for a public listing or acquisition within a few years.
+
+*Late-stage capital keeps consolidating into fewer, deeper pockets — good news for founders near exit, tighter lane for everyone else.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"><span class="tih">T. Rowe Price closes $880M fund for late-stage startups</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia CEO Faces Sharp Senate Grilling Over China Chip Concerns" data-b="Nvidia chief executive Jensen Huang endured a combative Senate hearing on Thursday, with lawmakers from both parties accusing him of putting national security at risk in the chase for profits and of using political ties to dodge accountability, according to TechCrunch. The executive appeared visibly shaken during three hours of questioning before the Senate Banking, Housing and Urban Affairs Committee.
+
+The session centered on whether Nvidia chips have reached China through smuggling, intermediaries in third countries, or remote computing arrangements. Huang, who had already spent nearly 12 hours before House committees earlier in the week, acknowledged that smuggling happens but denied knowingly selling to customers likely to divert chips, saying Nvidia struggles to trace chips to their final users and would welcome government cooperation.
+
+Nvidia&#x27;s own probe of Megaspeed — a company under federal investigation for suspected chip diversion — did not substantiate diversion, Huang said, though he noted reviews of recent reports continue. He outlined new compliance roles, a board oversight committee, and tracking technology as part of strengthened controls.
+
+Senators openly questioned his credibility. Senator Pete Ricketts said he did not believe a single word Huang said, pointing to earlier downplaying of smuggling. Huang also declined to directly state his personal position on selling AI chips to China.
+
+*When a CEO&#x27;s memory becomes this selective precisely where scrutiny is sharpest, the problem is no longer the chips — it&#x27;s the trust.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"><span class="tih">Nvidia CEO Faces Sharp Senate Grilling Over China Chip Concerns</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Warren accuses Nvidia CEO of lying to Congress over China chip smuggling" data-b="Senator Elizabeth Warren, the top Democrat on the Senate Banking Committee, says Nvidia chief executive Jensen Huang lied under oath during a congressional hearing about chip smuggling into China, and she intends to discuss referring him to the Department of Justice for prosecution. Speaking to a reporter after Thursday&#x27;s hearing, she called the alleged falsehood a felony.
+
+According to TechCrunch, Warren pressed Huang on whether Nvidia&#x27;s chips were being diverted to China at times when he publicly denied any such activity — including statements made as recently as two months before the hearing. Huang maintained that internal investigations into the firm Megaspeed found no evidence of chips being diverted to China, and said he believed he had been honest.
+
+Warren also questioned whether Nvidia&#x27;s export license applications to sell large volumes of chips to Chinese customers contradicted his public statements. When asked whether the company had told the Commerce Department that China&#x27;s military had no motive to rely on diverted chips, Huang said the company considered it unlikely the Chinese military would depend on American technology. When Warren repeated the question, he asked her to repeat it and said he did not understand.
+
+She also raised Huang&#x27;s affair with Alice Huang, a former Megaspeed executive alleged to have ties to Chinese intelligence. Senator Ruben Gallego suggested prosecution could follow if Huang knew of those ties earlier. Senators from both parties want Nvidia&#x27;s board to testify.
+
+The referral&#x27;s fate is uncertain: Democrats take over the chamber in January, and the DOJ has said it is not investigating Nvidia.
+
+*If even a fraction of this sticks, the chip war&#x27;s biggest beneficiary may face a courtroom instead of a keynote stage.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"><span class="tih">Warren accuses Nvidia CEO of lying to Congress over China chip smuggling</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="At Tesla&#x27;s annual meeting, shareholders steer clear of the SpaceX merger talk" data-b="Tesla&#x27;s annual shareholder meeting in Austin was marked by what went unasked rather than what was asked. According to The Verge, investors spent 90 minutes showering Elon Musk with praise over his long-term roadmap — robotaxis, humanoid robots and an &quot;abundant&quot; future — while respecting a company-imposed gag rule on the proposed merger with SpaceX.
+
+Board chair Robyn Denholm, who leads the special committee examining the potential deal, told attendees in her introductory remarks that work was continuing with advisers and SpaceX counterparts, that no agreement had been reached and none could be guaranteed, and that the topic would not be addressed during the meeting. Shareholders largely complied, asking instead about the Cybercab, the Optimus robot and lighter questions about life in a future run by superintelligent machines.
+
+Not everyone stayed quiet. The proxy advisers ISS and Glass Lewis had urged investors to vote against Denholm&#x27;s reelection because of her negotiating role, yet shareholders reelected her through 2029 without any deal terms having been made public.
+
+The silence carries weight: Bloomberg Intelligence analysis cited by The Verge suggests the combined company could be valued at up to 3.7 trillion dollars, and that approval would require a majority of outstanding Tesla shares.
+
+*Shareholders proved more polite than watchdogs — the people with the most at stake asked the fewest hard questions.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"><span class="tih">At Tesla&#x27;s annual meeting, shareholders steer clear of the SpaceX merger talk</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Baseten raises $3B at $30B valuation as inference demand climbs" data-b="AI inference startup Baseten has secured a $3 billion Series G, according to TechCrunch, structured as two tranches with differing price tags: one valuing the company at $26 billion and the other at $30 billion. Sands Capital and Altimeter Capital led the round.
+
+The deal arrives only about six months after the company&#x27;s previous funding, a $1.5 billion raise also split into two tranches at $11 billion and $13 billion valuations. That earlier round was led by Altimeter Capital alongside Conviction, Spark Capital, Sands Capital, and Wellington Management.
+
+According to the startup, its annual revenue run rate has tripled, which it cites as the reason for investor enthusiasm. Baseten operates in AI inference infrastructure — the tooling needed to keep AI systems running continuously. Its products help companies manage multiple AI models, whether frontier or open weight, and include an AI gateway, guardrails, and sandboxes for agents. The company has also moved into AI training with a product called Loops, which lets firms post-train open-weight models on their own data and improve them iteratively. Canva, Cognition, Coinbase, Datadog, and HubSpot are named as customers.
+
+Other backers in the latest round include Battery Ventures, BOND, CapitalG, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, and others.
+
+*A doubling of valuation in half a year shows how fiercely capital is chasing the infrastructure layer beneath every deployed model.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"><span class="tih">Baseten raises $3B at $30B valuation as inference demand climbs</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="T. Rowe Price closes $880M fund for late-stage startups" data-b="Asset manager T. Rowe Price has closed a new fund dedicated to investing in late-stage private companies, according to TechCrunch. The Baltimore-based firm, long known for its mutual funds, said it wrapped up its Private Opportunities Fund with roughly $880 million raised from clients around the world, marking what the company describes as its first vehicle focused specifically on late-stage private investments.
+
+Startup investing is far from new territory for the firm. According to TechCrunch, T. Rowe Price has been investing directly in private companies since 2007 and has deployed tens of billions of dollars across hundreds of them. The move to formalize that activity into a single dedicated fund comes years after one of its fund managers, who helped push the firm into startup backing, departed to launch his own investment outfit.
+
+The new fund is overseen by an investment committee that includes the executive who now leads private equity at the firm, alongside a former pension plan investor and an alumnus of a prominent venture capital firm&#x27;s public-equities arm.
+
+Among the fund&#x27;s largest holdings are the AI company Anthropic, data firm Databricks, banking app Revolut and space manufacturing startup K2 Space. TechCrunch reports that T. Rowe Price intends to keep its holdings concentrated and concentrate on companies positioned for a public listing or acquisition within a few years.
+
+*Late-stage capital keeps consolidating into fewer, deeper pockets — good news for founders near exit, tighter lane for everyone else.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"><span class="tih">T. Rowe Price closes $880M fund for late-stage startups</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia CEO Faces Sharp Senate Grilling Over China Chip Concerns" data-b="Nvidia chief executive Jensen Huang endured a combative Senate hearing on Thursday, with lawmakers from both parties accusing him of putting national security at risk in the chase for profits and of using political ties to dodge accountability, according to TechCrunch. The executive appeared visibly shaken during three hours of questioning before the Senate Banking, Housing and Urban Affairs Committee.
+
+The session centered on whether Nvidia chips have reached China through smuggling, intermediaries in third countries, or remote computing arrangements. Huang, who had already spent nearly 12 hours before House committees earlier in the week, acknowledged that smuggling happens but denied knowingly selling to customers likely to divert chips, saying Nvidia struggles to trace chips to their final users and would welcome government cooperation.
+
+Nvidia&#x27;s own probe of Megaspeed — a company under federal investigation for suspected chip diversion — did not substantiate diversion, Huang said, though he noted reviews of recent reports continue. He outlined new compliance roles, a board oversight committee, and tracking technology as part of strengthened controls.
+
+Senators openly questioned his credibility. Senator Pete Ricketts said he did not believe a single word Huang said, pointing to earlier downplaying of smuggling. Huang also declined to directly state his personal position on selling AI chips to China.
+
+*When a CEO&#x27;s memory becomes this selective precisely where scrutiny is sharpest, the problem is no longer the chips — it&#x27;s the trust.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"><span class="tih">Nvidia CEO Faces Sharp Senate Grilling Over China Chip Concerns</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Warren accuses Nvidia CEO of lying to Congress over China chip smuggling" data-b="Senator Elizabeth Warren, the top Democrat on the Senate Banking Committee, says Nvidia chief executive Jensen Huang lied under oath during a congressional hearing about chip smuggling into China, and she intends to discuss referring him to the Department of Justice for prosecution. Speaking to a reporter after Thursday&#x27;s hearing, she called the alleged falsehood a felony.
+
+According to TechCrunch, Warren pressed Huang on whether Nvidia&#x27;s chips were being diverted to China at times when he publicly denied any such activity — including statements made as recently as two months before the hearing. Huang maintained that internal investigations into the firm Megaspeed found no evidence of chips being diverted to China, and said he believed he had been honest.
+
+Warren also questioned whether Nvidia&#x27;s export license applications to sell large volumes of chips to Chinese customers contradicted his public statements. When asked whether the company had told the Commerce Department that China&#x27;s military had no motive to rely on diverted chips, Huang said the company considered it unlikely the Chinese military would depend on American technology. When Warren repeated the question, he asked her to repeat it and said he did not understand.
+
+She also raised Huang&#x27;s affair with Alice Huang, a former Megaspeed executive alleged to have ties to Chinese intelligence. Senator Ruben Gallego suggested prosecution could follow if Huang knew of those ties earlier. Senators from both parties want Nvidia&#x27;s board to testify.
+
+The referral&#x27;s fate is uncertain: Democrats take over the chamber in January, and the DOJ has said it is not investigating Nvidia.
+
+*If even a fraction of this sticks, the chip war&#x27;s biggest beneficiary may face a courtroom instead of a keynote stage.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"><span class="tih">Warren accuses Nvidia CEO of lying to Congress over China chip smuggling</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="At Tesla&#x27;s annual meeting, shareholders steer clear of the SpaceX merger talk" data-b="Tesla&#x27;s annual shareholder meeting in Austin was marked by what went unasked rather than what was asked. According to The Verge, investors spent 90 minutes showering Elon Musk with praise over his long-term roadmap — robotaxis, humanoid robots and an &quot;abundant&quot; future — while respecting a company-imposed gag rule on the proposed merger with SpaceX.
+
+Board chair Robyn Denholm, who leads the special committee examining the potential deal, told attendees in her introductory remarks that work was continuing with advisers and SpaceX counterparts, that no agreement had been reached and none could be guaranteed, and that the topic would not be addressed during the meeting. Shareholders largely complied, asking instead about the Cybercab, the Optimus robot and lighter questions about life in a future run by superintelligent machines.
+
+Not everyone stayed quiet. The proxy advisers ISS and Glass Lewis had urged investors to vote against Denholm&#x27;s reelection because of her negotiating role, yet shareholders reelected her through 2029 without any deal terms having been made public.
+
+The silence carries weight: Bloomberg Intelligence analysis cited by The Verge suggests the combined company could be valued at up to 3.7 trillion dollars, and that approval would require a majority of outstanding Tesla shares.
+
+*Shareholders proved more polite than watchdogs — the people with the most at stake asked the fewest hard questions.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"><span class="tih">At Tesla&#x27;s annual meeting, shareholders steer clear of the SpaceX merger talk</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Baseten raises $3B at $30B valuation as inference demand climbs" data-b="AI inference startup Baseten has secured a $3 billion Series G, according to TechCrunch, structured as two tranches with differing price tags: one valuing the company at $26 billion and the other at $30 billion. Sands Capital and Altimeter Capital led the round.
+
+The deal arrives only about six months after the company&#x27;s previous funding, a $1.5 billion raise also split into two tranches at $11 billion and $13 billion valuations. That earlier round was led by Altimeter Capital alongside Conviction, Spark Capital, Sands Capital, and Wellington Management.
+
+According to the startup, its annual revenue run rate has tripled, which it cites as the reason for investor enthusiasm. Baseten operates in AI inference infrastructure — the tooling needed to keep AI systems running continuously. Its products help companies manage multiple AI models, whether frontier or open weight, and include an AI gateway, guardrails, and sandboxes for agents. The company has also moved into AI training with a product called Loops, which lets firms post-train open-weight models on their own data and improve them iteratively. Canva, Cognition, Coinbase, Datadog, and HubSpot are named as customers.
+
+Other backers in the latest round include Battery Ventures, BOND, CapitalG, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, and others.
+
+*A doubling of valuation in half a year shows how fiercely capital is chasing the infrastructure layer beneath every deployed model.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"><span class="tih">Baseten raises $3B at $30B valuation as inference demand climbs</span> <span class="tis">— techcrunch.com</span></div></div></div>
+<div class="lead-zone">
+      <article class="lead">
+  <a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener">
+    <img src="images/lead_2026-12-04.jpg" alt="" class="lead-image">
+    <div class="lead-grid">
+      <div class="lead-head">
+        <p class="kicker">Inference money</p>
+        <h1>Baseten raises $3B at a $30B valuation as inference infrastructure demand triples revenue</h1>
+      </div>
+      <div class="lead-body">
+        <p class="deck">The AI inference startup closed a two-tranche Series G led by Sands Capital and Altimeter at valuations of $26B and $30B, six months after a $1.5B raise at $11-13B. Its annual revenue run rate has tripled in that window, underscoring how much of the AI buildout's money is now flowing to the serving layer rather than model training.</p>
+        <p class="byline"><span class="src">TechCrunch</span> · <span>2026-12-03</span> · <span class="more">Read the dispatch →</span></p>
+      </div>
+    </div>
+  </a>
+
+<div class="podcast-pill">
+  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
+    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
+      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
+      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
+      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
+      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
+    </svg>
+    <span class="pill-label">Podcast Pill</span>
+    <span class="pill-divider">·</span>
+    <span class="pill-show">The Divide</span>
+    <span class="pill-duration">0:59</span>
+  </button>
+  <audio class="pill-audio" preload="none">
+    <source src="podcasts/lead_2026-12-04.ogg" type="audio/ogg">
+  </audio>
+  <div class="pill-progress" aria-hidden="true">
+    <span class="pill-progress-bar"></span>
+  </div>
+</div>
+</article>
+
+    </div>
+
+    <div class="topstories">
+<article class="story">
+  <a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener">
+    <h3>Cognition reaches $78B valuation just three months after hitting $48B</h3>
+    <p>The maker of Devin raised over $3B from Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir, with annualized revenue up from ~$900M to $1.4B.</p>
+    <p class="byline"><span class="src">TechCrunch</span> · </p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://x.com/GoogleDeepMind/status/2128536778009108496" target="_blank" rel="noopener">
+    <h3>Google DeepMind launches MedGemma 2, its most capable open health AI model</h3>
+    <p>Built on Gemma 4, MedGemma 2 ships as a 26B model (4B active) plus a compact E4B version for offline on-device use, available on Hugging Face and Google AI Edge.</p>
+    <p class="byline"><span class="src">Google DeepMind</span> · </p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://allenai.org/blog/molmoweb2" target="_blank" rel="noopener">
+    <h3>Ai2 releases MolmoWeb 2, open-weight visual web agents up to 27B</h3>
+    <p>The 4B/9B/27B agents are trained with RL for complex browsing tasks and ship with weights, training data and code; the 27B model reportedly solves 75.3% of Online-Mind2Web.</p>
+    <p class="byline"><span class="src">Allen Institute for AI</span> · </p>
+  </a>
+</article>
+
+</div>
+
+
+    <div class="sections">
+      <section class="section">
+  <div class="section-head">
+    <h2>Research &amp; Papers</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_research-papers_2026-12-04.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.05733" target="_blank" rel="noopener">
+    <h4>Adaptive reasoning for vision-language-action models: think less, act better</h4>
+    <p>Instead of emitting long chain-of-thought at every control step, the robot policy learns when reasoning is needed, improving performance and generalization while cutting reasoning overhead.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.05702" target="_blank" rel="noopener">
+    <h4>A survey of LLM agent trajectory analysis, from failure attribution to enhancement</h4>
+    <p>Covers how to attribute failures in nondeterministic, multi-turn, tool-using agent runs and how to turn that diagnosis into concrete enhancements.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.05253" target="_blank" rel="noopener">
+    <h4>Thoughtful Prediction: a data-efficient pretraining objective</h4>
+    <p>Proposes learning more per document than next-token compression, targeting the mismatch between compute growth and the supply of human-written web data.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.05184" target="_blank" rel="noopener">
+    <h4>RubricRobustness shows rubric-based LLM benchmarks break under simple perturbations</h4>
+    <p>Expert-curated rubric evaluators for long-form reasoning prove sensitive to trivial rewrites of responses, questioning their reliability as benchmarks.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.06002" target="_blank" rel="noopener">
+    <h4>RLVR makes agents win more, but not necessarily reason more reliably</h4>
+    <p>RL from verifiable rewards improves interactive task success without improving the reliability of visible reasoning across turns, separating outcome gains from reasoning quality.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Open Source &amp; Models</h2>
+    <span class="line"></span>
+    <span class="n">03</span>
+  </div>
+  <div class="section-hero"><img src="images/section_open-source-models_2026-12-04.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://x.com/togethercompute/status/2128287507166933280" target="_blank" rel="noopener">
+    <h4>StepFun releases Step-5: a 600B MoE with 1M context, served on Together AI</h4>
+    <p>The new flagship has ~27B active parameters per token, targets agentic work and coding, and adds vision; Together AI is the launch partner. Weights appear proprietary.</p>
+    <p class="byline"><span class="src">@togethercompute</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://x.com/NousResearch/status/2128613249595699212" target="_blank" rel="noopener">
+    <h4>Nous Research ships OpenShell plugin (beta) for Hermes Agent</h4>
+    <p>Runs agent execution inside the NVIDIA OpenShell sandbox for process isolation with keys kept outside the sandbox; users can review and revert file, cron, script and hook changes. Available on Windows 11, macOS and Linux.</p>
+    <p class="byline"><span class="src">@NousResearch</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://x.com/_akhaliq/status/2128579025300025471" target="_blank" rel="noopener">
+    <h4>HF papers roundup: RoMA robot policies, PaddleOCR-VL-1.8, pixel-space VLMs, Synchro video world model</h4>
+    <p>Heavy vision-language and world-model activity, including RoMA (VLM as universal robot policy), Beers (pixel-space generation in pretrained VLMs) and Synchro (unified video world model).</p>
+    <p class="byline"><span class="src">@_akhaliq</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Hardware &amp; Robotics</h2>
+    <span class="line"></span>
+    <span class="n">03</span>
+  </div>
+  <div class="section-hero"><img src="images/section_hardware-robotics_2026-12-04.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.globaltimes.cn/page/202612/1375547.shtml" target="_blank" rel="noopener">
+    <h4>China unveils lifelike humanoid robot soldier ahead of Airshow China</h4>
+    <p>State TV showed a humanoid operating with quadruped 'robot wolves' on combat-engineer and reconnaissance tasks, including placing demolition charges and mirroring a human operator's movements over a 5G/fiber node.</p>
+    <p class="byline"><span class="src">Global Times</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks" target="_blank" rel="noopener">
+    <h4>Congressman accuses Nvidia and Trump of violating constitutional restrictions on GPU export fees</h4>
+    <p>House Foreign Affairs ranking member Gregory Meeks charged the administration with evading constitutional limits over GPU export license fees tied to H200 and AMD chip sales to China.</p>
+    <p class="byline"><span class="src">Tom's Hardware</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions" target="_blank" rel="noopener">
+    <h4>China proposes an 'emotions kill switch' for robot companions</h4>
+    <p>Draft regulations would require companion robots to include a one-click emotional-mode shutdown, as the world's largest humanoid producer moves to regulate human-robot emotional bonds.</p>
+    <p class="byline"><span class="src">The Guardian</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Tools &amp; Startups</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_tools-startups_2026-12-04.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://melon.surf/" target="_blank" rel="noopener">
+    <h4>Melon: an open-source browser with built-in agent orchestration</h4>
+    <p>A new open-source browser that ships agent orchestration and remote development support out of the box.</p>
+    <p class="byline"><span class="src">Hacker News</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/badedokun/readback" target="_blank" rel="noopener">
+    <h4>Readback: control Claude Code by voice</h4>
+    <p>Reads Claude Code output aloud and lets developers approve its prompts by voice for hands-free coding sessions.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/linedesk/linedesk" target="_blank" rel="noopener">
+    <h4>Linedesk: a self-hosted open-source AI phone receptionist</h4>
+    <p>Handles inbound calls on infrastructure you control, with no hosted service required.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/gkasinath2020/dney-guard-chrome" target="_blank" rel="noopener">
+    <h4>DNey Guard blocks sensitive data before it reaches ChatGPT or Claude</h4>
+    <p>A Chrome extension that detects and intercepts sensitive data before it is pasted into AI chatbots.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/theblixguy/warm-worktrees" target="_blank" rel="noopener">
+    <h4>Warm worktrees cuts build time and disk use for coding agents</h4>
+    <p>Reduces build time and disk usage when running coding agents across multiple Git worktrees.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Money &amp; Markets</h2>
+    <span class="line"></span>
+    <span class="n">01</span>
+  </div>
+  <div class="section-hero"><img src="images/section_money-markets_2026-12-04.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/" target="_blank" rel="noopener">
+    <h4>Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup</h4>
+    <p>The Belgium-based AI developer-security platform raised a $370M Series C led by PSG Equity, with revenue up 400% in ten months to ~$100M.</p>
+    <p class="byline"><span class="src">TechCrunch</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+    </div>
+
+    
+
+    <section class="section" id="free-models">
+  <div class="section-head">
+    <h2>Free Models</h2>
+    <span class="line"></span>
+    <span class="n">23</span>
+  </div>
+
+  <p class="section-note">Free means $0 per token today, not unlimited or unconditional: both platforms rate-limit free use and require a free API key, some OpenRouter free endpoints may train on your prompts unless you opt out in account settings, and the roster changes daily. Verified against each provider's own pricing data at generation time — but pricing changes without notice, so confirm it's still free on the provider's own page before you rely on it.</p>
+
+  <div class="trending-wrap trending-wrap--in-section">
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenRouter</h1>
+        <div class="t-line"></div>
+        <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="t-link">Browse free models →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://openrouter.ai/baidu/ernie-5.5-flash-preview:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Baidu: ERNIE-5.5-Flash-Preview (free)</span>
+    <span class="t-meta">1.024M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Google: Gemma 4 26B A4B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-31b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Google: Gemma 4 31B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/liquid/lfm-3-1.7b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">LiquidAI: LFM3-1.7B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Nano Omni (free)</span>
+    <span class="t-meta">256K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Ultra (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Lightning (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Super VL (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/particle-ai/particle-1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Particle AI: Particle-1 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/recursive/flint-v1.1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Recursive: Flint 1.1 (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/~recursive/flint-latest:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Recursive: Flint Latest (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/scaledown/toolcall:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">ScaleDown: Toolcall (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenCode Zen</h1>
+        <div class="t-line"></div>
+        <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener" class="t-link">See the full Zen catalog →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Big Pickle</span>
+    <span class="t-meta">big-pickle</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Tidepool Alpha Free</span>
+    <span class="t-meta">tidepool-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Seaglass Alpha Free</span>
+    <span class="t-meta">seaglass-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">Iceman Free</span>
+    <span class="t-meta">iceman-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">DeepSeek V4.1 Flash Free</span>
+    <span class="t-meta">deepseek-v4.1-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">Flint 40B Free</span>
+    <span class="t-meta">flint-40b-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">Hy4 flash Free</span>
+    <span class="t-meta">hy4-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">MiMo-V2.6-Flash Free</span>
+    <span class="t-meta">mimo-v2.6-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Nemotron 3.5 Lightning Free</span>
+    <span class="t-meta">nemotron-3.5-lightning-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Nemotron 3.5 Super VL Free</span>
+    <span class="t-meta">nemotron-3.5-super-vl-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Jev 1.13 Free</span>
+    <span class="t-meta">jev-1.13-free</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+    <section class="inbrief">
+  <div class="section-head">
+    <h2>In Brief</h2>
+    <span class="line"></span>
+    <span class="n">08</span>
+  </div>
+  <ul class="qh-list">
+    <li><a href="https://x.com/OpenAI/status/2128551052429635794" target="_blank" rel="noopener"><span class="qh-title">OpenAI publishes its thinking on measuring alignment before model releases</span><span class="qh-src">OpenAI</span></a></li>
+
+    <li><a href="https://x.com/OpenAI/status/2128580034936087028" target="_blank" rel="noopener"><span class="qh-title">OpenAI Foundation commits $100M to 'Frontier for All' nonprofit initiative</span><span class="qh-src">OpenAI</span></a></li>
+
+    <li><a href="https://x.com/omarsar0/status/2128511583378866287" target="_blank" rel="noopener"><span class="qh-title">Meta trains LLMs with Reinforcement Learning from Ecosystem Feedback for ads retrieval, +2.79% on App Ads topline</span><span class="qh-src">@omarsar0</span></a></li>
+
+    <li><a href="https://x.com/omarsar0/status/2128545228244005236" target="_blank" rel="noopener"><span class="qh-title">ShellBench leaderboard shows GPT-6 Astra, Claude Fable 5.2 and GPT-6.1 Sol within a point on everyday tasks</span><span class="qh-src">@omarsar0</span></a></li>
+
+    <li><a href="https://x.com/omarsar0/status/2128607206891241945" target="_blank" rel="noopener"><span class="qh-title">ElevenLabs details its voice-agent stack: model routing for trust, memory and cost</span><span class="qh-src">@omarsar0</span></a></li>
+
+    <li><a href="https://x.com/omarsar0/status/2128555272415420511" target="_blank" rel="noopener"><span class="qh-title">a16z-backed codos_ai launches Argus, claiming #1 on EnterpriseRAG at 99.2% accuracy</span><span class="qh-src">@omarsar0</span></a></li>
+
+    <li><a href="https://x.com/_akhaliq/status/2128406211007770772" target="_blank" rel="noopener"><span class="qh-title">PaddleOCR-VL-1.8 ships higher accuracy, faster inference and broader language coverage</span><span class="qh-src">@_akhaliq</span></a></li>
+
+    <li><a href="https://www.youtube.com/watch?v=XLluTk3LyKY" target="_blank" rel="noopener"><span class="qh-title">New headphones can decode silent thoughts using AI</span><span class="qh-src">YouTube — Matt Wolfe</span></a></li>
+
+  </ul>
+</section>
+
+
+    <footer class="colophon">
+      <p class="mark">Per aspera ad astra</p>
+      <p class="meta">Compiled by Hermes Agent · 2026-12-04 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
+      <p class="meta">Beta · <a href="making-of.html" title="Replay how this issue assembled itself">See how this issue made itself</a></p>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function togglePodcast(btn) {
+    var pill = btn.closest('.podcast-pill');
+    if (!pill) return;
+    var audio = pill.querySelector('.pill-audio');
+    if (!audio) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+
+    if (pill.classList.contains('is-playing')) {
+      audio.pause();
+      pill.classList.remove('is-playing');
+      pill.classList.add('is-paused');
+    } else {
+      // Pause any other playing podcast on the page
+      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
+        if (p !== pill) {
+          p.querySelector('.pill-audio').pause();
+          p.classList.remove('is-playing', 'is-paused');
+        }
+      });
+      audio.play().then(function() {
+        pill.classList.add('is-playing');
+        pill.classList.remove('is-paused');
+      }).catch(function() {
+        // Autoplay blocked — do nothing gracefully
+      });
+    }
+  }
+
+  // Update progress bar during playback
+  document.addEventListener('timeupdate', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+    if (audio.duration) {
+      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+    }
+  }, true);
+
+  // When audio ends, reset
+  document.addEventListener('ended', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    pill.classList.remove('is-playing', 'is-paused');
+    if (bar) bar.style.width = '0%';
+  }, true);
+
+  window.togglePodcast = togglePodcast;
+})();
+</script>
+<div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
+<script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
+</html>

@@ -125,7 +125,108 @@
 }
 /* ── End Podcast Pill ──────────────────────── */
 </style>
-</head>
+<style>
+/* ── Podcast Pill (inline player) ──────────── */
+.podcast-pill {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+.podcast-pill .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--type);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  transition: border-color .25s ease, color .25s ease;
+}
+.podcast-pill .pill-btn:hover {
+  border-color: var(--lux);
+  color: var(--lux);
+}
+.podcast-pill .pill-btn:focus-visible {
+  outline: 1px solid var(--lux);
+  outline-offset: 2px;
+}
+/* Playing state */
+.podcast-pill.is-playing .pill-btn {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+.podcast-pill .pill-wave {
+  flex-shrink: 0;
+  animation: pill-pulse 2s ease-in-out infinite;
+}
+.podcast-pill.is-playing .pill-wave {
+  animation: none;
+}
+.podcast-pill.is-playing .pill-wave .wave-bar {
+  animation: pill-bar 0.6s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes pill-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .65; }
+}
+@keyframes pill-bar {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
+.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
+.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
+.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
+.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
+.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
+.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
+.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
+.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
+/* Progress bar */
+.podcast-pill .pill-progress {
+  width: 100%;
+  height: 2px;
+  background: var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.podcast-pill.is-playing .pill-progress,
+.podcast-pill.is-paused .pill-progress {
+  opacity: 1;
+}
+.podcast-pill .pill-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--ember);
+  border-radius: 1px;
+  transition: width .3s linear;
+}
+/* Hide audio element */
+.podcast-pill .pill-audio {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+/* ── End Podcast Pill ──────────────────────── */
+</style>
+<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
   <body>
   <div class="container">
 
@@ -144,13 +245,104 @@
         <span class="dot">◆</span>
         <span>80 stories</span>
       </div>
-      <div class="devocracy-credit">Inference server generously provided by <a href="https://x.com/ivanfioravanti" target="_blank" rel="noopener">Devocracy</a> · lux (GLM-5.3 Flash EXL3)!</div>
+      <div class="devocracy-credit">Inference via <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a> · z-ai/glm-5.3-flash</div>
       <hr class="rule-thin">
     </header>
 
     
 
-    <div class="lead-zone">
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="Chamberlain&#x27;s new terms grant permanent rights to MyQ camera data, with AI training on the horizon" data-b="Chamberlain Group — maker of LiftMaster, MyQ, and Chamberlain garage door openers and, per The Verge, the company behind most garage door openers in the United States — is overhauling its Terms of Service on January 6th, 2027. According to The Verge, the new terms grant the company full, permanent access to any data its MyQ smart home devices touch, including video.
+
+The proposed language, quoted by The Verge, would give Chamberlain a &quot;perpetual, irrevocable, freely sublicensable&quot; and freely transferable license to store, process, and use users&#x27; content — including modifying, reproducing, and distributing it — for any purpose, without further obligation to the user. The &quot;Content&quot; definition is broad: it covers not just what users provide, but all video, audio, images, and other data captured or processed through MyQ products.
+
+The terms also suggest Chamberlain may use home video to train AI models, and describes new AI features such as video search, AI-generated notifications and captions, and anomaly detection that attempts to recognize patterns in when household members arrive and leave home. While users may be able to opt out of AI training from time to time, and can disable AI features in the app, The Verge notes the terms state that doing so will not revoke the licenses already granted. The company has not yet clarified the document to The Verge.
+
+*A camera company claiming a forever license to everything its devices see is a privacy bargain few homeowners knowingly signed up for.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"><span class="tih">Chamberlain&#x27;s new terms grant permanent rights to MyQ camera data, with AI training on the horizon</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia blames its own leadership as Huang probe delays quarterly filing" data-b="Nvidia has missed its routine deadline to submit its 10-Q quarterly financial report to the SEC, filing instead a notification of late filing that requests additional time. According to the notice, reported by TechCrunch, the delay comes with unusually blunt disclosures about internal failures.
+
+The company says it is still actively investigating CEO Jensen Huang over his affair with an alleged Chinese spy who is a former executive at Megaspeed, a company itself under investigation for allegedly smuggling Nvidia chips into China. Nvidia is also examining whether that relationship violated U.S. law or company policies. A separate probe concerns former head of sales Ajay Puri and his relationship with a former sales leader at Super Micro Computer, whom he married earlier this year; Puri resigned in July.
+
+The filing also flags possible violations of export control rules and discloses &quot;material weaknesses&quot; in internal financial controls, blaming senior management for failing to &quot;set an appropriate tone at the top.&quot; Reports to the internal Speak Up Hotline involving the former executive were reportedly not escalated properly.
+
+Nvidia says the problems have not affected previously published financials, but investors should no longer rely on earlier conclusions that its controls were effective. The company expects to file the report within a five-day extension.
+
+*When a chip giant starts pointing at its own corner office, the real risk may be cultural, not financial.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"><span class="tih">Nvidia blames its own leadership as Huang probe delays quarterly filing</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="OpenAI&#x27;s revenue growth stalls at $50B as new models fail to lift sales" data-b="OpenAI had reached roughly $50 billion in annualized revenue by the end of November, but that figure was largely unchanged from two months earlier, according to sources cited by the Wall Street Journal. The plateau means the company&#x27;s growth fell short of internal projections for the quarter, the sources said. TechCrunch reports that OpenAI did not respond to a request for comment.
+
+The flat numbers came despite OpenAI launching new versions of its flagship models on November 17, which have so far not produced an immediate revenue bump. A billing error may have contributed: OpenAI&#x27;s Tibo Sottiaux acknowledged on X that a mistake at launch incorrectly discounted usage of the GPT-6.2 Astra and Sol models for most users. Subscribers were told they would now hit their limits faster, meaning heavier use of the new models may require more credits or pricier plans.
+
+Meanwhile, CFO Sarah Friar promoted the company&#x27;s advertising business at the Axios AI+ Summit, citing a $3 billion annualized ad run rate on Cyber Monday — though she cautioned the figure was extrapolated from a single day of shopping.
+
+The WSJ also reports OpenAI holds more than $130 billion on its balance sheet, while a planned fundraising reportedly shrank from $30 billion to around $20 billion, per Reuters.
+
+*Until OpenAI files public financials, investors are left reading tea leaves — and a stalled $50B line is one flat, hard leaf.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"><span class="tih">OpenAI&#x27;s revenue growth stalls at $50B as new models fail to lift sales</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="TSMC begins construction on its fifth Arizona chip plant" data-b="Taiwan Semiconductor Manufacturing Company has broken ground on a fifth chipmaking facility in Arizona, according to The Verge, citing reporting by CNBC and the Associated Press. The ceremony took place in Phoenix and drew President Donald Trump alongside several major tech executives, including Tim Cook, AMD&#x27;s Lisa Su, Broadcom&#x27;s Hock Tan, and Qualcomm&#x27;s Cristiano Amon.
+
+The project arrives as TSMC prepares to make chips with the more advanced 3-nanometer process on US soil for the first time. Its first Arizona fab started operating in 2024, and CEO C.C. Wei has said a second facility there will use 3nm technology, with production now expected to begin in the second half of 2027 — ahead of the previous 2028 target.
+
+According to The Verge, Cook described Apple as TSMC Arizona&#x27;s first and largest customer, saying the company&#x27;s US plants will turn out more than 100 million chips for Apple devices this year. Qualcomm, meanwhile, intends to use American-made TSMC chips for its Snapdragon X series processor, which Anduril will put into its BlueChip laptops. TSMC also pointed to a $100 billion commitment to US manufacturing that it announced in July.
+
+*Bringing leading-edge production to American soil is a landmark shift for the industry, though the real test will be whether the timelines hold.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"><span class="tih">TSMC begins construction on its fifth Arizona chip plant</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="California to give consumers the right to a human customer service agent starting 2027" data-b="Beginning January 1, 2027, Californians will be entitled to reach a live human customer service agent instead of being stuck with an AI-only chatbot. Under the new law, companies must connect a customer with a person within 15 minutes of the request, or offer a scheduled callback within one business day, according to Ars Technica.
+
+The measure, formally called the Right to Human Customer Service Act, or Assembly Bill 1609, applies only to large businesses — those with at least $500 million in annual revenue. It also bars companies operating in California from claiming a chatbot is human, and requires a clear and conspicuous disclosure that the bot is artificially generated.
+
+Gov. Gavin Newsom signed the bill in late September. Its author, Assemblymember Rick Chavez Zbur, whose district spans part of western Los Angeles County, told Ars Technica it was his most popular bill last cycle, reflecting widespread frustration with automated support systems. Local prosecutors can enforce the law with fines of up to $5,000 for a first violation and $10,000 for each subsequent one.
+
+Tech lobbying groups and trade associations, including the California Chamber of Commerce, opposed the bill and urged a veto, arguing its timeframes are too rigid. Zbur said no other US state mandates such prompt human responses, though Maine and Utah already require disclosure when consumers interact with AI bots.
+
+*Perhaps the most telling detail is not the law itself, but that a legislator&#x27;s chatbot grievance began with a four-hour hold for his elderly mother — the frustration is universal, and now it&#x27;s code.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="arstechnica.com" data-u="https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"><span class="tih">California to give consumers the right to a human customer service agent starting 2027</span> <span class="tis">— arstechnica.com</span></div><div class="ti" onclick="openArt(this)" data-h="Chamberlain&#x27;s new terms grant permanent rights to MyQ camera data, with AI training on the horizon" data-b="Chamberlain Group — maker of LiftMaster, MyQ, and Chamberlain garage door openers and, per The Verge, the company behind most garage door openers in the United States — is overhauling its Terms of Service on January 6th, 2027. According to The Verge, the new terms grant the company full, permanent access to any data its MyQ smart home devices touch, including video.
+
+The proposed language, quoted by The Verge, would give Chamberlain a &quot;perpetual, irrevocable, freely sublicensable&quot; and freely transferable license to store, process, and use users&#x27; content — including modifying, reproducing, and distributing it — for any purpose, without further obligation to the user. The &quot;Content&quot; definition is broad: it covers not just what users provide, but all video, audio, images, and other data captured or processed through MyQ products.
+
+The terms also suggest Chamberlain may use home video to train AI models, and describes new AI features such as video search, AI-generated notifications and captions, and anomaly detection that attempts to recognize patterns in when household members arrive and leave home. While users may be able to opt out of AI training from time to time, and can disable AI features in the app, The Verge notes the terms state that doing so will not revoke the licenses already granted. The company has not yet clarified the document to The Verge.
+
+*A camera company claiming a forever license to everything its devices see is a privacy bargain few homeowners knowingly signed up for.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"><span class="tih">Chamberlain&#x27;s new terms grant permanent rights to MyQ camera data, with AI training on the horizon</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia blames its own leadership as Huang probe delays quarterly filing" data-b="Nvidia has missed its routine deadline to submit its 10-Q quarterly financial report to the SEC, filing instead a notification of late filing that requests additional time. According to the notice, reported by TechCrunch, the delay comes with unusually blunt disclosures about internal failures.
+
+The company says it is still actively investigating CEO Jensen Huang over his affair with an alleged Chinese spy who is a former executive at Megaspeed, a company itself under investigation for allegedly smuggling Nvidia chips into China. Nvidia is also examining whether that relationship violated U.S. law or company policies. A separate probe concerns former head of sales Ajay Puri and his relationship with a former sales leader at Super Micro Computer, whom he married earlier this year; Puri resigned in July.
+
+The filing also flags possible violations of export control rules and discloses &quot;material weaknesses&quot; in internal financial controls, blaming senior management for failing to &quot;set an appropriate tone at the top.&quot; Reports to the internal Speak Up Hotline involving the former executive were reportedly not escalated properly.
+
+Nvidia says the problems have not affected previously published financials, but investors should no longer rely on earlier conclusions that its controls were effective. The company expects to file the report within a five-day extension.
+
+*When a chip giant starts pointing at its own corner office, the real risk may be cultural, not financial.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"><span class="tih">Nvidia blames its own leadership as Huang probe delays quarterly filing</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="OpenAI&#x27;s revenue growth stalls at $50B as new models fail to lift sales" data-b="OpenAI had reached roughly $50 billion in annualized revenue by the end of November, but that figure was largely unchanged from two months earlier, according to sources cited by the Wall Street Journal. The plateau means the company&#x27;s growth fell short of internal projections for the quarter, the sources said. TechCrunch reports that OpenAI did not respond to a request for comment.
+
+The flat numbers came despite OpenAI launching new versions of its flagship models on November 17, which have so far not produced an immediate revenue bump. A billing error may have contributed: OpenAI&#x27;s Tibo Sottiaux acknowledged on X that a mistake at launch incorrectly discounted usage of the GPT-6.2 Astra and Sol models for most users. Subscribers were told they would now hit their limits faster, meaning heavier use of the new models may require more credits or pricier plans.
+
+Meanwhile, CFO Sarah Friar promoted the company&#x27;s advertising business at the Axios AI+ Summit, citing a $3 billion annualized ad run rate on Cyber Monday — though she cautioned the figure was extrapolated from a single day of shopping.
+
+The WSJ also reports OpenAI holds more than $130 billion on its balance sheet, while a planned fundraising reportedly shrank from $30 billion to around $20 billion, per Reuters.
+
+*Until OpenAI files public financials, investors are left reading tea leaves — and a stalled $50B line is one flat, hard leaf.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"><span class="tih">OpenAI&#x27;s revenue growth stalls at $50B as new models fail to lift sales</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="TSMC begins construction on its fifth Arizona chip plant" data-b="Taiwan Semiconductor Manufacturing Company has broken ground on a fifth chipmaking facility in Arizona, according to The Verge, citing reporting by CNBC and the Associated Press. The ceremony took place in Phoenix and drew President Donald Trump alongside several major tech executives, including Tim Cook, AMD&#x27;s Lisa Su, Broadcom&#x27;s Hock Tan, and Qualcomm&#x27;s Cristiano Amon.
+
+The project arrives as TSMC prepares to make chips with the more advanced 3-nanometer process on US soil for the first time. Its first Arizona fab started operating in 2024, and CEO C.C. Wei has said a second facility there will use 3nm technology, with production now expected to begin in the second half of 2027 — ahead of the previous 2028 target.
+
+According to The Verge, Cook described Apple as TSMC Arizona&#x27;s first and largest customer, saying the company&#x27;s US plants will turn out more than 100 million chips for Apple devices this year. Qualcomm, meanwhile, intends to use American-made TSMC chips for its Snapdragon X series processor, which Anduril will put into its BlueChip laptops. TSMC also pointed to a $100 billion commitment to US manufacturing that it announced in July.
+
+*Bringing leading-edge production to American soil is a landmark shift for the industry, though the real test will be whether the timelines hold.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"><span class="tih">TSMC begins construction on its fifth Arizona chip plant</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="California to give consumers the right to a human customer service agent starting 2027" data-b="Beginning January 1, 2027, Californians will be entitled to reach a live human customer service agent instead of being stuck with an AI-only chatbot. Under the new law, companies must connect a customer with a person within 15 minutes of the request, or offer a scheduled callback within one business day, according to Ars Technica.
+
+The measure, formally called the Right to Human Customer Service Act, or Assembly Bill 1609, applies only to large businesses — those with at least $500 million in annual revenue. It also bars companies operating in California from claiming a chatbot is human, and requires a clear and conspicuous disclosure that the bot is artificially generated.
+
+Gov. Gavin Newsom signed the bill in late September. Its author, Assemblymember Rick Chavez Zbur, whose district spans part of western Los Angeles County, told Ars Technica it was his most popular bill last cycle, reflecting widespread frustration with automated support systems. Local prosecutors can enforce the law with fines of up to $5,000 for a first violation and $10,000 for each subsequent one.
+
+Tech lobbying groups and trade associations, including the California Chamber of Commerce, opposed the bill and urged a veto, arguing its timeframes are too rigid. Zbur said no other US state mandates such prompt human responses, though Maine and Utah already require disclosure when consumers interact with AI bots.
+
+*Perhaps the most telling detail is not the law itself, but that a legislator&#x27;s chatbot grievance began with a four-hour hold for his elderly mother — the frustration is universal, and now it&#x27;s code.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="arstechnica.com" data-u="https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"><span class="tih">California to give consumers the right to a human customer service agent starting 2027</span> <span class="tis">— arstechnica.com</span></div></div></div>
+<div class="lead-zone">
       <article class="lead">
   <a href="https://x.com/huggingface/status/2128682577812914188" target="_blank" rel="noopener">
     <img src="images/lead_2026-12-05.jpg" alt="" class="lead-image">
@@ -165,6 +357,28 @@
       </div>
     </div>
   </a>
+
+<div class="podcast-pill">
+  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
+    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
+      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
+      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
+      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
+      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
+    </svg>
+    <span class="pill-label">Podcast Pill</span>
+    <span class="pill-divider">·</span>
+    <span class="pill-show">The Divide</span>
+    <span class="pill-duration">1:03</span>
+  </button>
+  <audio class="pill-audio" preload="none">
+    <source src="podcasts/lead_2026-12-05.ogg" type="audio/ogg">
+  </audio>
+  <div class="pill-progress" aria-hidden="true">
+    <span class="pill-progress-bar"></span>
+  </div>
+</div>
 
 <div class="podcast-pill">
   <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
@@ -945,5 +1159,65 @@
   window.togglePodcast = togglePodcast;
 })();
 </script>
-</body>
+
+<script>
+(function() {
+  function togglePodcast(btn) {
+    var pill = btn.closest('.podcast-pill');
+    if (!pill) return;
+    var audio = pill.querySelector('.pill-audio');
+    if (!audio) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+
+    if (pill.classList.contains('is-playing')) {
+      audio.pause();
+      pill.classList.remove('is-playing');
+      pill.classList.add('is-paused');
+    } else {
+      // Pause any other playing podcast on the page
+      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
+        if (p !== pill) {
+          p.querySelector('.pill-audio').pause();
+          p.classList.remove('is-playing', 'is-paused');
+        }
+      });
+      audio.play().then(function() {
+        pill.classList.add('is-playing');
+        pill.classList.remove('is-paused');
+      }).catch(function() {
+        // Autoplay blocked — do nothing gracefully
+      });
+    }
+  }
+
+  // Update progress bar during playback
+  document.addEventListener('timeupdate', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+    if (audio.duration) {
+      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+    }
+  }, true);
+
+  // When audio ends, reset
+  document.addEventListener('ended', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    pill.classList.remove('is-playing', 'is-paused');
+    if (bar) bar.style.width = '0%';
+  }, true);
+
+  window.togglePodcast = togglePodcast;
+})();
+</script>
+<div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
+<script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
 </html>
