@@ -6,11 +6,18 @@
     <description>A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.</description>
     <language>en</language>
     <atom:link href="https://luxintenebris.news/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
-      <title>Lux in Tenebris — AI dispatches · December 5, 2026 — No. 163</title>
+      <title>Lux in Tenebris — AI dispatches · December 6, 2026 — No. 164</title>
       <link>https://luxintenebris.news/</link>
       <guid isPermaLink="true">https://luxintenebris.news/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;In a coordinated statement, both labs said researchers testing unreleased models independently found flaws in widely deployed cryptography — weaknesses in the underlying mathematics that have always existed rather than an immediate threat to the public. They reported the findings to the US government, backed the NSA and CISA call for a faster move to post-quantum cryptography, and pulled their own migrations forward to the first half of 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://mistral.ai/products/vibe/"&gt;Mistral relaunches Le Chat as Vibe, a long-horizon coding agent&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://microsoft.github.io/FreeHand/"&gt;Microsoft Research&amp;#x27;s Freehand strips the agent harness down to a prompt and a bash shell&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/openai/mcpfs"&gt;OpenAI open-sources mcpfs, which mounts MCP servers as a filesystem&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://microsoft.ai/news/mai-transcribe-2-5/"&gt;Microsoft AI ships MAI Transcribe 2.5 with a 23% lower word error rate&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Lux in Tenebris — AI dispatches · December 5, 2026 — No. 163</title>
+      <link>https://luxintenebris.news/archive/2026-12-05/</link>
+      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-12-05/</guid>
       <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;The Qwen team released Qwen 4 with same-day support in Transformers, llama.cpp, Llama.cpp stacks and MLX, plus day-one quantizations including GGUF and FP8. Community benchmarks point to coding performance competitive with frontier closed models while remaining runnable on a single 24 GB GPU, and abliterated community variants hit the Hub within hours.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://finance.yahoo.com/markets/stocks/articles/openai-revenue-warning-sends-nvidia-153700256.html"&gt;AI chip stocks slide after report OpenAI revenue stalled near $50B&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"&gt;TSMC breaks ground on fifth Arizona fab with Trump, Cook and Su in attendance&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=ZaJeXX0SlEo"&gt;Meta CTO Bosworth details Muse, Meta&amp;#x27;s new AI platform&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/AnthropicAI/status/2128932614069444731"&gt;Anthropic opens up its pretraining loss trends and frontier pacing research&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-18/</guid>
       <pubDate>Sun, 18 Oct 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;DeepSeek released a refresh of V4.1 Flash with MIT-licensed weights, new Search &amp;amp; Fetch APIs, and no price increase. It hit 614 points on Hacker News within hours, making it the release of the weekend.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/omarsar0/status/2111487480281416004"&gt;Tencent&amp;#x27;s recursive self-improvement lifts terminal agents from 20.7% to 50.6% on Terminal-Bench&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/ylecun/status/2111526996547379557"&gt;Yann LeCun runs his &amp;#x27;bullshit detector&amp;#x27; over the viral flying-car demo&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/omarsar0/status/2111579013072433395"&gt;An 8B reasoning model beats Claude Opus 4.8 and GPT-6 Astra on research-idea generation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://riorundown.substack.com/p/ai-news-oct-17-2026-ai-infrastructure"&gt;AMD unveils Helion Agentic AI Rack for high-density agentic workloads&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lux in Tenebris — AI dispatches · October 17, 2026 — No. 114</title>
-      <link>https://luxintenebris.news/archive/2026-10-17/</link>
-      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-17/</guid>
-      <pubDate>Sat, 17 Oct 2026 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;Taiwan is readying tighter export controls on AI chips to align with US restrictions and choke smuggling of cutting-edge semiconductors to China, according to a senior official in Taipei. The move could affect TSMC-made chips and reshape supply for China&amp;#x27;s AI buildout.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/togethercompute/status/2111138228937896125"&gt;Reflection AI open-sources Beam: Apache 2.0 501B MoE for coding agents&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://techstartups.com/2026/10/16/startup-funding-news-today-october-16-2026-ramp-abby-care-origin-north-cloud-mueon-more/"&gt;Li Auto&amp;#x27;s chip unit Machxin secures $243M for 5nm automotive AI processor&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,528 @@
+{
+  "issue_no": 163,
+  "date_iso": "2026-12-05",
+  "date_human": "December 05, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "Open weights",
+    "title": "Alibaba ships Qwen 4, and the ecosystem adopted it on day one",
+    "summary": "The Qwen team released Qwen 4 with same-day support in Transformers, llama.cpp, Llama.cpp stacks and MLX, plus day-one quantizations including GGUF and FP8. Community benchmarks point to coding performance competitive with frontier closed models while remaining runnable on a single 24 GB GPU, and abliterated community variants hit the Hub within hours.",
+    "source": "Hugging Face / X",
+    "date": "2026-12-04",
+    "url": "https://x.com/huggingface/status/2128682577812914188",
+    "image": "images/lead_2026-12-05.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "AI chip stocks slide after report OpenAI revenue stalled near $50B",
+      "summary": "Global AI chip names fell Friday after a WSJ report that OpenAI's annualized revenue has stalled at about $50 billion, nearly 20% below its internal Q4 target. Nvidia, AMD, Micron, Broadcom and CoreWeave dropped roughly 4-7% in premarket trading.",
+      "source": "Yahoo Finance",
+      "date": "2026-12-05",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-revenue-warning-sends-nvidia-153700256.html"
+    },
+    {
+      "title": "TSMC breaks ground on fifth Arizona fab with Trump, Cook and Su in attendance",
+      "summary": "TSMC held a Dec 4 ceremony in Phoenix for its fifth advanced fab and expanded South Campus, which the company says will support 40,000 construction jobs.",
+      "source": "CNBC",
+      "date": "2026-12-04",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    },
+    {
+      "title": "Meta CTO Bosworth details Muse, Meta's new AI platform",
+      "summary": "Andrew Bosworth gave Bloomberg the first detailed look at Muse, Meta's AI-driven product push, in a sit-down interview; a companion segment covers the Muse Charm hardware accessory.",
+      "source": "Bloomberg Technology",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=ZaJeXX0SlEo"
+    },
+    {
+      "title": "Anthropic opens up its pretraining loss trends and frontier pacing research",
+      "summary": "Chief Science Officer Jared Kaplan shared Anthropic's internal pretraining loss trends and argued for new standards, like an effective capabilities index, alongside loss curves for tracking frontier progress. The post drew over 11k likes and 2.7M views.",
+      "source": "Anthropic (X)",
+      "date": "2026-12-05",
+      "url": "https://x.com/AnthropicAI/status/2128932614069444731"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "Agentic Geometric Perception: tool-composing agents beat monolithic 3D models",
+          "summary": "Agents that dynamically compose tools for 3D structure and motion recovery outperform fixed pipelines and monolithic models on geometric perception from visual observations.",
+          "source": "Hugging Face papers",
+          "date": "2026-12-03",
+          "url": "https://huggingface.co/papers/2612.06322"
+        },
+        {
+          "title": "Signals, Not Verdicts: stateful runtime protection for tool-using agents",
+          "summary": "A monitoring design that decouples context handling from verdict generation for tool-using agents, cutting false alarms from truncated transcripts while enabling flexible blocking policies.",
+          "source": "Hugging Face papers",
+          "date": "2026-12-03",
+          "url": "https://huggingface.co/papers/2612.06137"
+        },
+        {
+          "title": "Expressive video diffusion world models trained from scratch in under 50 GPU hours",
+          "summary": "Autoregressive video diffusion world models trained from scratch for under 50 GPU-hours reach competitive simulation quality, making world-model training accessible beyond well-funded labs.",
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.06312"
+        },
+        {
+          "title": "WBench-Long stress-tests interactive world models over minute-to-hour horizons",
+          "summary": "840 first-person navigation sessions across 120 environments evaluate interactive world models on navigation-command following and spatial memory far beyond the few-minute range of prior benchmarks.",
+          "source": "Hugging Face papers",
+          "date": "2026-12-03",
+          "url": "https://huggingface.co/papers/2612.05396"
+        },
+        {
+          "title": "Emergent symbols or reasoning shortcuts? A critical re-examination",
+          "summary": "Apparent variable-binding behavior behind claims that LLMs spontaneously form symbolic representations can arise from reasoning shortcuts on simple pattern tasks, the paper argues.",
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.06114"
+        },
+        {
+          "title": "PLAIDEval brings comparable instruction-following scores across benchmarks",
+          "summary": "An analysis of 11 instruction-following benchmarks identifies testing gaps and introduces a prompt-level dataset with uniform verifiers across controlled constraint axes.",
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.06258"
+        }
+      ],
+      "image": "images/section_research-papers_2026-12-05.jpg"
+    },
+    {
+      "title": "Open Source & Models",
+      "items": [
+        {
+          "title": "Sara Hooker: 'owning your AI' is now every company's question",
+          "summary": "The Together AI post argues open weights have become strategically critical in 2026 — the path to controllable, customizable AI rather than dependency on closed providers.",
+          "source": "Together AI (X)",
+          "date": "2026-12-05",
+          "url": "https://x.com/togethercompute/status/2128958441612058725"
+        },
+        {
+          "title": "Kimi k3.1 pro opens up for post-training on Together AI",
+          "summary": "Kimi k3.1 pro is now available for SFT and RL on Together AI's platform, letting teams run their own training loops on top of the model.",
+          "source": "Together AI (X)",
+          "date": "2026-12-04",
+          "url": "https://x.com/togethercompute/status/2128661017773195453"
+        },
+        {
+          "title": "Hugging Face launches an integrated OCI/Docker container registry",
+          "summary": "The Hub now hosts containers alongside models, datasets and Spaces, using Xet chunk-level deduplication for large inference images with CDN delivery and Docker, Kubernetes and GitHub Actions compatibility.",
+          "source": "Hugging Face (X)",
+          "date": "2026-12-05",
+          "url": "https://x.com/huggingface/status/2128879369602867696"
+        }
+      ],
+      "image": "images/section_open-source-models_2026-12-05.jpg"
+    },
+    {
+      "title": "Tools & Startups",
+      "items": [
+        {
+          "title": "Google launches Pillowfort, an AI experiment for building games from text or sketches",
+          "summary": "Pillowfort lets anyone create games from a text idea, a hand-drawn sketch, or by remixing someone else's game.",
+          "source": "Android Authority",
+          "date": "2026-12-04",
+          "url": "https://www.androidauthority.com/google-pillowfort-build-3d-games-ai-3742947/"
+        },
+        {
+          "title": "Gemini API rolls out mid-conversation system instructions",
+          "summary": "System prompts, tools and constraints can now change dynamically mid-session while preserving caching of earlier turns — useful for steering agents through authentication flows or outages.",
+          "source": "Gemini API (X)",
+          "date": "2026-12-04",
+          "url": "https://x.com/_philschmid/status/2128766079128473762"
+        },
+        {
+          "title": "Show HN: Stk, an agent-native web framework with a built-in verification loop",
+          "summary": "A web framework designed for AI agents that ships with a built-in verification loop for agent-generated code.",
+          "source": "Hacker News",
+          "date": "2026-12-04",
+          "url": "https://stkit.dev/"
+        },
+        {
+          "title": "Show HN: ArsGuard, an open-source prompt-injection detector for AI agents",
+          "summary": "An open-source tool that detects prompt-injection attacks against AI agents.",
+          "source": "GitHub",
+          "date": "2026-12-04",
+          "url": "https://github.com/arsentev-ai/arsguard"
+        },
+        {
+          "title": "Show HN: Dex by SuperDurable — durable execution with zero dependencies",
+          "summary": "A lightweight durable-execution engine that runs workflows with zero dependencies.",
+          "source": "Hacker News",
+          "date": "2026-12-04",
+          "url": "https://superdurable.io/"
+        }
+      ],
+      "image": "images/section_tools-startups_2026-12-05.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "Panthalassa raises $250M for wave-powered AI data centers at sea",
+          "summary": "The $250M Series B extension at a reported $1.95B valuation was led by Resilience Reserve, ARENA Private Wealth, 8090 Industries and Hanwha Asset Management (USA), bringing total funding to at least $390M.",
+          "source": "Tech Startups",
+          "date": "2026-12-04",
+          "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/"
+        },
+        {
+          "title": "Method Security raises $140M Series B to automate cyber defense",
+          "summary": "Co-led by Elad Gil and Thrive Capital at a $1.4B valuation, with a16z, General Catalyst and Blackstone participating; its AI-powered continuous security testing targets government and Fortune 100 customers.",
+          "source": "Tech Startups",
+          "date": "2026-12-04",
+          "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/"
+        },
+        {
+          "title": "Pangram raises $50M Series A to detect AI-generated content",
+          "summary": "The round was led by Andreessen Horowitz for the AI-content detection platform identifying synthetic text, imagery and video; total raised now $63M.",
+          "source": "Tech Startups",
+          "date": "2026-12-04",
+          "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/"
+        },
+        {
+          "title": "Hiverge announces full $40M Series A for AI algorithm discovery",
+          "summary": "The Cambridge, UK startup founded by ex-DeepMind researchers uses AI agents to discover better-performing algorithms; Plural led with Nvidia participating.",
+          "source": "Tech Startups",
+          "date": "2026-12-04",
+          "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/"
+        },
+        {
+          "title": "Services company raises $1.5B for forward-deployed engineering",
+          "summary": "A services-oriented company with Anthropic connections raised $1.5B from Ant, Blackstone, Hellman & Friedman and Goldman Sachs, supporting a roughly 100-person team in one of tech's fastest-growing job categories.",
+          "source": "swyx (X)",
+          "date": "2026-12-05",
+          "url": "https://x.com/swyx/status/2128964891298144590"
+        }
+      ],
+      "image": "images/section_money-markets_2026-12-05.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "meta": "Shell · 339.7k ★ · +694 today"
+        },
+        {
+          "name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "meta": "Python · 20.5k ★ · +297 today"
+        },
+        {
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "meta": "TypeScript · 21.7k ★ · +279 today"
+        },
+        {
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "meta": "TypeScript · 17.4k ★ · +231 today"
+        },
+        {
+          "name": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "meta": "TypeScript · 125.3k ★ · +215 today"
+        },
+        {
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "meta": "TypeScript · 60.7k ★ · +158 today"
+        },
+        {
+          "name": "ravindu644/Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "meta": "Kotlin · 3.2k ★ · +135 today"
+        },
+        {
+          "name": "Universidade-Livre/ciencia-da-computacao",
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "meta": "21.3k ★ · +59 today"
+        },
+        {
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "meta": "TypeScript · 31.5k ★ · +66 today"
+        },
+        {
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "meta": "C++ · 91.1k ★ · +49 today"
+        },
+        {
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "meta": "Python · 7.3k ★ · +28 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "name": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "meta": "Qwen 4 MoE base release, day-one ecosystem support"
+        },
+        {
+          "name": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "meta": "26B image-text-to-text, 6.56k likes"
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "meta": "Day-one GGUF quantizations of Qwen 4"
+        },
+        {
+          "name": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "meta": "Amazon FMR model trending on the Hub"
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "meta": "Baidu SVG generation model"
+        },
+        {
+          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "meta": "27B ternary-weight model, GGUF"
+        },
+        {
+          "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "meta": "Image super-resolution, 2.0 release"
+        },
+        {
+          "name": "ibm-granite/granite-docling-v2-2b",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+          "meta": "2B document understanding, Docling v2"
+        },
+        {
+          "name": "google/cellgemma-e4b",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "meta": "Gemma variant for cell biology"
+        },
+        {
+          "name": "Qwen/Qwen4-35B-A3B-FP8",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+          "meta": "Official FP8 quant of Qwen 4 35B-A3B"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+          "meta": "1.024M ctx"
+        },
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint 1.1 (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Recursive: Flint Latest (free)",
+          "url": "https://openrouter.ai/~recursive/flint-latest:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Tinsel Alpha",
+          "url": "https://openrouter.ai/stealth/tinsel-alpha",
+          "meta": "1.04858M ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Tinsel Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tinsel-alpha-free"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "SubQ Savant 1.4 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "subq-savant-1.4-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "Grok Bot 1.0 breakdown shows AI bots handling Jira, PRs and onboarding in Slack",
+      "source": "swyx (X)",
+      "url": "https://x.com/swyx/status/2128724609763877013"
+    },
+    {
+      "title": "Kioxia and NVIDIA demo 1.1PB of flash behind 72 Blackwell GPUs in one GB200 NVL72 rack",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/kioxia-says-enterprise-ssds-can-serve-as-a-viable-alternative-to-hbm-and-its-signed-up-nvidia-for-an-intense-new-demo-showing-off-144-ssds-that-expand-gpu-memory-past-1-petabyte-in-a-gb200-nvl72-rack"
+    },
+    {
+      "title": "Google DeepMind presents new institute and research program at NeurIPS 2026",
+      "source": "GoogleDeepMind (X)",
+      "url": "https://x.com/GoogleDeepMind/status/2128949248779833491"
+    },
+    {
+      "title": "Matt Wolfe rounds up the week: 'Did AI Just Break The Entire Internet?'",
+      "source": "Matt Wolfe (YouTube)",
+      "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ"
+    },
+    {
+      "title": "Navigli: 'we must change the criteria we use to measure AI progress' — Sapienza professor on benchmarks and the Italian ecosystem",
+      "source": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-manager/navigli-la-sapienza-babelscape-dobbiamo-cambiare-il-criterio-con-cui-misuriamo-il-progresso-dellai/"
+    },
+    {
+      "title": "Show HN: Ferrow, a local-first Markdown vault with reversible AI agents",
+      "source": "Hacker News",
+      "url": "https://ferrow.ai/"
+    },
+    {
+      "title": "Show HN: Dani, a team of AI agents that works on your own computer",
+      "source": "Hacker News",
+      "url": "https://dani.danlab.dev"
+    },
+    {
+      "title": "Show HN: Tmpmail — disposable email in one command, a TUI or a desktop app",
+      "source": "GitHub",
+      "url": "https://github.com/qorvyx/tmpmail"
+    },
+    {
+      "title": "Show HN: NeuroGit-GFN — edit LLM knowledge and behavior, tracked like Git",
+      "source": "Hacker News",
+      "url": "https://pallakatos.github.io/neurogit-gfn/demo/"
+    }
+  ],
+  "spiked": {
+    "already ran": 6,
+    "duplicate url": 1,
+    "same story": 1,
+    "low signal": 1
+  }
+}

@@ -1,67 +1,64 @@
-# Lux in Tenebris — AI dispatches · December 5, 2026
+# Lux in Tenebris — AI dispatches · December 6, 2026
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
-> Issue No. 163 · https://luxintenebris.news/
+> Issue No. 164 · https://luxintenebris.news/
 
-## Lead Open weights: Alibaba ships Qwen 4, and the ecosystem adopted it on day one
+## Lead Crypto Disclosure: OpenAI and Anthropic say their unreleased models found weaknesses in internet cryptography
 
-The Qwen team released Qwen 4 with same-day support in Transformers, llama.cpp, Llama.cpp stacks and MLX, plus day-one quantizations including GGUF and FP8. Community benchmarks point to coding performance competitive with frontier closed models while remaining runnable on a single 24 GB GPU, and abliterated community variants hit the Hub within hours.
+In a coordinated statement, both labs said researchers testing unreleased models independently found flaws in widely deployed cryptography — weaknesses in the underlying mathematics that have always existed rather than an immediate threat to the public. They reported the findings to the US government, backed the NSA and CISA call for a faster move to post-quantum cryptography, and pulled their own migrations forward to the first half of 2027.
 
-Source: [Hugging Face / X](https://x.com/huggingface/status/2128682577812914188)
+Source: [OpenAI / Anthropic](https://openai.com/index/joint-statement-recent-advances-cryptography)
 
 ## Top stories
 
-### AI chip stocks slide after report OpenAI revenue stalled near $50B
+### Mistral relaunches Le Chat as Vibe, a long-horizon coding agent
 
-Global AI chip names fell Friday after a WSJ report that OpenAI's annualized revenue has stalled at about $50 billion, nearly 20% below its internal Q4 target. Nvidia, AMD, Micron, Broadcom and CoreWeave dropped roughly 4-7% in premarket trading.
+Vibe combines a chat assistant with a coding agent for large codebases: desktop apps for macOS and Windows, ACP support in VS Code, JetBrains and Zed, remote agents and 100+ tool and MCP connectors. Existing Le Chat conversations and plans carry over.
 
-Source: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/openai-revenue-warning-sends-nvidia-153700256.html)
+Source: [Mistral AI](https://mistral.ai/products/vibe/)
 
-### TSMC breaks ground on fifth Arizona fab with Trump, Cook and Su in attendance
+### Microsoft Research's Freehand strips the agent harness down to a prompt and a bash shell
 
-TSMC held a Dec 4 ceremony in Phoenix for its fifth advanced fab and expanded South Campus, which the company says will support 40,000 construction jobs.
+Freehand replaces orchestration with a roughly 200-word prompt, a single bash interface and model-managed context, letting the model set its own timeouts and tools. Across five domains and three frontier model families it claims 11 wins out of 11 against Codex, Claude Code and Gemini CLI, at 49% lower cost.
 
-Source: [CNBC](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html)
+Source: [Microsoft Research](https://microsoft.github.io/FreeHand/)
 
-### Meta CTO Bosworth details Muse, Meta's new AI platform
+### OpenAI open-sources mcpfs, which mounts MCP servers as a filesystem
 
-Andrew Bosworth gave Bloomberg the first detailed look at Muse, Meta's AI-driven product push, in a sit-down interview; a companion segment covers the Muse Charm hardware accessory.
+The Rust tool exposes one or more MCP servers as a read-only filesystem via Linux FUSE or virtio-fs, so an agent can list resources and invoke each mounted tool as a shell command. Apache-2.0, and labelled a developer demo rather than production ready.
 
-Source: [Bloomberg Technology](https://www.youtube.com/watch?v=ZaJeXX0SlEo)
+Source: [GitHub — OpenAI](https://github.com/openai/mcpfs)
 
-### Anthropic opens up its pretraining loss trends and frontier pacing research
+### Microsoft AI ships MAI Transcribe 2.5 with a 23% lower word error rate
 
-Chief Science Officer Jared Kaplan shared Anthropic's internal pretraining loss trends and argued for new standards, like an effective capabilities index, alongside loss curves for tracking frontier progress. The post drew over 11k likes and 2.7M views.
+The speech model covers 65 languages, supports 10,000-term keyword biasing and claims a 66% lower diarization error rate on complex meetings, at $0.10 per audio hour. Microsoft says it ranks first on FLEURS across 64 languages.
 
-Source: [Anthropic (X)](https://x.com/AnthropicAI/status/2128932614069444731)
+Source: [Microsoft AI](https://microsoft.ai/news/mai-transcribe-2-5/)
 
 ## Research & Papers
 
-- **[Agentic Geometric Perception: tool-composing agents beat monolithic 3D models](https://huggingface.co/papers/2612.06322)** — Agents that dynamically compose tools for 3D structure and motion recovery outperform fixed pipelines and monolithic models on geometric perception from visual observations. *(Hugging Face papers)*
-- **[Signals, Not Verdicts: stateful runtime protection for tool-using agents](https://huggingface.co/papers/2612.06137)** — A monitoring design that decouples context handling from verdict generation for tool-using agents, cutting false alarms from truncated transcripts while enabling flexible blocking policies. *(Hugging Face papers)*
-- **[Expressive video diffusion world models trained from scratch in under 50 GPU hours](https://arxiv.org/abs/2612.06312)** — Autoregressive video diffusion world models trained from scratch for under 50 GPU-hours reach competitive simulation quality, making world-model training accessible beyond well-funded labs. *(arXiv)*
-- **[WBench-Long stress-tests interactive world models over minute-to-hour horizons](https://huggingface.co/papers/2612.05396)** — 840 first-person navigation sessions across 120 environments evaluate interactive world models on navigation-command following and spatial memory far beyond the few-minute range of prior benchmarks. *(Hugging Face papers)*
-- **[Emergent symbols or reasoning shortcuts? A critical re-examination](https://arxiv.org/abs/2612.06114)** — Apparent variable-binding behavior behind claims that LLMs spontaneously form symbolic representations can arise from reasoning shortcuts on simple pattern tasks, the paper argues. *(arXiv)*
-- **[PLAIDEval brings comparable instruction-following scores across benchmarks](https://arxiv.org/abs/2612.06258)** — An analysis of 11 instruction-following benchmarks identifies testing gaps and introduces a prompt-level dataset with uniform verifiers across controlled constraint axes. *(arXiv)*
-
-## Open Source & Models
-
-- **[Sara Hooker: 'owning your AI' is now every company's question](https://x.com/togethercompute/status/2128958441612058725)** — The Together AI post argues open weights have become strategically critical in 2026 — the path to controllable, customizable AI rather than dependency on closed providers. *(Together AI (X))*
-- **[Kimi k3.1 pro opens up for post-training on Together AI](https://x.com/togethercompute/status/2128661017773195453)** — Kimi k3.1 pro is now available for SFT and RL on Together AI's platform, letting teams run their own training loops on top of the model. *(Together AI (X))*
-- **[Hugging Face launches an integrated OCI/Docker container registry](https://x.com/huggingface/status/2128879369602867696)** — The Hub now hosts containers alongside models, datasets and Spaces, using Xet chunk-level deduplication for large inference images with CDN delivery and Docker, Kubernetes and GitHub Actions compatibility. *(Hugging Face (X))*
+- **[Recurloop Transformer: superposition across depth and tokens](https://arxiv.org/abs/2612.03907)** — Gated feedback, asymmetric two-stream multiplexing and a periodic multi-pass schedule give up to 2.39x FLOP efficiency and 1.64x-1.85x H100 training speedups from 113M to 1.3B parameters; at 1.3B it beats Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. *(arXiv)*
+- **[Rewarding screen-grounded actions lifts computer-use agents on OSWorld](https://arxiv.org/abs/2612.04357)** — Scoring actions against what is actually on screen rather than what is merely plausible for the task takes Qwen3.5-9B from 37.6% to 48.0% on OSWorld-Verified and UI-Venus-2-9B from 63.6% to 68.3%, using only 1,000 demonstrations. *(arXiv)*
+- **[Seoul World Model 2 simulates a real city from street level to sky](https://arxiv.org/abs/2612.05086)** — An agentic simulator derives scenario constraints from geospatial records and plans its own camera route, cutting street-level FVD by 27.3% and aerial camera error by 65.9% over SWM1 while adding aerial viewpoints synthesized from sparse panoramas. *(arXiv)*
+- **[Dream-Folding-Bench asks whether coding agents can fold proteins on their own](https://arxiv.org/abs/2612.05675)** — Across 12 frontier coding agents on CASP16 targets, the best reaches mean GDT_TS 56.9 with template access but only 24.1 without it — approaching AlphaFold 3 where close structural templates exist and falling below half its score where template search fails. *(arXiv)*
+- **[AnyFlow 2.0 distils video and image diffusion into a handful of steps](https://arxiv.org/abs/2612.05524)** — Supervising trajectory and distribution on the same on-policy student states yields state-of-the-art data-free few-step distillation across text-to-image, text-to-video and omnimodal models from 5.6B to 33B parameters. *(arXiv)*
 
 ## Tools & Startups
 
-- **[Google launches Pillowfort, an AI experiment for building games from text or sketches](https://www.androidauthority.com/google-pillowfort-build-3d-games-ai-3742947/)** — Pillowfort lets anyone create games from a text idea, a hand-drawn sketch, or by remixing someone else's game. *(Android Authority)*
-- **[Gemini API rolls out mid-conversation system instructions](https://x.com/_philschmid/status/2128766079128473762)** — System prompts, tools and constraints can now change dynamically mid-session while preserving caching of earlier turns — useful for steering agents through authentication flows or outages. *(Gemini API (X))*
-- **[Show HN: Stk, an agent-native web framework with a built-in verification loop](https://stkit.dev/)** — A web framework designed for AI agents that ships with a built-in verification loop for agent-generated code. *(Hacker News)*
-- **[Show HN: ArsGuard, an open-source prompt-injection detector for AI agents](https://github.com/arsentev-ai/arsguard)** — An open-source tool that detects prompt-injection attacks against AI agents. *(GitHub)*
-- **[Show HN: Dex by SuperDurable — durable execution with zero dependencies](https://superdurable.io/)** — A lightweight durable-execution engine that runs workflows with zero dependencies. *(Hacker News)*
+- **[D20 Bench grades LLMs as Dungeons & Dragons game masters](https://d20bench.com)** — Real 5E adventures are scored in code rather than by an LLM judge — every ruling, difficulty check and game-state change — split into storytelling, combat and rules, with time and cost per player action. Early results put Grok 4.7 and Gemini 4 Neon on top. *(D20 Bench)*
+- **[Kapelle runs a team of coding agents side by side in one terminal](https://github.com/EdwardLiuyc/kapelle)** — Each agent (pi, Claude Code, Copilot, opencode) gets its own git worktree and branch, with a background daemon that keeps sessions and history alive after the terminal closes. MIT licensed, installable via npm on macOS and Linux. *(GitHub)*
+- **[status-pane gives a Claude Code session a live, steerable plan](https://github.com/naorlov/status-pane)** — The pane redraws a short Markdown plan the agent maintains, lets you queue requests for the end of the turn, and blocks a turn from ending while the plan is stale or contradictory. *(GitHub)*
+- **[Ibex brings a C++ query engine and its own DSL to Polars](https://ibexlang.org/polars.html)** — A C++ engine that plugs into Polars and exposes a standalone DSL, aimed at running dataframe workloads without the Python layer. *(Ibex)*
+
+## Italia AI Spotlight
+
+- **[Genoa's Ars Bionica opens a €13.5M round to industrialise AI-powered bionic limbs](https://www.ilsole24ore.com/art/ars-bionica-avviata-ricerca-fondi-135-milioni-euro-AJ2bpbcC)** — Spun out of the IIT-Inail Rehab Technologies lab, the company is raising at a €17.8M pre-money valuation and hunting a lead investor to take its Hannes bionic hand and lower-limb prosthetics from research into certified production. *(Il Sole 24 Ore)*
+- **[Milan's SmartCityLab opens HUMAN+AI 2027 call for 12 startups](https://www.tomshw.it/business/milano-cerca-startup-che-usino-lai-per-i-problemi-della-citta-ecco-come-candidarsi)** — The City of Milan's innovation lab, run with PwC Italia, is taking applications to 16 February across four challenges — Climate & Energy, Human City, Mobility & Logistics, Future Living — with AI a transversal requirement in each. *(Tom's Hardware Italia)*
+- **[PoliMi: three in four Italian firms use generative AI, but one in four has no AI role on staff](https://startupitalia.eu/tech/startup-pmi-e-aziende-usano-lai-ma-in-quante-hanno-previsto-figure-dedicate-nellorganico/)** — The AI4Innovation observatory found only 27% of firms use generative AI in a structured way and just 14% have a formalised AI roadmap in use. It also found 94% say they need new skills while half are not hiring, and that AI usually reports into IT rather than strategy. *(StartupItalia)*
+- **[Verona's Build Trust closes €1M for computer-vision safety on construction sites](https://www.latechmadeinitaly.com/build-trust-ai-sicurezza-lavoratori-made-in-italy/)** — The Minerbe startup raised from HabiSmart (CDP Venture Capital's PropTech accelerator managed by Zest), ConTech Partners, OpenT, Spreentech Ventures and Blockchain Italia to scale The Safe Place, which detects hazards and triggers automatic machine interventions. *(La Tech Made in Italy)*
 
 ## Money & Markets
 
-- **[Panthalassa raises $250M for wave-powered AI data centers at sea](https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/)** — The $250M Series B extension at a reported $1.95B valuation was led by Resilience Reserve, ARENA Private Wealth, 8090 Industries and Hanwha Asset Management (USA), bringing total funding to at least $390M. *(Tech Startups)*
-- **[Method Security raises $140M Series B to automate cyber defense](https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/)** — Co-led by Elad Gil and Thrive Capital at a $1.4B valuation, with a16z, General Catalyst and Blackstone participating; its AI-powered continuous security testing targets government and Fortune 100 customers. *(Tech Startups)*
-- **[Pangram raises $50M Series A to detect AI-generated content](https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/)** — The round was led by Andreessen Horowitz for the AI-content detection platform identifying synthetic text, imagery and video; total raised now $63M. *(Tech Startups)*
-- **[Hiverge announces full $40M Series A for AI algorithm discovery](https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/)** — The Cambridge, UK startup founded by ex-DeepMind researchers uses AI agents to discover better-performing algorithms; Plural led with Nvidia participating. *(Tech Startups)*
-- **[Services company raises $1.5B for forward-deployed engineering](https://x.com/swyx/status/2128964891298144590)** — A services-oriented company with Anthropic connections raised $1.5B from Ant, Blackstone, Hellman & Friedman and Goldman Sachs, supporting a roughly 100-person team in one of tech's fastest-growing job categories. *(swyx (X))*
+- **[AI health insurer Antidote Health raises $200M at a $1.2B valuation](https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/)** — Series B equity plus credit facilities led by Flint Capital, more than doubling the valuation since this year's Series A. The company pairs insurance plans with in-house virtual primary care. *(Tech Startups)*
+- **[Mushiny closes a Series C worth several hundred million yuan for sorting robots](https://www.ai-market-watch.com/news/mushiny-raises-hundreds-of-millions-of-yuan-in-series-c-funding-for-warehouse-ro-bvkvkv)** — The Suzhou-based warehouse robotics company took funding led by Yuanfeng Capital, with Suzhou Venture Capital and Suzhou Industrial Investment participating, to build a new R&D centre and smart factory. *(AI Market Watch)*
+- **[Resolvd raises $7M seed for an AI digital workforce in hospital supply chains](https://www.startuphub.ai/startups/resolvd)** — Flare Capital Partners led the round for the startup, which automates supply-chain workflows across ERPs, contracts and vendor communications in healthcare back offices. *(StartupHub.ai)*
