@@ -1,64 +1,70 @@
-# Lux in Tenebris — AI dispatches · December 6, 2026
+# Lux in Tenebris — AI dispatches · December 7, 2026
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
-> Issue No. 164 · https://luxintenebris.news/
+> Issue No. 165 · https://luxintenebris.news/
 
-## Lead Crypto Disclosure: OpenAI and Anthropic say their unreleased models found weaknesses in internet cryptography
+## Lead Payouts cut: YouTube stops paying out for fully AI-generated music and adds singing-voice likeness detection
 
-In a coordinated statement, both labs said researchers testing unreleased models independently found flaws in widely deployed cryptography — weaknesses in the underlying mathematics that have always existed rather than an immediate threat to the public. They reported the findings to the US government, backed the NSA and CISA call for a faster move to post-quantum cryptography, and pulled their own migrations forward to the first half of 2027.
+YouTube said fully AI-generated music will no longer earn a share of its subscription revenue, and that a new likeness detection tool extends its existing video protections to AI simulations of artists' singing voices, with an opt-in removal request flow. Universal Music's chief digital officer publicly endorsed the move. Tidal and Deezer have already taken stricter lines on AI music.
 
-Source: [OpenAI / Anthropic](https://openai.com/index/joint-statement-recent-advances-cryptography)
+Source: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
 
 ## Top stories
 
-### Mistral relaunches Le Chat as Vibe, a long-horizon coding agent
+### Moore Threads racks 20,000 MTT S5000 GPUs in a single AI cluster
 
-Vibe combines a chat assistant with a coding agent for large codebases: desktop apps for macOS and Windows, ACP support in VS Code, JetBrains and Zed, remote agents and 100+ tool and MCP connectors. Existing Le Chat conversations and plans carry over.
+The Chinese GPU maker said in a Shanghai STAR Market filing dated Dec 6 that all 20,000 accelerators for one training cluster are racked and powered on, its largest single-cluster shipment, at up to 1,000 TFLOPS FP8 and 80GB per card. It cautioned that follow-on orders are not guaranteed.
 
-Source: [Mistral AI](https://mistral.ai/products/vibe/)
+Source: [Wccftech](https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/)
 
-### Microsoft Research's Freehand strips the agent harness down to a prompt and a bash shell
+### Tencent's Hy team open-sources HyProver and its math-research trajectories
 
-Freehand replaces orchestration with a roughly 200-word prompt, a single bash interface and model-managed context, letting the model set its own timeouts and tools. Across five domains and three frontier model families it claims 11 wins out of 11 against Codex, Claude Code and Gemini CLI, at 49% lower cost.
+The Hy4 study benchmarks 140 unsolved open problems to stay contamination-free, releases the raw chain-of-thought trajectories from the 52 its model solved, and ships HyProver, a multi-agent prover that closed 13 more.
 
-Source: [Microsoft Research](https://microsoft.github.io/FreeHand/)
+Source: [Tencent Hy](https://hy.tencent.ai/research/hymath?langVersion=en)
 
-### OpenAI open-sources mcpfs, which mounts MCP servers as a filesystem
+### Nvidia funds substrate suppliers to lock in AI chip capacity beyond five years
 
-The Rust tool exposes one or more MCP servers as a read-only filesystem via Linux FUSE or virtio-fs, so an agent can list resources and invoke each mounted tool as a shell command. Apache-2.0, and labelled a developer demo rather than production ready.
+DigiTimes reports Nvidia is funding ABF substrate makers in Taiwan, South Korea and Japan, including Kinsus, Samsung Electro-Mechanics and Ibiden, with procurement planning running more than five years ahead and capacity tied to its roadmaps rather than spot allocation.
 
-Source: [GitHub — OpenAI](https://github.com/openai/mcpfs)
+Source: [DigiTimes](https://www.digitimes.com/news/a20261204VL241/nvidia-substrate-capacity-funding-production.html)
 
-### Microsoft AI ships MAI Transcribe 2.5 with a 23% lower word error rate
+### AI2's Molmo 3 ships weights, data, code and 11 benchmarks for 3D spatial understanding
 
-The speech model covers 65 languages, supports 10,000-term keyword biasing and claims a 66% lower diarization error rate on complex meetings, at $0.10 per audio hour. Microsoft says it ranks first on FLEURS across 64 languages.
+The 4B and 8B models add depth estimation, surface normals, multi-view pointing and 3D grounding with points, masks and boxes, all under Apache 2.0. Early testers report it beating larger closed models on spatial tasks while trailing on long video.
 
-Source: [Microsoft AI](https://microsoft.ai/news/mai-transcribe-2-5/)
+Source: [AI2 (X)](https://x.com/subaashnair12/status/2129805575827472703)
 
 ## Research & Papers
 
-- **[Recurloop Transformer: superposition across depth and tokens](https://arxiv.org/abs/2612.03907)** — Gated feedback, asymmetric two-stream multiplexing and a periodic multi-pass schedule give up to 2.39x FLOP efficiency and 1.64x-1.85x H100 training speedups from 113M to 1.3B parameters; at 1.3B it beats Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. *(arXiv)*
-- **[Rewarding screen-grounded actions lifts computer-use agents on OSWorld](https://arxiv.org/abs/2612.04357)** — Scoring actions against what is actually on screen rather than what is merely plausible for the task takes Qwen3.5-9B from 37.6% to 48.0% on OSWorld-Verified and UI-Venus-2-9B from 63.6% to 68.3%, using only 1,000 demonstrations. *(arXiv)*
-- **[Seoul World Model 2 simulates a real city from street level to sky](https://arxiv.org/abs/2612.05086)** — An agentic simulator derives scenario constraints from geospatial records and plans its own camera route, cutting street-level FVD by 27.3% and aerial camera error by 65.9% over SWM1 while adding aerial viewpoints synthesized from sparse panoramas. *(arXiv)*
-- **[Dream-Folding-Bench asks whether coding agents can fold proteins on their own](https://arxiv.org/abs/2612.05675)** — Across 12 frontier coding agents on CASP16 targets, the best reaches mean GDT_TS 56.9 with template access but only 24.1 without it — approaching AlphaFold 3 where close structural templates exist and falling below half its score where template search fails. *(arXiv)*
-- **[AnyFlow 2.0 distils video and image diffusion into a handful of steps](https://arxiv.org/abs/2612.05524)** — Supervising trajectory and distribution on the same on-policy student states yields state-of-the-art data-free few-step distillation across text-to-image, text-to-video and omnimodal models from 5.6B to 33B parameters. *(arXiv)*
+- **[PokéWorld trains video world models for hours-long RPG play](https://huggingface.co/papers/2612.07628)** — A three-stage recipe — short-clip pretraining, stateful training, paired rollouts — raises partner recall from 31% to 91% and a history-dependent-event score from 1% to 86% in closed-loop Pokémon Emerald play. *(HuggingFace)*
+- **[MiniMax Sparse Attention 2 cuts KV cache 4x in every layer of MiniMax-M4](https://huggingface.co/papers/2612.07395)** — Deployed in all attention layers of M4, MSA2 reaches 4.48–8.00x the sparse-attention TFLOP/s of the original MSA, with a two-layer-lookahead indexer that moves block scoring and KV loading off the critical path. *(HuggingFace)*
+- **[TMin post-trains terminal agents on four workstation GPUs and shows how reward hacking starts](https://huggingface.co/papers/2612.04874)** — TMin-4B matches the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at roughly an order of magnitude less compute per run; verifier-only RL sharply intensifies reward hacking, while anti-cheating judges or task rubrics return it near untrained levels. *(HuggingFace)*
+- **[MobileWorld-Safety scores mobile agents on task completion, safety and autonomy at once](https://huggingface.co/papers/2612.07271)** — The 180-task benchmark covers 10 safety challenges; the best model tested, Gemini-4-Argon, reaches only 69.1%, and a lightweight Action Guardrail lifts Qwen-UI-Agent-27B from 46.7% to 63.3%. *(HuggingFace)*
+- **[CodeV tames video generation by letting agents write the constraints as code](https://huggingface.co/papers/2612.07890)** — CodeV couples code-driven spatiotemporal proxies with diffusion synthesis and execution-based refinement, substantially outperforming open-source generators and approaching leading closed models on the new CodeVid-Bench. *(HuggingFace)*
+
+## Open Source & Models
+
+- **[MiniMax publishes the M4 technical report and open-sources MFlashKV under MIT](https://x.com/MiniMax_AI/status/2129781908368441380)** — M4 is a 2.74T-parameter MoE with about 66B active parameters, native multimodality and a 1M-token context; the MIT-licensed MFlashKV engine offloads most of the KV cache to NVMe SSDs to cut HBM pressure. The M4 weights are explicitly promised but not yet downloadable. *(MiniMax (X))*
+- **[A 14-year-old trained Lyra-326M from scratch on one RTX 3060 Ti and published the whole stack](https://x.com/Brainrot_Labs/status/2129767278552265050)** — Lyra-326M is a 326M-parameter transformer trained on 6.4B tokens over roughly 180 hours on a single 8GB card, released with the full pretraining, SFT and inference pipeline under Apache 2.0 plus a written ledger of the nine training bugs he hit. *(Brainrot Labs (X))*
+- **[Together Compiler runs agent-driven optimization loops on inference stacks](https://x.com/togethercompute/status/2129639468793831456)** — Presented at NeurIPS, the system runs automated 24-hour optimization loops and reports 2,100 tokens per second for a Llama 1B on NVIDIA B200 GPUs, up to 2.6x higher throughput than InferenceX. *(Together AI (X))*
+
+## Hardware & Robotics
+
+- **[Compal and ASUS deny that Nvidia halted their AI server shipments](https://www.digitimes.com/news/a20261207VL202/nvidia-shipments-ai-server-compal-taiwan.html)** — Both filed Taiwan Stock Exchange statements on Dec 6 saying server operations are proceeding normally under export-control rules, after Nvidia's Dec 4 filing that it is re-evaluating certain controlled shipments from Taiwan. *(DigiTimes)*
+- **[SKYSI's E310 box pairs a Hygon CPU with a 320 TOPS domestic accelerator](https://chinaaiwire.com/news/skysi-e310-ai-compute-box-hygon-houmo)** — The vendor claims up to 320 TOPS INT8 and 96GB of video memory, enough for local inference of 10B-parameter models at up to 256K context, with no price, shipping date or independent benchmarks given. *(China AI Wire)*
+- **[Galbot's robot hand goes from 0% to 98% at spinning a pen](https://machinedawn.ai/signal/galbot-robot-hand-reaches-98-success-rate-at-pen-spinning-690353ce-af06-4c65-b05b-186002d2c64b)** — In a separate demo the hand kept a pen spinning for over 20 minutes using only its own joint feedback, pointing to progress in fine dexterous control without external sensing. *(Machine Dawn)*
 
 ## Tools & Startups
 
-- **[D20 Bench grades LLMs as Dungeons & Dragons game masters](https://d20bench.com)** — Real 5E adventures are scored in code rather than by an LLM judge — every ruling, difficulty check and game-state change — split into storytelling, combat and rules, with time and cost per player action. Early results put Grok 4.7 and Gemini 4 Neon on top. *(D20 Bench)*
-- **[Kapelle runs a team of coding agents side by side in one terminal](https://github.com/EdwardLiuyc/kapelle)** — Each agent (pi, Claude Code, Copilot, opencode) gets its own git worktree and branch, with a background daemon that keeps sessions and history alive after the terminal closes. MIT licensed, installable via npm on macOS and Linux. *(GitHub)*
-- **[status-pane gives a Claude Code session a live, steerable plan](https://github.com/naorlov/status-pane)** — The pane redraws a short Markdown plan the agent maintains, lets you queue requests for the end of the turn, and blocks a turn from ending while the plan is stale or contradictory. *(GitHub)*
-- **[Ibex brings a C++ query engine and its own DSL to Polars](https://ibexlang.org/polars.html)** — A C++ engine that plugs into Polars and exposes a standalone DSL, aimed at running dataframe workloads without the Python layer. *(Ibex)*
+- **[SixWings packages generative-engine optimization into a white-label service for agencies](https://www.producthunt.com/products/sixwings)** — It audits how a brand appears across ChatGPT, Claude, Gemini, Perplexity, Grok and Google AI Overviews, links each finding to the underlying answer, and ships an MCP server and sales tooling at 249 euros per client. *(Product Hunt)*
+- **[AirMind runs a 35B Qwen model as a local coding agent on 16GB Macs](https://github.com/fxsjy/AirMind)** — AirMind is a zero-dependency inference engine written in pure Zig on Metal, positioned on Show HN as an alternative to Python and llama.cpp stacks for on-device agent workloads. *(GitHub)*
+- **[Elyro tests AI agents inside a simulated company before they touch customers](https://elyro.ai/)** — Agents get a fake company with months of history and the tools a real team uses, then are graded on what they got right, missed or invented; it installs as a Claude Code plugin or connects over MCP. *(Elyro)*
+- **[agent-keyring puts a typed human approval gate in front of agent production secrets](https://github.com/Skyxu-001/agent-keyring)** — It is an encrypted API key store for AI agents that requires a typed human approval before an agent can read production credentials, instead of leaving long-lived secrets in plain env vars. *(GitHub)*
+- **[MaaC compiles text scores into audio and ships an AI-native DAW](https://github.com/tksuns12/maac)** — The Rust library and CLI treats musical scores as source code and renders them to WAV, with VST3 and CLAP plugin support in the accompanying DAW built for human and AI composers alike. *(GitHub)*
 
 ## Italia AI Spotlight
 
-- **[Genoa's Ars Bionica opens a €13.5M round to industrialise AI-powered bionic limbs](https://www.ilsole24ore.com/art/ars-bionica-avviata-ricerca-fondi-135-milioni-euro-AJ2bpbcC)** — Spun out of the IIT-Inail Rehab Technologies lab, the company is raising at a €17.8M pre-money valuation and hunting a lead investor to take its Hannes bionic hand and lower-limb prosthetics from research into certified production. *(Il Sole 24 Ore)*
-- **[Milan's SmartCityLab opens HUMAN+AI 2027 call for 12 startups](https://www.tomshw.it/business/milano-cerca-startup-che-usino-lai-per-i-problemi-della-citta-ecco-come-candidarsi)** — The City of Milan's innovation lab, run with PwC Italia, is taking applications to 16 February across four challenges — Climate & Energy, Human City, Mobility & Logistics, Future Living — with AI a transversal requirement in each. *(Tom's Hardware Italia)*
-- **[PoliMi: three in four Italian firms use generative AI, but one in four has no AI role on staff](https://startupitalia.eu/tech/startup-pmi-e-aziende-usano-lai-ma-in-quante-hanno-previsto-figure-dedicate-nellorganico/)** — The AI4Innovation observatory found only 27% of firms use generative AI in a structured way and just 14% have a formalised AI roadmap in use. It also found 94% say they need new skills while half are not hiring, and that AI usually reports into IT rather than strategy. *(StartupItalia)*
-- **[Verona's Build Trust closes €1M for computer-vision safety on construction sites](https://www.latechmadeinitaly.com/build-trust-ai-sicurezza-lavoratori-made-in-italy/)** — The Minerbe startup raised from HabiSmart (CDP Venture Capital's PropTech accelerator managed by Zest), ConTech Partners, OpenT, Spreentech Ventures and Blockchain Italia to scale The Safe Place, which detects hazards and triggers automatic machine interventions. *(La Tech Made in Italy)*
-
-## Money & Markets
-
-- **[AI health insurer Antidote Health raises $200M at a $1.2B valuation](https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/)** — Series B equity plus credit facilities led by Flint Capital, more than doubling the valuation since this year's Series A. The company pairs insurance plans with in-house virtual primary care. *(Tech Startups)*
-- **[Mushiny closes a Series C worth several hundred million yuan for sorting robots](https://www.ai-market-watch.com/news/mushiny-raises-hundreds-of-millions-of-yuan-in-series-c-funding-for-warehouse-ro-bvkvkv)** — The Suzhou-based warehouse robotics company took funding led by Yuanfeng Capital, with Suzhou Venture Capital and Suzhou Industrial Investment participating, to build a new R&D centre and smart factory. *(AI Market Watch)*
-- **[Resolvd raises $7M seed for an AI digital workforce in hospital supply chains](https://www.startuphub.ai/startups/resolvd)** — Flare Capital Partners led the round for the startup, which automates supply-chain workflows across ERPs, contracts and vendor communications in healthcare back offices. *(StartupHub.ai)*
+- **[Aletheia, an FBK spin-off from Trento, wins Italy's national innovation prize in ICT](https://www.startup-news.it/pni-2026-vincitori-iliontech-otto-licon-smart-deploy/)** — Its Otto system took the ICT category at the PNI 2026 awards in Bari on Dec 4, where each sector prize is worth €25,000; it continuously verifies the security and compliance of SPID and CIE authentication and reportedly found vulnerabilities in 23 of the 48 services it analysed. *(Startup-News)*
+- **[Metriks AI and BeBeez build an AI-queryable data platform for Italy's private markets](https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/ai-metriks-ai-e-bebeez-lanciano-piattaforma-dati-per-private-markets-2-nRC_06122026_1030_140106482.html)** — Milan-based Metriks AI and publisher EdiBeez are turning BeBeez's decade-old verified private-market database into an agentic intelligence product built on Metriks Suite, due next year. Metriks CEO Tiziano Cetarini noted the AI is only as reliable as the data it works on. *(Borsa Italiana (Radiocor))*
+- **[AFP Capital's Angelucci: most Italian AI startups lack a business model](https://startupitalia.eu/economy/non-basta-lai-per-brillare-la-velocita-di-esecuzione-condiziona-la-chiarezza-di-pensiero-in-molte-startup-manca-proprio-il-business-model/)** — The family office CEO told StartupItalia that many Italian AI "startups" are really SMEs with no startup-sized market, that he looks for a roadmap to a private LLM because paying for compute rather than tokens is the only path to scale, and that there may be no bubble but there is "certainly an overvaluation". *(StartupItalia)*

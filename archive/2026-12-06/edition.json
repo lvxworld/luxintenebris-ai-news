@@ -1,0 +1,532 @@
+{
+  "issue_no": 164,
+  "date_iso": "2026-12-06",
+  "date_human": "December 06, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "Crypto Disclosure",
+    "title": "OpenAI and Anthropic say their unreleased models found weaknesses in internet cryptography",
+    "summary": "In a coordinated statement, both labs said researchers testing unreleased models independently found flaws in widely deployed cryptography — weaknesses in the underlying mathematics that have always existed rather than an immediate threat to the public. They reported the findings to the US government, backed the NSA and CISA call for a faster move to post-quantum cryptography, and pulled their own migrations forward to the first half of 2027.",
+    "source": "OpenAI / Anthropic",
+    "date": "2026-12-05",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "image": "images/lead_2026-12-06.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "Mistral relaunches Le Chat as Vibe, a long-horizon coding agent",
+      "summary": "Vibe combines a chat assistant with a coding agent for large codebases: desktop apps for macOS and Windows, ACP support in VS Code, JetBrains and Zed, remote agents and 100+ tool and MCP connectors. Existing Le Chat conversations and plans carry over.",
+      "source": "Mistral AI",
+      "date": "2026-12-05",
+      "url": "https://mistral.ai/products/vibe/"
+    },
+    {
+      "title": "Microsoft Research's Freehand strips the agent harness down to a prompt and a bash shell",
+      "summary": "Freehand replaces orchestration with a roughly 200-word prompt, a single bash interface and model-managed context, letting the model set its own timeouts and tools. Across five domains and three frontier model families it claims 11 wins out of 11 against Codex, Claude Code and Gemini CLI, at 49% lower cost.",
+      "source": "Microsoft Research",
+      "date": "2026-12-05",
+      "url": "https://microsoft.github.io/FreeHand/"
+    },
+    {
+      "title": "OpenAI open-sources mcpfs, which mounts MCP servers as a filesystem",
+      "summary": "The Rust tool exposes one or more MCP servers as a read-only filesystem via Linux FUSE or virtio-fs, so an agent can list resources and invoke each mounted tool as a shell command. Apache-2.0, and labelled a developer demo rather than production ready.",
+      "source": "GitHub — OpenAI",
+      "date": "2026-12-05",
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "title": "Microsoft AI ships MAI Transcribe 2.5 with a 23% lower word error rate",
+      "summary": "The speech model covers 65 languages, supports 10,000-term keyword biasing and claims a 66% lower diarization error rate on complex meetings, at $0.10 per audio hour. Microsoft says it ranks first on FLEURS across 64 languages.",
+      "source": "Microsoft AI",
+      "date": "2026-12-06",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "Recurloop Transformer: superposition across depth and tokens",
+          "summary": "Gated feedback, asymmetric two-stream multiplexing and a periodic multi-pass schedule give up to 2.39x FLOP efficiency and 1.64x-1.85x H100 training speedups from 113M to 1.3B parameters; at 1.3B it beats Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks.",
+          "source": "arXiv",
+          "date": "2026-12-02",
+          "url": "https://arxiv.org/abs/2612.03907"
+        },
+        {
+          "title": "Rewarding screen-grounded actions lifts computer-use agents on OSWorld",
+          "summary": "Scoring actions against what is actually on screen rather than what is merely plausible for the task takes Qwen3.5-9B from 37.6% to 48.0% on OSWorld-Verified and UI-Venus-2-9B from 63.6% to 68.3%, using only 1,000 demonstrations.",
+          "source": "arXiv",
+          "date": "2026-12-02",
+          "url": "https://arxiv.org/abs/2612.04357"
+        },
+        {
+          "title": "Seoul World Model 2 simulates a real city from street level to sky",
+          "summary": "An agentic simulator derives scenario constraints from geospatial records and plans its own camera route, cutting street-level FVD by 27.3% and aerial camera error by 65.9% over SWM1 while adding aerial viewpoints synthesized from sparse panoramas.",
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.05086"
+        },
+        {
+          "title": "Dream-Folding-Bench asks whether coding agents can fold proteins on their own",
+          "summary": "Across 12 frontier coding agents on CASP16 targets, the best reaches mean GDT_TS 56.9 with template access but only 24.1 without it — approaching AlphaFold 3 where close structural templates exist and falling below half its score where template search fails.",
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.05675"
+        },
+        {
+          "title": "AnyFlow 2.0 distils video and image diffusion into a handful of steps",
+          "summary": "Supervising trajectory and distribution on the same on-policy student states yields state-of-the-art data-free few-step distillation across text-to-image, text-to-video and omnimodal models from 5.6B to 33B parameters.",
+          "source": "arXiv",
+          "date": "2026-12-03",
+          "url": "https://arxiv.org/abs/2612.05524"
+        }
+      ],
+      "image": "images/section_research-papers_2026-12-06.jpg"
+    },
+    {
+      "title": "Tools & Startups",
+      "items": [
+        {
+          "title": "D20 Bench grades LLMs as Dungeons & Dragons game masters",
+          "summary": "Real 5E adventures are scored in code rather than by an LLM judge — every ruling, difficulty check and game-state change — split into storytelling, combat and rules, with time and cost per player action. Early results put Grok 4.7 and Gemini 4 Neon on top.",
+          "source": "D20 Bench",
+          "date": "2026-12-05",
+          "url": "https://d20bench.com"
+        },
+        {
+          "title": "Kapelle runs a team of coding agents side by side in one terminal",
+          "summary": "Each agent (pi, Claude Code, Copilot, opencode) gets its own git worktree and branch, with a background daemon that keeps sessions and history alive after the terminal closes. MIT licensed, installable via npm on macOS and Linux.",
+          "source": "GitHub",
+          "date": "2026-12-05",
+          "url": "https://github.com/EdwardLiuyc/kapelle"
+        },
+        {
+          "title": "status-pane gives a Claude Code session a live, steerable plan",
+          "summary": "The pane redraws a short Markdown plan the agent maintains, lets you queue requests for the end of the turn, and blocks a turn from ending while the plan is stale or contradictory.",
+          "source": "GitHub",
+          "date": "2026-12-05",
+          "url": "https://github.com/naorlov/status-pane"
+        },
+        {
+          "title": "Ibex brings a C++ query engine and its own DSL to Polars",
+          "summary": "A C++ engine that plugs into Polars and exposes a standalone DSL, aimed at running dataframe workloads without the Python layer.",
+          "source": "Ibex",
+          "date": "2026-12-05",
+          "url": "https://ibexlang.org/polars.html"
+        }
+      ],
+      "image": "images/section_tools-startups_2026-12-06.jpg"
+    },
+    {
+      "title": "Italia AI Spotlight",
+      "items": [
+        {
+          "title": "Genoa's Ars Bionica opens a €13.5M round to industrialise AI-powered bionic limbs",
+          "summary": "Spun out of the IIT-Inail Rehab Technologies lab, the company is raising at a €17.8M pre-money valuation and hunting a lead investor to take its Hannes bionic hand and lower-limb prosthetics from research into certified production.",
+          "source": "Il Sole 24 Ore",
+          "date": "2026-12-06",
+          "url": "https://www.ilsole24ore.com/art/ars-bionica-avviata-ricerca-fondi-135-milioni-euro-AJ2bpbcC"
+        },
+        {
+          "title": "Milan's SmartCityLab opens HUMAN+AI 2027 call for 12 startups",
+          "summary": "The City of Milan's innovation lab, run with PwC Italia, is taking applications to 16 February across four challenges — Climate & Energy, Human City, Mobility & Logistics, Future Living — with AI a transversal requirement in each.",
+          "source": "Tom's Hardware Italia",
+          "date": "2026-12-05",
+          "url": "https://www.tomshw.it/business/milano-cerca-startup-che-usino-lai-per-i-problemi-della-citta-ecco-come-candidarsi"
+        },
+        {
+          "title": "PoliMi: three in four Italian firms use generative AI, but one in four has no AI role on staff",
+          "summary": "The AI4Innovation observatory found only 27% of firms use generative AI in a structured way and just 14% have a formalised AI roadmap in use. It also found 94% say they need new skills while half are not hiring, and that AI usually reports into IT rather than strategy.",
+          "source": "StartupItalia",
+          "date": "2026-12-05",
+          "url": "https://startupitalia.eu/tech/startup-pmi-e-aziende-usano-lai-ma-in-quante-hanno-previsto-figure-dedicate-nellorganico/"
+        },
+        {
+          "title": "Verona's Build Trust closes €1M for computer-vision safety on construction sites",
+          "summary": "The Minerbe startup raised from HabiSmart (CDP Venture Capital's PropTech accelerator managed by Zest), ConTech Partners, OpenT, Spreentech Ventures and Blockchain Italia to scale The Safe Place, which detects hazards and triggers automatic machine interventions.",
+          "source": "La Tech Made in Italy",
+          "date": "2026-12-05",
+          "url": "https://www.latechmadeinitaly.com/build-trust-ai-sicurezza-lavoratori-made-in-italy/"
+        }
+      ],
+      "image": "images/section_italia-ai-spotlight_2026-12-06.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "AI health insurer Antidote Health raises $200M at a $1.2B valuation",
+          "summary": "Series B equity plus credit facilities led by Flint Capital, more than doubling the valuation since this year's Series A. The company pairs insurance plans with in-house virtual primary care.",
+          "source": "Tech Startups",
+          "date": "2026-12-03",
+          "url": "https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/"
+        },
+        {
+          "title": "Mushiny closes a Series C worth several hundred million yuan for sorting robots",
+          "summary": "The Suzhou-based warehouse robotics company took funding led by Yuanfeng Capital, with Suzhou Venture Capital and Suzhou Industrial Investment participating, to build a new R&D centre and smart factory.",
+          "source": "AI Market Watch",
+          "date": "2026-12-04",
+          "url": "https://www.ai-market-watch.com/news/mushiny-raises-hundreds-of-millions-of-yuan-in-series-c-funding-for-warehouse-ro-bvkvkv"
+        },
+        {
+          "title": "Resolvd raises $7M seed for an AI digital workforce in hospital supply chains",
+          "summary": "Flare Capital Partners led the round for the startup, which automates supply-chain workflows across ERPs, contracts and vendor communications in healthcare back offices.",
+          "source": "StartupHub.ai",
+          "date": "2026-12-03",
+          "url": "https://www.startuphub.ai/startups/resolvd"
+        }
+      ],
+      "image": "images/section_money-markets_2026-12-06.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "meta": "TypeScript · 32.1k ★ · +499 today"
+        },
+        {
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "meta": "Python · 24.5k ★ · +81 today"
+        },
+        {
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "meta": "Python · 81.3k ★ · +181 today"
+        },
+        {
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "meta": "Shell · 340.6k ★ · +1125 today"
+        },
+        {
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "meta": "C++ · 91.4k ★ · +307 today"
+        },
+        {
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "meta": "C++ · 52.2k ★ · +804 today"
+        },
+        {
+          "name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "meta": "C++ · 137.7k ★ · +173 today"
+        },
+        {
+          "name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "meta": "TypeScript · 22.0k ★ · +274 today"
+        },
+        {
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "meta": "TypeScript · 18.4k ★ · +964 today"
+        },
+        {
+          "name": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "meta": "Python · 77.5k ★ · +397 today"
+        },
+        {
+          "name": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "meta": "Python · 2.4k ★ · +14 today"
+        },
+        {
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "meta": "TypeScript · 61.1k ★ · +345 today"
+        },
+        {
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "meta": "135.1k ★ · +1600 today"
+        },
+        {
+          "name": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "meta": "TypeScript · 3.3k ★ · +167 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "name": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "meta": "35B MoE, 3B active, native multimodal, 1M context, Apache 2.0 · 63.6k downloads · 5.3k likes"
+        },
+        {
+          "name": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "meta": "1.1T MoE, 55B active, coding and agentic, custom open-weights license · 20.3k downloads · 2.4k likes"
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "meta": "GGUF quants of Qwen4-35B-A3B for local inference · 7.4M downloads · 1.9k likes"
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "meta": "Vision-language model for vector graphic generation, MIT · 24.0k downloads · 2.2k likes"
+        },
+        {
+          "name": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "meta": "26B looped MoE, ~3B active, image-text-to-text, Apache 2.0 · 335.6k downloads · 4.3k likes"
+        },
+        {
+          "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "meta": "27B ternary 2-bit GGUF for on-device agents, tool calling · 1.1M downloads · 1.3k likes"
+        },
+        {
+          "name": "ibm-granite/granite-docling-v2-2b",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+          "meta": "2B document parsing: OCR, layout, tables to DocLang · 10.5k downloads · 569 likes"
+        },
+        {
+          "name": "google/cellgemma-e4b",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "meta": "Gemma 4 fine-tune for single-cell transcriptomics · 12.6k downloads · 597 likes"
+        },
+        {
+          "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "meta": "Diffusers image super-resolution pipeline, MIT · 9.4k downloads · 799 likes"
+        },
+        {
+          "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "meta": "Abliterated GGUF of Qwen4-35B-A3B, imatrix quants · 472.5k downloads · 773 likes"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+          "meta": "1.024M ctx"
+        },
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint 1.1 (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Recursive: Flint Latest (free)",
+          "url": "https://openrouter.ai/~recursive/flint-latest:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Tinsel Alpha",
+          "url": "https://openrouter.ai/stealth/tinsel-alpha",
+          "meta": "1.04858M ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Tinsel Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tinsel-alpha-free"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "SubQ Savant 1.4 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "subq-savant-1.4-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "LeCun: locking up frontier models would concentrate power the way three publishers would own all writing",
+      "source": "ylecun (X)",
+      "url": "https://x.com/ylecun/status/2129226970374234555"
+    },
+    {
+      "title": "Google's Gemini Neon benchmarked for agent swarm topologies — flat versus hierarchical, no numbers yet",
+      "source": "omarsar0 (X)",
+      "url": "https://x.com/omarsar0/status/2129057797212168691"
+    },
+    {
+      "title": "Tencent open-sources Hy-Embodied-Apexio-1.0 with a System 1 / System 2 robot scheduler",
+      "source": "GitHub — Tencent-Hunyuan",
+      "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
+    },
+    {
+      "title": "ABot-World-0.5: scaling interaction data from 150K to 1.2M more than doubles physical reliability",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05986"
+    },
+    {
+      "title": "A frozen VLM that asks for the evidence it needs lands within 0.7 points of oracle views",
+      "source": "Hugging Face papers",
+      "url": "https://huggingface.co/papers/2612.03306"
+    },
+    {
+      "title": "CADAgentBench puts 11 frontier agents through end-to-end mechanical engineering workflows",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06015"
+    },
+    {
+      "title": "VAI-1.3 lifts a Vietnamese sovereign model to 85.47 on VMLU from Nemotron 3 Super",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05507"
+    },
+    {
+      "title": "LaLanD pairs diffusion with RWKV-7 recurrence for linear-cost long-context language modelling",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05460"
+    },
+    {
+      "title": "EviPilot post-trains a VLM in a persistent Python workspace instead of a simulator",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05163"
+    },
+    {
+      "title": "Simon Willison runs the entire Datasette server in a browser tab via Pyodide and WebAssembly",
+      "source": "simonw (X)",
+      "url": "https://x.com/simonw/status/2129039046647415044"
+    },
+    {
+      "title": "A Chinese open model takes the top open-weight ranking slot while running on domestic silicon",
+      "source": "YouTube — Beyond AI News",
+      "url": "https://www.youtube.com/watch?v=cVznqy1DKsk"
+    }
+  ],
+  "spiked": {
+    "already ran": 14,
+    "same story": 2,
+    "low signal": 9,
+    "thin section": 2
+  }
+}
