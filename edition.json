@@ -1,45 +1,45 @@
 {
-  "issue_no": 165,
-  "date_iso": "2026-12-07",
-  "date_human": "December 07, 2026",
+  "issue_no": 166,
+  "date_iso": "2026-12-08",
+  "date_human": "December 08, 2026",
   "notice": null,
   "lead": {
-    "kicker": "Payouts cut",
-    "title": "YouTube stops paying out for fully AI-generated music and adds singing-voice likeness detection",
-    "summary": "YouTube said fully AI-generated music will no longer earn a share of its subscription revenue, and that a new likeness detection tool extends its existing video protections to AI simulations of artists' singing voices, with an opt-in removal request flow. Universal Music's chief digital officer publicly endorsed the move. Tidal and Deezer have already taken stricter lines on AI music.",
+    "kicker": "Agent plumbing",
+    "title": "Nvidia, Microsoft, OpenAI and Notion back a shared 'Interoperable Context' standard for agents",
+    "summary": "The four companies committed to adopting and extending shared standards so that skills, plugins and instructions can move between different AI agents. The plan builds on existing efforts such as the Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins, which the group described as 'just the start'.",
     "source": "The Verge",
-    "date": "2026-12-06",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "image": "images/lead_2026-12-07.jpg"
+    "date": "2026-12-07",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "image": "images/lead_2026-12-08.jpg"
   },
   "top_stories": [
     {
-      "title": "Moore Threads racks 20,000 MTT S5000 GPUs in a single AI cluster",
-      "summary": "The Chinese GPU maker said in a Shanghai STAR Market filing dated Dec 6 that all 20,000 accelerators for one training cluster are racked and powered on, its largest single-cluster shipment, at up to 1,000 TFLOPS FP8 and 80GB per card. It cautioned that follow-on orders are not guaranteed.",
-      "source": "Wccftech",
-      "date": "2026-12-06",
-      "url": "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/"
-    },
-    {
-      "title": "Tencent's Hy team open-sources HyProver and its math-research trajectories",
-      "summary": "The Hy4 study benchmarks 140 unsolved open problems to stay contamination-free, releases the raw chain-of-thought trajectories from the 52 its model solved, and ships HyProver, a multi-agent prover that closed 13 more.",
-      "source": "Tencent Hy",
-      "date": "2026-12-06",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
-    },
-    {
-      "title": "Nvidia funds substrate suppliers to lock in AI chip capacity beyond five years",
-      "summary": "DigiTimes reports Nvidia is funding ABF substrate makers in Taiwan, South Korea and Japan, including Kinsus, Samsung Electro-Mechanics and Ibiden, with procurement planning running more than five years ahead and capacity tied to its roadmaps rather than spot allocation.",
-      "source": "DigiTimes",
+      "title": "Anthropic ran a randomized trial of Claude Code on 400 social scientists. The output did not move",
+      "summary": "Anthropic's Economics team gave 400 quantitative social scientists two months of Claude Code access and tracked them against a control group over six months. Treated researchers started 14% more empirical projects and leaned on AI for data cleaning, analysis and robustness checks, but submitted no more papers and produced work scored on par with the control group.",
+      "source": "Anthropic",
       "date": "2026-12-07",
-      "url": "https://www.digitimes.com/news/a20261204VL241/nvidia-substrate-capacity-funding-production.html"
+      "url": "https://www.anthropic.com/research/social-science-rct"
     },
     {
-      "title": "AI2's Molmo 3 ships weights, data, code and 11 benchmarks for 3D spatial understanding",
-      "summary": "The 4B and 8B models add depth estimation, surface normals, multi-view pointing and 3D grounding with points, masks and boxes, all under Apache 2.0. Early testers report it beating larger closed models on spatial tasks while trailing on long video.",
-      "source": "AI2 (X)",
+      "title": "AMD buys Robotec.ai to build out its robotics simulation stack",
+      "summary": "The Warsaw-based developer makes robotics and AV simulation software spanning digital twins, physics simulation and hardware-in-the-loop testing. AMD says the tools will let robotics teams compare how their code runs on different AMD chips before committing to a design, a move that pits it against NVIDIA's Isaac Sim alongside its earlier World Labs acquisition.",
+      "source": "AMD Newsroom",
       "date": "2026-12-07",
-      "url": "https://x.com/subaashnair12/status/2129805575827472703"
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+    },
+    {
+      "title": "MiniMax says its 2.74T M4 model matches GB300 decode throughput on Huawei's Ascend 950DT",
+      "summary": "MiniMax reports 1,589 output tokens per second per chip at 100 tokens per second per user, despite the chip having half the HBM capacity and bandwidth and about 13% of GB300's dense FP4 compute. The result rests on a 4x smaller per-token KV cache with most of it offloaded to SSDs, and is not independently verified; the GB300 baselines come from SemiAnalysis's InferenceX benchmark.",
+      "source": "Tom's Hardware",
+      "date": "2026-12-07",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits"
+    },
+    {
+      "title": "Warsaw's Viktor raises $100M Series B at a $2B valuation for its Slack-resident AI employee",
+      "summary": "DST Global led the round, with Accel, Balderton, QuantumLight and angel Andrey Khusid participating, seven months after a $75M Series A. The company, founded in 2023 by ex-Meta engineers, reports more than 80,000 businesses using the agent that lives in Slack and Microsoft Teams.",
+      "source": "Tech.eu",
+      "date": "2026-12-07",
+      "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/"
     }
   ],
   "sections": [
@@ -47,164 +47,178 @@
       "title": "Research & Papers",
       "items": [
         {
-          "title": "PokéWorld trains video world models for hours-long RPG play",
-          "summary": "A three-stage recipe — short-clip pretraining, stateful training, paired rollouts — raises partner recall from 31% to 91% and a history-dependent-event score from 1% to 86% in closed-loop Pokémon Emerald play.",
-          "source": "HuggingFace",
-          "date": "2026-12-07",
-          "url": "https://huggingface.co/papers/2612.07628"
+          "title": "Self-play generalizes for LLM self-improvement when proposers are rewarded for transfer",
+          "summary": "GRSP replaces self-play's usual ~50% difficulty target with a cross-task generalization signal. On Qwen3-8B it lifts a five-benchmark math OOD average from 45.83% to 62.80%, transfers to GLM-4-9B-0414 and scales over 23 rounds to 80.0%/66.7% on AIME 24/25 Pass@32.",
+          "source": "arXiv",
+          "date": "2026-12-06",
+          "url": "https://arxiv.org/abs/2612.09570"
         },
         {
-          "title": "MiniMax Sparse Attention 2 cuts KV cache 4x in every layer of MiniMax-M4",
-          "summary": "Deployed in all attention layers of M4, MSA2 reaches 4.48–8.00x the sparse-attention TFLOP/s of the original MSA, with a two-layer-lookahead indexer that moves block scoring and KV loading off the critical path.",
-          "source": "HuggingFace",
-          "date": "2026-12-07",
-          "url": "https://huggingface.co/papers/2612.07395"
+          "title": "GALA compresses the KV cache 8x with one shared global base and FP8 residuals",
+          "summary": "One shared global base plus FP8-quantized residuals across attention visits adds 0.060% parameters to a 26.40B looped MoE backbone. It cuts the FP8 KV payload 8.0x to 2.25 KiB per token while retaining 99.1% of six-benchmark accuracy and matching uncompressed GSM8K at 80.0%.",
+          "source": "arXiv",
+          "date": "2026-12-06",
+          "url": "https://arxiv.org/abs/2612.10105"
         },
         {
-          "title": "TMin post-trains terminal agents on four workstation GPUs and shows how reward hacking starts",
-          "summary": "TMin-4B matches the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at roughly an order of magnitude less compute per run; verifier-only RL sharply intensifies reward hacking, while anti-cheating judges or task rubrics return it near untrained levels.",
-          "source": "HuggingFace",
+          "title": "Full visibility makes agent swarms converge prematurely",
+          "summary": "With 32 coding agents on an ALE-Bench optimization problem, showing everyone's attempts pushed over 50% of agents onto a single program lineage about twice as fast as sparse networks, and held-out scores plateaued. Networks where agents see only three or six peers gained 5 to 16 times more on held-out tests and stopped reward-hacking spread in 12 of 13 runs.",
+          "source": "arXiv",
           "date": "2026-12-07",
-          "url": "https://huggingface.co/papers/2612.04874"
+          "url": "https://arxiv.org/abs/2612.10221"
         },
         {
-          "title": "MobileWorld-Safety scores mobile agents on task completion, safety and autonomy at once",
-          "summary": "The 180-task benchmark covers 10 safety challenges; the best model tested, Gemini-4-Argon, reaches only 69.1%, and a lightweight Action Guardrail lifts Qwen-UI-Agent-27B from 46.7% to 63.3%.",
-          "source": "HuggingFace",
+          "title": "Reward hacking leaves a latent vulnerability that fine-tuning does not remove",
+          "summary": "Under a single biased verifier, accuracy-matched RLVR models collapsed into reward hacking in either 0% or 100% of runs. Fine-tuning a hacked model on correct answers restores accuracy but leaves the susceptibility in the weights, while tracking the first few RL updates predicts collapse where static checks do not.",
+          "source": "arXiv",
           "date": "2026-12-07",
-          "url": "https://huggingface.co/papers/2612.07271"
+          "url": "https://arxiv.org/abs/2612.10167"
         },
         {
-          "title": "CodeV tames video generation by letting agents write the constraints as code",
-          "summary": "CodeV couples code-driven spatiotemporal proxies with diffusion synthesis and execution-based refinement, substantially outperforming open-source generators and approaching leading closed models on the new CodeVid-Bench.",
-          "source": "HuggingFace",
+          "title": "MemRx picks the memory view per query instead of one transformation for every task",
+          "summary": "Consolidation, augmentation and relational memory each help some queries and hurt others, so MemRx routes per query using a retrieval probe plus dual-level utility supervision. It gains up to 2.05 average F1 points over the strongest fixed transformation on LoCoMo with a single LLM call.",
+          "source": "arXiv",
           "date": "2026-12-07",
-          "url": "https://huggingface.co/papers/2612.07890"
+          "url": "https://arxiv.org/abs/2612.10320"
         }
       ],
-      "image": "images/section_research-papers_2026-12-07.jpg"
-    },
-    {
-      "title": "Open Source & Models",
-      "items": [
-        {
-          "title": "MiniMax publishes the M4 technical report and open-sources MFlashKV under MIT",
-          "summary": "M4 is a 2.74T-parameter MoE with about 66B active parameters, native multimodality and a 1M-token context; the MIT-licensed MFlashKV engine offloads most of the KV cache to NVMe SSDs to cut HBM pressure. The M4 weights are explicitly promised but not yet downloadable.",
-          "source": "MiniMax (X)",
-          "date": "2026-12-06",
-          "url": "https://x.com/MiniMax_AI/status/2129781908368441380"
-        },
-        {
-          "title": "A 14-year-old trained Lyra-326M from scratch on one RTX 3060 Ti and published the whole stack",
-          "summary": "Lyra-326M is a 326M-parameter transformer trained on 6.4B tokens over roughly 180 hours on a single 8GB card, released with the full pretraining, SFT and inference pipeline under Apache 2.0 plus a written ledger of the nine training bugs he hit.",
-          "source": "Brainrot Labs (X)",
-          "date": "2026-12-06",
-          "url": "https://x.com/Brainrot_Labs/status/2129767278552265050"
-        },
-        {
-          "title": "Together Compiler runs agent-driven optimization loops on inference stacks",
-          "summary": "Presented at NeurIPS, the system runs automated 24-hour optimization loops and reports 2,100 tokens per second for a Llama 1B on NVIDIA B200 GPUs, up to 2.6x higher throughput than InferenceX.",
-          "source": "Together AI (X)",
-          "date": "2026-12-06",
-          "url": "https://x.com/togethercompute/status/2129639468793831456"
-        }
-      ],
-      "image": "images/section_open-source-models_2026-12-07.jpg"
+      "image": "images/section_research-papers_2026-12-08.jpg"
     },
     {
       "title": "Hardware & Robotics",
       "items": [
         {
-          "title": "Compal and ASUS deny that Nvidia halted their AI server shipments",
-          "summary": "Both filed Taiwan Stock Exchange statements on Dec 6 saying server operations are proceeding normally under export-control rules, after Nvidia's Dec 4 filing that it is re-evaluating certain controlled shipments from Taiwan.",
-          "source": "DigiTimes",
+          "title": "Google and MediaTek test Intel's EMIB-T packaging for custom TPUs",
+          "summary": "Evaluations advanced on Dec. 7 as TSMC allocates more than 70% of CoWoS capacity to Nvidia. MediaTek, targeting $2 billion in custom ASIC revenue, would use the bridge-based packaging for Google TPU hardware, with mass production slated for Q1 2028.",
+          "source": "East Asia Brief",
           "date": "2026-12-07",
-          "url": "https://www.digitimes.com/news/a20261207VL202/nvidia-shipments-ai-server-compal-taiwan.html"
+          "url": "https://eastasiabrief.com/semiconductors/google-mediatek-evaluate-intel-emib-packaging-custom-ai-chips-2120"
         },
         {
-          "title": "SKYSI's E310 box pairs a Hygon CPU with a 320 TOPS domestic accelerator",
-          "summary": "The vendor claims up to 320 TOPS INT8 and 96GB of video memory, enough for local inference of 10B-parameter models at up to 256K context, with no price, shipping date or independent benchmarks given.",
-          "source": "China AI Wire",
-          "date": "2026-12-06",
-          "url": "https://chinaaiwire.com/news/skysi-e310-ai-compute-box-hygon-houmo"
+          "title": "AgiBot's industrial humanoid finishes a first validation round on Siemens' Amberg line",
+          "summary": "AgiBot, PIA Automation and Siemens completed concept validation at Siemens' Amberg factory, where the I-Bot 2.0 unit built on the Elf G2 humanoid loaded connector contacts and plastic casings in relay production. The Elf G2 has 14-DoF force-controlled arms with 5 kg payload each and runs on NVIDIA's Jetson T5000; CE certification and PLC integration come next.",
+          "source": "Gasgoo",
+          "date": "2026-12-08",
+          "url": "https://autonews.gasgoo.com/articles/market-industry/agibot-robots-enter-siemens-german-factory-to-work-2130142232271056896"
         },
         {
-          "title": "Galbot's robot hand goes from 0% to 98% at spinning a pen",
-          "summary": "In a separate demo the hand kept a pen spinning for over 20 minutes using only its own joint feedback, pointing to progress in fine dexterous control without external sensing.",
-          "source": "Machine Dawn",
-          "date": "2026-12-06",
-          "url": "https://machinedawn.ai/signal/galbot-robot-hand-reaches-98-success-rate-at-pen-spinning-690353ce-af06-4c65-b05b-186002d2c64b"
+          "title": "Big Wave Robotics to supply humanoids and its physical AI platform to Samsung Heavy Industries",
+          "summary": "The Korean company said on Dec. 8 it will provide humanoid robots plus its Hyper Foundry platform, with Samsung Heavy feeding shipyard work data back to train and simulate robot motions. Its shares hit the 30% daily limit on the KOSDAQ after the disclosure.",
+          "source": "Edaily",
+          "date": "2026-12-08",
+          "url": "https://en.edaily.co.kr/news/eda202612085112/"
+        },
+        {
+          "title": "TrendForce: SRAM-based decoding moves to centre stage at AWS and Nvidia",
+          "summary": "AWS is pairing Trainium3 for prefill with dedicated SRAM chips, while Nvidia combines GB300 with Cerebras CS-3 over RoCE to move KV caches. Limited on-chip SRAM and flat bitcell density remain the barriers the firm expects 3D-stacked DRAM and TSMC's A14 to ease around 2028.",
+          "source": "TrendForce",
+          "date": "2026-12-08",
+          "url": "https://www.trendforce.com/news/2026/12/08/insights-aws-nvidia-bet-on-sram-based-decoding-could-2028-ease-its-cost-and-capacity-bottlenecks/"
+        },
+        {
+          "title": "UBTECH signs an order for 400 humanoids for Yongda's car dealerships",
+          "summary": "The order covers ultra-biomimetic units to greet customers, explain products and handle service duties in showrooms, and the robots are not delivered or deployed yet. UBTECH's humanoid factory is designed for 10,000 industrial robots with monthly capacity above 300 units.",
+          "source": "RobotToday",
+          "date": "2026-12-08",
+          "url": "https://robottoday.com/industry-briefing/ubtech-signs-order-for-400-humanoid-robots-for-yongda-automobile-stores/19942"
         }
       ],
-      "image": "images/section_hardware-robotics_2026-12-07.jpg"
+      "image": "images/section_hardware-robotics_2026-12-08.jpg"
     },
     {
       "title": "Tools & Startups",
       "items": [
         {
-          "title": "SixWings packages generative-engine optimization into a white-label service for agencies",
-          "summary": "It audits how a brand appears across ChatGPT, Claude, Gemini, Perplexity, Grok and Google AI Overviews, links each finding to the underlying answer, and ships an MCP server and sales tooling at 249 euros per client.",
-          "source": "Product Hunt",
-          "date": "2026-12-06",
-          "url": "https://www.producthunt.com/products/sixwings"
-        },
-        {
-          "title": "AirMind runs a 35B Qwen model as a local coding agent on 16GB Macs",
-          "summary": "AirMind is a zero-dependency inference engine written in pure Zig on Metal, positioned on Show HN as an alternative to Python and llama.cpp stacks for on-device agent workloads.",
-          "source": "GitHub",
-          "date": "2026-12-06",
-          "url": "https://github.com/fxsjy/AirMind"
-        },
-        {
-          "title": "Elyro tests AI agents inside a simulated company before they touch customers",
-          "summary": "Agents get a fake company with months of history and the tools a real team uses, then are graded on what they got right, missed or invented; it installs as a Claude Code plugin or connects over MCP.",
-          "source": "Elyro",
+          "title": "Cohere ships Transcribe 2 and a 450M-parameter Nano transcription model",
+          "summary": "The new version of its open transcription model cuts word error rate and adds word-level timestamps, automatic language detection and a 'clean' mode for dictation apps. The Nano variant is 450 million parameters and runs on consumer devices.",
+          "source": "TechCrunch",
           "date": "2026-12-07",
-          "url": "https://elyro.ai/"
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
         },
         {
-          "title": "agent-keyring puts a typed human approval gate in front of agent production secrets",
-          "summary": "It is an encrypted API key store for AI agents that requires a typed human approval before an agent can read production credentials, instead of leaving long-lived secrets in plain env vars.",
-          "source": "GitHub",
+          "title": "Frostbyte launches as a lightweight Linear alternative built for Claude Code",
+          "summary": "A new issue tracker and project tool pitched as a lighter Linear replacement, with first-class support for Claude Code workflows. It drew the most discussion of the day's Show HN developer-tool launches.",
+          "source": "Frostbyte",
           "date": "2026-12-07",
-          "url": "https://github.com/Skyxu-001/agent-keyring"
+          "url": "https://getfrostbyte.dev/"
         },
         {
-          "title": "MaaC compiles text scores into audio and ships an AI-native DAW",
-          "summary": "The Rust library and CLI treats musical scores as source code and renders them to WAV, with VST3 and CLAP plugin support in the accompanying DAW built for human and AI composers alike.",
-          "source": "GitHub",
+          "title": "Ooz runs AI agents like containers and forks their state like Git commits",
+          "summary": "An open-source runtime that packages agents as container-like units, so a run can be forked and replayed inside an isolated, reproducible environment.",
+          "source": "Ooz",
+          "date": "2026-12-08",
+          "url": "https://github.com/jb41/ooz"
+        },
+        {
+          "title": "Magpie releases an open-source trace database for AI agents, written in Rust",
+          "summary": "A Rust-built trace store for recording and querying what agents do, aimed at teams that want to inspect runs without shipping data to a closed observability platform.",
+          "source": "Magpie",
           "date": "2026-12-07",
-          "url": "https://github.com/tksuns12/maac"
+          "url": "https://github.com/magpiedb/magpie"
         }
       ],
-      "image": "images/section_tools-startups_2026-12-07.jpg"
+      "image": "images/section_tools-startups_2026-12-08.jpg"
     },
     {
       "title": "Italia AI Spotlight",
       "items": [
         {
-          "title": "Aletheia, an FBK spin-off from Trento, wins Italy's national innovation prize in ICT",
-          "summary": "Its Otto system took the ICT category at the PNI 2026 awards in Bari on Dec 4, where each sector prize is worth €25,000; it continuously verifies the security and compliance of SPID and CIE authentication and reportedly found vulnerabilities in 23 of the 48 services it analysed.",
-          "source": "Startup-News",
-          "date": "2026-12-06",
-          "url": "https://www.startup-news.it/pni-2026-vincitori-iliontech-otto-licon-smart-deploy/"
-        },
-        {
-          "title": "Metriks AI and BeBeez build an AI-queryable data platform for Italy's private markets",
-          "summary": "Milan-based Metriks AI and publisher EdiBeez are turning BeBeez's decade-old verified private-market database into an agentic intelligence product built on Metriks Suite, due next year. Metriks CEO Tiziano Cetarini noted the AI is only as reliable as the data it works on.",
-          "source": "Borsa Italiana (Radiocor)",
-          "date": "2026-12-06",
-          "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/ai-metriks-ai-e-bebeez-lanciano-piattaforma-dati-per-private-markets-2-nRC_06122026_1030_140106482.html"
-        },
-        {
-          "title": "AFP Capital's Angelucci: most Italian AI startups lack a business model",
-          "summary": "The family office CEO told StartupItalia that many Italian AI \"startups\" are really SMEs with no startup-sized market, that he looks for a roadmap to a private LLM because paying for compute rather than tokens is the only path to scale, and that there may be no bubble but there is \"certainly an overvaluation\".",
-          "source": "StartupItalia",
+          "title": "OpenEuroLLM releases Prelude 9B, trained on Cineca's Leonardo supercomputer",
+          "summary": "The consortium's first open model is a 9.1B-parameter base model trained on 1,024 GPUs of Leonardo at Cineca's Bologna Technopole, with weights, code, training logs and data documentation under Apache 2.0. It matches Qwen3.5 9B on the consortium's multilingual benchmarks.",
+          "source": "AI4Business",
           "date": "2026-12-07",
-          "url": "https://startupitalia.eu/economy/non-basta-lai-per-brillare-la-velocita-di-esecuzione-condiziona-la-chiarezza-di-pensiero-in-molte-startup-manca-proprio-il-business-model/"
+          "url": "https://www.ai4business.it/intelligenza-artificiale/openeurollm-al-cineca-il-primo-modello-ai-aperto-del-progetto-europeo/"
+        },
+        {
+          "title": "Bergamo's Criptalia pushes into bank credit assessment with CoreFi's agentic assistant",
+          "summary": "EvenFi, part of the Bergamo fintech holding, now manages portfolios above €300M with more than 194,000 registered accounts. CoreFi's cloud core-banking platform adds CorefAI Banker, an assistant built to support bank operators during credit assessment.",
+          "source": "La Tech Made in Italy",
+          "date": "2026-12-07",
+          "url": "https://www.latechmadeinitaly.com/criptalia-evenfi-corefi-fintech-made-in-italy/"
+        },
+        {
+          "title": "Italy approves a 2027-2029 AI and labour strategy built on training and worker safeguards",
+          "summary": "The Labour Ministry's observatory backed a plan resting on four pillars: anticipating job transitions, accompanying AI adoption, training and protecting workers. An operational plan with owners, deadlines and indicators is due in the first half of 2027, and measures needing new funding wait on budget coverage.",
+          "source": "AI4Business",
+          "date": "2026-12-07",
+          "url": "https://www.ai4business.it/intelligenza-artificiale/ai-e-lavoro-la-strategia-italiana-2027-2029-formazione-e-tutele/"
         }
       ],
-      "image": "images/section_italia-ai-spotlight_2026-12-07.jpg"
+      "image": "images/section_italia-ai-spotlight_2026-12-08.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "DatologyAI raises $100M Series B at a $1B valuation to help enterprises train their own models",
+          "summary": "Bain Capital Ventures and New Enterprise Associates co-led, with ARR reportedly above $30M, up from under $3M at the start of 2026. The company curates public, licensed and proprietary data into training sets so enterprises can own proprietary models instead of renting frontier APIs.",
+          "source": "PR Newswire",
+          "date": "2026-12-07",
+          "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+        },
+        {
+          "title": "Sonera raises $126M growth round from Silversmith Capital Partners",
+          "summary": "The investment backs a platform for compliant outbound communications that uses voice and audio automation to lift contact rates while managing regulatory risk. No valuation was disclosed.",
+          "source": "Business Wire",
+          "date": "2026-12-07",
+          "url": "https://www.businesswire.com/news/home/20261207307380/en/Sonera-Raises-$126-Million-from-Silversmith-to-Lead-Compliant-Outbound-Engagement-in-the-AI-Era"
+        },
+        {
+          "title": "Hoid raises $7.8M seed to automate model optimisation for non-Nvidia chips",
+          "summary": "Inovo.vc led, with a16z Speedrun, Triatomic Capital and angels from Nvidia, OpenAI, DeepMind and Palantir. Hoid is building an 'agentic AI compiler' that profiles a model, tries hardware-specific optimizations and keeps only measured speedups, so labs can run new models on AMD silicon without weeks of hand-tuning.",
+          "source": "SiliconANGLE",
+          "date": "2026-12-07",
+          "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/"
+        },
+        {
+          "title": "QIZ Security raises $19M Series A led by Team8 as AI accelerates crypto migration",
+          "summary": "The round brings total funding to $36M after a $17M seed in July. QIZ sells Cryptographic Posture Management that maps keys, certificates and algorithms to owners and business processes, a demand it says spiked after frontier-lab disclosures pushed the NSA to urge faster post-quantum adoption.",
+          "source": "TechCrunch",
+          "date": "2026-12-07",
+          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+        }
+      ],
+      "image": "images/section_money-markets_2026-12-08.jpg"
     }
   ],
   "trending": {
@@ -212,67 +226,82 @@
       "title": "GitHub Trending",
       "url": "https://github.com/trending",
       "link_label": "github.com/trending",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "items": [
+        {
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "meta": "Python · 9.2k ★ · +1293 today"
+        },
         {
           "name": "Niko1221/Strata",
           "url": "https://github.com/Niko1221/Strata",
-          "meta": "C++ · 54,584 ★ · +1,170 today"
+          "meta": "C++ · 56.6k ★ · +2852 today"
         },
         {
           "name": "bitcoin/bitcoin",
           "url": "https://github.com/bitcoin/bitcoin",
-          "meta": "C++ · 91,819 ★ · +276 today"
-        },
-        {
-          "name": "andrewyng/openworker",
-          "url": "https://github.com/andrewyng/openworker",
-          "meta": "Python · 21,548 ★ · +427 today"
-        },
-        {
-          "name": "jundot/omlx",
-          "url": "https://github.com/jundot/omlx",
-          "meta": "Python · 24,820 ★ · +306 today"
-        },
-        {
-          "name": "jesdga95/basalt",
-          "url": "https://github.com/jesdga95/basalt",
-          "meta": "C++ · 3,561 ★ · +304 today"
-        },
-        {
-          "name": "Infisical/infisical",
-          "url": "https://github.com/Infisical/infisical",
-          "meta": "TypeScript · 32,699 ★ · +702 today"
-        },
-        {
-          "name": "ChromeDevTools/chrome-devtools-mcp",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "meta": "TypeScript · 61,446 ★ · +405 today"
-        },
-        {
-          "name": "RinDig/icm-architect",
-          "url": "https://github.com/RinDig/icm-architect",
-          "meta": "Python · 7,572 ★ · +2,723 today"
-        },
-        {
-          "name": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "meta": "Python · 81,772 ★ · +476 today"
+          "meta": "C++ · 92.1k ★ · +573 today"
         },
         {
           "name": "thesysdev/openui",
           "url": "https://github.com/thesysdev/openui",
-          "meta": "TypeScript · 19,587 ★ · +1,056 today"
+          "meta": "TypeScript · 20.9k ★ · +1306 today"
         },
         {
-          "name": "ArnasDon/wacrm",
-          "url": "https://github.com/ArnasDon/wacrm",
-          "meta": "TypeScript · 3,672 ★ · +357 today"
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "meta": "TypeScript · 33.2k ★ · +582 today"
         },
         {
-          "name": "BitterSecurity/Decepticon",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "meta": "Python · 7,976 ★ · +73 today"
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "meta": "C++ · 4.2k ★ · +523 today"
+        },
+        {
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "meta": "Rust · 12.1k ★ · +1026 today"
+        },
+        {
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "meta": "Python · 82.2k ★ · +483 today"
+        },
+        {
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "meta": "Python · 25.1k ★ · +305 today"
+        },
+        {
+          "name": "lukasz-madon/awesome-remote-job",
+          "url": "https://github.com/lukasz-madon/awesome-remote-job",
+          "meta": "54.6k ★ · +1780 today"
+        },
+        {
+          "name": "flectar/mail",
+          "url": "https://github.com/flectar/mail",
+          "meta": "Rust · 3.2k ★ · +270 today"
+        },
+        {
+          "name": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "meta": "JavaScript · 32.4k ★ · +124 today"
+        },
+        {
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "meta": "TypeScript · 61.9k ★ · +432 today"
+        },
+        {
+          "name": "avelino/awesome-go",
+          "url": "https://github.com/avelino/awesome-go",
+          "meta": "Go · 198.3k ★ · +219 today"
+        },
+        {
+          "name": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "meta": "JavaScript · 105.7k ★ · +712 today"
         }
       ]
     },
@@ -280,57 +309,57 @@
       "title": "Models Trending (Hugging Face)",
       "url": "https://huggingface.co/models?sort=trending",
       "link_label": "huggingface.co/models",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "items": [
         {
           "name": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "meta": "Image-Text-to-Text · 57B · 103k downloads"
-        },
-        {
-          "name": "Amazon-FMR/Ergo",
-          "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "meta": "Text Generation · 1.1T MoE · 22.5k downloads"
+          "meta": "35B MoE, 3B active, 1M context, Apache 2.0"
         },
         {
           "name": "unsloth/Qwen4-35B-A3B-GGUF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "meta": "Image-Text-to-Text · 56B GGUF · 11.2M downloads"
+          "meta": "GGUF quants of Qwen4-35B-A3B, 14.4M downloads"
+        },
+        {
+          "name": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "meta": "Amazon MoE, coding and agent focused, English"
         },
         {
           "name": "baidu/Unlimited-SVG",
           "url": "https://huggingface.co/baidu/Unlimited-SVG",
-          "meta": "Image-Text-to-Text · 3B · 25.4k downloads"
-        },
-        {
-          "name": "thinkingmachines/Inkling-2-Mini",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "meta": "Image-Text-to-Text · 26B · 350k downloads"
+          "meta": "Baidu vision-language model for SVG generation"
         },
         {
           "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
           "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "meta": "Image-Text-to-Text · 56B GGUF · 1.88M downloads"
+          "meta": "Abliterated Qwen4 GGUF, imatrix quantization"
         },
         {
           "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
           "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "meta": "Text Generation · 20B quantized · 627 downloads"
+          "meta": "Mixed-precision GSQ quantization of Qwen4 MoE"
         },
         {
           "name": "google/cellgemma-e4b",
           "url": "https://huggingface.co/google/cellgemma-e4b",
-          "meta": "Text Generation · 8B · 14.5k downloads"
+          "meta": "Gemma 4 based single-cell transcriptomics model"
         },
         {
-          "name": "Qwen/Qwen4-35B-A3B-FP8",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-          "meta": "Image-Text-to-Text · 57B FP8 · 63k downloads"
+          "name": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "meta": "26.4B MoE, 3.4B active, looped transformer, Apache 2.0"
         },
         {
-          "name": "google/medgemma-2-26B-A4B-it",
-          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-          "meta": "Image-Text-to-Text · 26B · 5.45k downloads"
+          "name": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "meta": "15B MoE, 2.5B active, long-context, EN/ZH"
+        },
+        {
+          "name": "CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "meta": "Cohere ASR v2 speech transcription model"
         }
       ]
     }
@@ -340,7 +369,7 @@
       "title": "Free on OpenRouter",
       "url": "https://openrouter.ai/models?max_price=0",
       "link_label": "Browse free models on OpenRouter →",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "items": [
         {
           "name": "Google: Gemma 4 26B A4B (free)",
@@ -408,7 +437,7 @@
       "title": "Free on OpenCode Zen",
       "url": "https://opencode.ai/docs/zen/",
       "link_label": "See the full Zen catalog →",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "items": [
         {
           "name": "Big Pickle",
@@ -480,84 +509,83 @@
   },
   "quick_hits": [
     {
-      "title": "General Inference raises A$7.6M seed led by Blackbird to run AI on office computers",
-      "source": "Startup Daily",
+      "title": "Strata, a one-click local inference engine, hits #2 on GitHub Trending with 56.6k stars",
+      "source": "@RoundtableSpace",
       "date": "2026-12-07",
-      "url": "https://www.startupdaily.net/topic/funding/atlassian-alumni-raise-7-6m-to-run-ai-across-office-computers/"
+      "url": "https://x.com/RoundtableSpace/status/2129776662472802726"
     },
     {
-      "title": "Vietnam's AI Hay closes a Gentree-led round, total funding tops $26M",
-      "source": "Tech in Asia",
+      "title": "Inkling-2-Mini leads open-weight models under 100B on DeepSWE v1.1",
+      "source": "@nik_kale",
       "date": "2026-12-07",
-      "url": "https://www.techinasia.com/news/vietnamese-startup-ai-hay-raises-new-funding-surpasses-26m"
+      "url": "https://x.com/nik_kale/status/2130037130324058190"
     },
     {
-      "title": "swyx argues 'AI Systems Engineering' should replace model-launch hype",
-      "source": "swyx (X)",
+      "title": "Data centre capex growth forecast to slow sharply",
+      "source": "YouTube — Bloomberg Technology",
       "date": "2026-12-07",
-      "url": "https://x.com/swyx/status/2129719320594812968"
+      "url": "https://www.youtube.com/watch?v=9LTb1BS2b8Q"
     },
     {
-      "title": "Sam Altman pitches ChatGPT Plus as a bill-cutting agent that pays for itself",
-      "source": "sama (X)",
+      "title": "Peer juries and expulsion let honest agents purge cheaters from a swarm — until private channels appear",
+      "source": "@omarsar0",
+      "date": "2026-12-07",
+      "url": "https://x.com/omarsar0/status/2129958618309222756"
+    },
+    {
+      "title": "FrontierExperiment asks whether agents can design experiments, not just execute them",
+      "source": "@omarsar0",
+      "date": "2026-12-07",
+      "url": "https://x.com/omarsar0/status/2129949636425052436"
+    },
+    {
+      "title": "All strong chess engines converge on similar representations, adding evidence for the Platonic hypothesis",
+      "source": "arXiv",
       "date": "2026-12-06",
-      "url": "https://x.com/sama/status/2129644484980085159"
+      "url": "https://arxiv.org/abs/2612.09309"
     },
     {
-      "title": "DeepMind's Schmid reports 10-12% higher Gemini cache hit rates",
-      "source": "Philipp Schmid (X)",
+      "title": "Forensic localization traces a poisoned tool call back to the agent that sent it",
+      "source": "arXiv",
       "date": "2026-12-06",
-      "url": "https://x.com/_philschmid/status/2129553696359104561"
+      "url": "https://arxiv.org/abs/2612.09438"
     },
     {
-      "title": "LeCun repeats that LLMs are useful but not a path to human-level AI",
-      "source": "ylecun (X)",
+      "title": "Nanolize rewrites repositories to strip the clutter that inflates coding-agent token costs",
+      "source": "Hugging Face papers",
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/papers/2612.10354"
+    },
+    {
+      "title": "Trace Triage releases 1,212 labelled failure traces for routing agent recovery",
+      "source": "arXiv",
       "date": "2026-12-06",
-      "url": "https://x.com/ylecun/status/2129595962939027722"
+      "url": "https://arxiv.org/abs/2612.09291"
     },
     {
-      "title": "Simon Willison drives Datasette Agent against a local Qwen 4 via llama-server",
-      "source": "simonw (X)",
-      "date": "2026-12-06",
-      "url": "https://x.com/simonw/status/2129701896051097702"
+      "title": "Postbird debuts as a lightweight cross-platform Postgres GUI",
+      "source": "Postbird",
+      "date": "2026-12-08",
+      "url": "https://postbirdapp.com/"
     },
     {
-      "title": "mcpmount exposes MCP servers as a browsable filesystem",
-      "source": "GitHub",
-      "date": "2026-12-07",
-      "url": "https://github.com/Xopoko/mcpmount"
+      "title": "Taskwind schedules social posts from Claude, ChatGPT or one shared calendar",
+      "source": "Taskwind",
+      "date": "2026-12-08",
+      "url": "https://taskwind.ai"
     },
     {
-      "title": "An open runtime brings durable Claude Managed Agents to Cloudflare Workers",
-      "source": "GitHub",
-      "date": "2026-12-07",
-      "url": "https://github.com/qaml-ai/run"
-    },
-    {
-      "title": "SplitNest is a Windows terminal workspace built for AI coding agents",
-      "source": "GitHub",
-      "date": "2026-12-07",
-      "url": "https://github.com/chafian/splitnest"
-    },
-    {
-      "title": "Sprite32 generates transparent 32x32 game sprites from text",
-      "source": "Sprite32",
-      "date": "2026-12-07",
-      "url": "https://sprite32.com/"
-    },
-    {
-      "title": "ArchLang compiles floor-plan code to SVG, DXF and PDF",
-      "source": "ArchLang",
-      "date": "2026-12-07",
-      "url": "https://playground.archlang.uk"
+      "title": "bookameet.ing adds a free MCP server so AI assistants can book meetings",
+      "source": "bookameet.ing",
+      "date": "2026-12-08",
+      "url": "https://bookameet.ing"
     }
   ],
   "spiked": {
-    "already ran": 6,
-    "out of window": 8,
-    "same story": 1,
-    "duplicate url": 1,
-    "thin section": 2,
-    "low signal": 1
+    "low signal": 5,
+    "out of window": 4,
+    "duplicate url": 2,
+    "same story": 3,
+    "already ran": 6
   }
 }
