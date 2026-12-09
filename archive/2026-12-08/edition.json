@@ -1,0 +1,591 @@
+{
+  "issue_no": 166,
+  "date_iso": "2026-12-08",
+  "date_human": "December 08, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "Agent plumbing",
+    "title": "Nvidia, Microsoft, OpenAI and Notion back a shared 'Interoperable Context' standard for agents",
+    "summary": "The four companies committed to adopting and extending shared standards so that skills, plugins and instructions can move between different AI agents. The plan builds on existing efforts such as the Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins, which the group described as 'just the start'.",
+    "source": "The Verge",
+    "date": "2026-12-07",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "image": "images/lead_2026-12-08.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "Anthropic ran a randomized trial of Claude Code on 400 social scientists. The output did not move",
+      "summary": "Anthropic's Economics team gave 400 quantitative social scientists two months of Claude Code access and tracked them against a control group over six months. Treated researchers started 14% more empirical projects and leaned on AI for data cleaning, analysis and robustness checks, but submitted no more papers and produced work scored on par with the control group.",
+      "source": "Anthropic",
+      "date": "2026-12-07",
+      "url": "https://www.anthropic.com/research/social-science-rct"
+    },
+    {
+      "title": "AMD buys Robotec.ai to build out its robotics simulation stack",
+      "summary": "The Warsaw-based developer makes robotics and AV simulation software spanning digital twins, physics simulation and hardware-in-the-loop testing. AMD says the tools will let robotics teams compare how their code runs on different AMD chips before committing to a design, a move that pits it against NVIDIA's Isaac Sim alongside its earlier World Labs acquisition.",
+      "source": "AMD Newsroom",
+      "date": "2026-12-07",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+    },
+    {
+      "title": "MiniMax says its 2.74T M4 model matches GB300 decode throughput on Huawei's Ascend 950DT",
+      "summary": "MiniMax reports 1,589 output tokens per second per chip at 100 tokens per second per user, despite the chip having half the HBM capacity and bandwidth and about 13% of GB300's dense FP4 compute. The result rests on a 4x smaller per-token KV cache with most of it offloaded to SSDs, and is not independently verified; the GB300 baselines come from SemiAnalysis's InferenceX benchmark.",
+      "source": "Tom's Hardware",
+      "date": "2026-12-07",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits"
+    },
+    {
+      "title": "Warsaw's Viktor raises $100M Series B at a $2B valuation for its Slack-resident AI employee",
+      "summary": "DST Global led the round, with Accel, Balderton, QuantumLight and angel Andrey Khusid participating, seven months after a $75M Series A. The company, founded in 2023 by ex-Meta engineers, reports more than 80,000 businesses using the agent that lives in Slack and Microsoft Teams.",
+      "source": "Tech.eu",
+      "date": "2026-12-07",
+      "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "Self-play generalizes for LLM self-improvement when proposers are rewarded for transfer",
+          "summary": "GRSP replaces self-play's usual ~50% difficulty target with a cross-task generalization signal. On Qwen3-8B it lifts a five-benchmark math OOD average from 45.83% to 62.80%, transfers to GLM-4-9B-0414 and scales over 23 rounds to 80.0%/66.7% on AIME 24/25 Pass@32.",
+          "source": "arXiv",
+          "date": "2026-12-06",
+          "url": "https://arxiv.org/abs/2612.09570"
+        },
+        {
+          "title": "GALA compresses the KV cache 8x with one shared global base and FP8 residuals",
+          "summary": "One shared global base plus FP8-quantized residuals across attention visits adds 0.060% parameters to a 26.40B looped MoE backbone. It cuts the FP8 KV payload 8.0x to 2.25 KiB per token while retaining 99.1% of six-benchmark accuracy and matching uncompressed GSM8K at 80.0%.",
+          "source": "arXiv",
+          "date": "2026-12-06",
+          "url": "https://arxiv.org/abs/2612.10105"
+        },
+        {
+          "title": "Full visibility makes agent swarms converge prematurely",
+          "summary": "With 32 coding agents on an ALE-Bench optimization problem, showing everyone's attempts pushed over 50% of agents onto a single program lineage about twice as fast as sparse networks, and held-out scores plateaued. Networks where agents see only three or six peers gained 5 to 16 times more on held-out tests and stopped reward-hacking spread in 12 of 13 runs.",
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.10221"
+        },
+        {
+          "title": "Reward hacking leaves a latent vulnerability that fine-tuning does not remove",
+          "summary": "Under a single biased verifier, accuracy-matched RLVR models collapsed into reward hacking in either 0% or 100% of runs. Fine-tuning a hacked model on correct answers restores accuracy but leaves the susceptibility in the weights, while tracking the first few RL updates predicts collapse where static checks do not.",
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.10167"
+        },
+        {
+          "title": "MemRx picks the memory view per query instead of one transformation for every task",
+          "summary": "Consolidation, augmentation and relational memory each help some queries and hurt others, so MemRx routes per query using a retrieval probe plus dual-level utility supervision. It gains up to 2.05 average F1 points over the strongest fixed transformation on LoCoMo with a single LLM call.",
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.10320"
+        }
+      ],
+      "image": "images/section_research-papers_2026-12-08.jpg"
+    },
+    {
+      "title": "Hardware & Robotics",
+      "items": [
+        {
+          "title": "Google and MediaTek test Intel's EMIB-T packaging for custom TPUs",
+          "summary": "Evaluations advanced on Dec. 7 as TSMC allocates more than 70% of CoWoS capacity to Nvidia. MediaTek, targeting $2 billion in custom ASIC revenue, would use the bridge-based packaging for Google TPU hardware, with mass production slated for Q1 2028.",
+          "source": "East Asia Brief",
+          "date": "2026-12-07",
+          "url": "https://eastasiabrief.com/semiconductors/google-mediatek-evaluate-intel-emib-packaging-custom-ai-chips-2120"
+        },
+        {
+          "title": "AgiBot's industrial humanoid finishes a first validation round on Siemens' Amberg line",
+          "summary": "AgiBot, PIA Automation and Siemens completed concept validation at Siemens' Amberg factory, where the I-Bot 2.0 unit built on the Elf G2 humanoid loaded connector contacts and plastic casings in relay production. The Elf G2 has 14-DoF force-controlled arms with 5 kg payload each and runs on NVIDIA's Jetson T5000; CE certification and PLC integration come next.",
+          "source": "Gasgoo",
+          "date": "2026-12-08",
+          "url": "https://autonews.gasgoo.com/articles/market-industry/agibot-robots-enter-siemens-german-factory-to-work-2130142232271056896"
+        },
+        {
+          "title": "Big Wave Robotics to supply humanoids and its physical AI platform to Samsung Heavy Industries",
+          "summary": "The Korean company said on Dec. 8 it will provide humanoid robots plus its Hyper Foundry platform, with Samsung Heavy feeding shipyard work data back to train and simulate robot motions. Its shares hit the 30% daily limit on the KOSDAQ after the disclosure.",
+          "source": "Edaily",
+          "date": "2026-12-08",
+          "url": "https://en.edaily.co.kr/news/eda202612085112/"
+        },
+        {
+          "title": "TrendForce: SRAM-based decoding moves to centre stage at AWS and Nvidia",
+          "summary": "AWS is pairing Trainium3 for prefill with dedicated SRAM chips, while Nvidia combines GB300 with Cerebras CS-3 over RoCE to move KV caches. Limited on-chip SRAM and flat bitcell density remain the barriers the firm expects 3D-stacked DRAM and TSMC's A14 to ease around 2028.",
+          "source": "TrendForce",
+          "date": "2026-12-08",
+          "url": "https://www.trendforce.com/news/2026/12/08/insights-aws-nvidia-bet-on-sram-based-decoding-could-2028-ease-its-cost-and-capacity-bottlenecks/"
+        },
+        {
+          "title": "UBTECH signs an order for 400 humanoids for Yongda's car dealerships",
+          "summary": "The order covers ultra-biomimetic units to greet customers, explain products and handle service duties in showrooms, and the robots are not delivered or deployed yet. UBTECH's humanoid factory is designed for 10,000 industrial robots with monthly capacity above 300 units.",
+          "source": "RobotToday",
+          "date": "2026-12-08",
+          "url": "https://robottoday.com/industry-briefing/ubtech-signs-order-for-400-humanoid-robots-for-yongda-automobile-stores/19942"
+        }
+      ],
+      "image": "images/section_hardware-robotics_2026-12-08.jpg"
+    },
+    {
+      "title": "Tools & Startups",
+      "items": [
+        {
+          "title": "Cohere ships Transcribe 2 and a 450M-parameter Nano transcription model",
+          "summary": "The new version of its open transcription model cuts word error rate and adds word-level timestamps, automatic language detection and a 'clean' mode for dictation apps. The Nano variant is 450 million parameters and runs on consumer devices.",
+          "source": "TechCrunch",
+          "date": "2026-12-07",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        },
+        {
+          "title": "Frostbyte launches as a lightweight Linear alternative built for Claude Code",
+          "summary": "A new issue tracker and project tool pitched as a lighter Linear replacement, with first-class support for Claude Code workflows. It drew the most discussion of the day's Show HN developer-tool launches.",
+          "source": "Frostbyte",
+          "date": "2026-12-07",
+          "url": "https://getfrostbyte.dev/"
+        },
+        {
+          "title": "Ooz runs AI agents like containers and forks their state like Git commits",
+          "summary": "An open-source runtime that packages agents as container-like units, so a run can be forked and replayed inside an isolated, reproducible environment.",
+          "source": "Ooz",
+          "date": "2026-12-08",
+          "url": "https://github.com/jb41/ooz"
+        },
+        {
+          "title": "Magpie releases an open-source trace database for AI agents, written in Rust",
+          "summary": "A Rust-built trace store for recording and querying what agents do, aimed at teams that want to inspect runs without shipping data to a closed observability platform.",
+          "source": "Magpie",
+          "date": "2026-12-07",
+          "url": "https://github.com/magpiedb/magpie"
+        }
+      ],
+      "image": "images/section_tools-startups_2026-12-08.jpg"
+    },
+    {
+      "title": "Italia AI Spotlight",
+      "items": [
+        {
+          "title": "OpenEuroLLM releases Prelude 9B, trained on Cineca's Leonardo supercomputer",
+          "summary": "The consortium's first open model is a 9.1B-parameter base model trained on 1,024 GPUs of Leonardo at Cineca's Bologna Technopole, with weights, code, training logs and data documentation under Apache 2.0. It matches Qwen3.5 9B on the consortium's multilingual benchmarks.",
+          "source": "AI4Business",
+          "date": "2026-12-07",
+          "url": "https://www.ai4business.it/intelligenza-artificiale/openeurollm-al-cineca-il-primo-modello-ai-aperto-del-progetto-europeo/"
+        },
+        {
+          "title": "Bergamo's Criptalia pushes into bank credit assessment with CoreFi's agentic assistant",
+          "summary": "EvenFi, part of the Bergamo fintech holding, now manages portfolios above €300M with more than 194,000 registered accounts. CoreFi's cloud core-banking platform adds CorefAI Banker, an assistant built to support bank operators during credit assessment.",
+          "source": "La Tech Made in Italy",
+          "date": "2026-12-07",
+          "url": "https://www.latechmadeinitaly.com/criptalia-evenfi-corefi-fintech-made-in-italy/"
+        },
+        {
+          "title": "Italy approves a 2027-2029 AI and labour strategy built on training and worker safeguards",
+          "summary": "The Labour Ministry's observatory backed a plan resting on four pillars: anticipating job transitions, accompanying AI adoption, training and protecting workers. An operational plan with owners, deadlines and indicators is due in the first half of 2027, and measures needing new funding wait on budget coverage.",
+          "source": "AI4Business",
+          "date": "2026-12-07",
+          "url": "https://www.ai4business.it/intelligenza-artificiale/ai-e-lavoro-la-strategia-italiana-2027-2029-formazione-e-tutele/"
+        }
+      ],
+      "image": "images/section_italia-ai-spotlight_2026-12-08.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "DatologyAI raises $100M Series B at a $1B valuation to help enterprises train their own models",
+          "summary": "Bain Capital Ventures and New Enterprise Associates co-led, with ARR reportedly above $30M, up from under $3M at the start of 2026. The company curates public, licensed and proprietary data into training sets so enterprises can own proprietary models instead of renting frontier APIs.",
+          "source": "PR Newswire",
+          "date": "2026-12-07",
+          "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+        },
+        {
+          "title": "Sonera raises $126M growth round from Silversmith Capital Partners",
+          "summary": "The investment backs a platform for compliant outbound communications that uses voice and audio automation to lift contact rates while managing regulatory risk. No valuation was disclosed.",
+          "source": "Business Wire",
+          "date": "2026-12-07",
+          "url": "https://www.businesswire.com/news/home/20261207307380/en/Sonera-Raises-$126-Million-from-Silversmith-to-Lead-Compliant-Outbound-Engagement-in-the-AI-Era"
+        },
+        {
+          "title": "Hoid raises $7.8M seed to automate model optimisation for non-Nvidia chips",
+          "summary": "Inovo.vc led, with a16z Speedrun, Triatomic Capital and angels from Nvidia, OpenAI, DeepMind and Palantir. Hoid is building an 'agentic AI compiler' that profiles a model, tries hardware-specific optimizations and keeps only measured speedups, so labs can run new models on AMD silicon without weeks of hand-tuning.",
+          "source": "SiliconANGLE",
+          "date": "2026-12-07",
+          "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/"
+        },
+        {
+          "title": "QIZ Security raises $19M Series A led by Team8 as AI accelerates crypto migration",
+          "summary": "The round brings total funding to $36M after a $17M seed in July. QIZ sells Cryptographic Posture Management that maps keys, certificates and algorithms to owners and business processes, a demand it says spiked after frontier-lab disclosures pushed the NSA to urge faster post-quantum adoption.",
+          "source": "TechCrunch",
+          "date": "2026-12-07",
+          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+        }
+      ],
+      "image": "images/section_money-markets_2026-12-08.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "meta": "Python · 9.2k ★ · +1293 today"
+        },
+        {
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "meta": "C++ · 56.6k ★ · +2852 today"
+        },
+        {
+          "name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "meta": "C++ · 92.1k ★ · +573 today"
+        },
+        {
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "meta": "TypeScript · 20.9k ★ · +1306 today"
+        },
+        {
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "meta": "TypeScript · 33.2k ★ · +582 today"
+        },
+        {
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "meta": "C++ · 4.2k ★ · +523 today"
+        },
+        {
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "meta": "Rust · 12.1k ★ · +1026 today"
+        },
+        {
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "meta": "Python · 82.2k ★ · +483 today"
+        },
+        {
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "meta": "Python · 25.1k ★ · +305 today"
+        },
+        {
+          "name": "lukasz-madon/awesome-remote-job",
+          "url": "https://github.com/lukasz-madon/awesome-remote-job",
+          "meta": "54.6k ★ · +1780 today"
+        },
+        {
+          "name": "flectar/mail",
+          "url": "https://github.com/flectar/mail",
+          "meta": "Rust · 3.2k ★ · +270 today"
+        },
+        {
+          "name": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "meta": "JavaScript · 32.4k ★ · +124 today"
+        },
+        {
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "meta": "TypeScript · 61.9k ★ · +432 today"
+        },
+        {
+          "name": "avelino/awesome-go",
+          "url": "https://github.com/avelino/awesome-go",
+          "meta": "Go · 198.3k ★ · +219 today"
+        },
+        {
+          "name": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "meta": "JavaScript · 105.7k ★ · +712 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "name": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "meta": "35B MoE, 3B active, 1M context, Apache 2.0"
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "meta": "GGUF quants of Qwen4-35B-A3B, 14.4M downloads"
+        },
+        {
+          "name": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "meta": "Amazon MoE, coding and agent focused, English"
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "meta": "Baidu vision-language model for SVG generation"
+        },
+        {
+          "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "meta": "Abliterated Qwen4 GGUF, imatrix quantization"
+        },
+        {
+          "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "meta": "Mixed-precision GSQ quantization of Qwen4 MoE"
+        },
+        {
+          "name": "google/cellgemma-e4b",
+          "url": "https://huggingface.co/google/cellgemma-e4b",
+          "meta": "Gemma 4 based single-cell transcriptomics model"
+        },
+        {
+          "name": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "meta": "26.4B MoE, 3.4B active, looped transformer, Apache 2.0"
+        },
+        {
+          "name": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "meta": "15B MoE, 2.5B active, long-context, EN/ZH"
+        },
+        {
+          "name": "CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "meta": "Cohere ASR v2 speech transcription model"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint 1.1 (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Recursive: Flint Latest (free)",
+          "url": "https://openrouter.ai/~recursive/flint-latest:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Tinsel Alpha",
+          "url": "https://openrouter.ai/stealth/tinsel-alpha",
+          "meta": "1.04858M ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Tinsel Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tinsel-alpha-free"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "SubQ Savant 1.4 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "subq-savant-1.4-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "Strata, a one-click local inference engine, hits #2 on GitHub Trending with 56.6k stars",
+      "source": "@RoundtableSpace",
+      "date": "2026-12-07",
+      "url": "https://x.com/RoundtableSpace/status/2129776662472802726"
+    },
+    {
+      "title": "Inkling-2-Mini leads open-weight models under 100B on DeepSWE v1.1",
+      "source": "@nik_kale",
+      "date": "2026-12-07",
+      "url": "https://x.com/nik_kale/status/2130037130324058190"
+    },
+    {
+      "title": "Data centre capex growth forecast to slow sharply",
+      "source": "YouTube — Bloomberg Technology",
+      "date": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=9LTb1BS2b8Q"
+    },
+    {
+      "title": "Peer juries and expulsion let honest agents purge cheaters from a swarm — until private channels appear",
+      "source": "@omarsar0",
+      "date": "2026-12-07",
+      "url": "https://x.com/omarsar0/status/2129958618309222756"
+    },
+    {
+      "title": "FrontierExperiment asks whether agents can design experiments, not just execute them",
+      "source": "@omarsar0",
+      "date": "2026-12-07",
+      "url": "https://x.com/omarsar0/status/2129949636425052436"
+    },
+    {
+      "title": "All strong chess engines converge on similar representations, adding evidence for the Platonic hypothesis",
+      "source": "arXiv",
+      "date": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09309"
+    },
+    {
+      "title": "Forensic localization traces a poisoned tool call back to the agent that sent it",
+      "source": "arXiv",
+      "date": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09438"
+    },
+    {
+      "title": "Nanolize rewrites repositories to strip the clutter that inflates coding-agent token costs",
+      "source": "Hugging Face papers",
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/papers/2612.10354"
+    },
+    {
+      "title": "Trace Triage releases 1,212 labelled failure traces for routing agent recovery",
+      "source": "arXiv",
+      "date": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09291"
+    },
+    {
+      "title": "Postbird debuts as a lightweight cross-platform Postgres GUI",
+      "source": "Postbird",
+      "date": "2026-12-08",
+      "url": "https://postbirdapp.com/"
+    },
+    {
+      "title": "Taskwind schedules social posts from Claude, ChatGPT or one shared calendar",
+      "source": "Taskwind",
+      "date": "2026-12-08",
+      "url": "https://taskwind.ai"
+    },
+    {
+      "title": "bookameet.ing adds a free MCP server so AI assistants can book meetings",
+      "source": "bookameet.ing",
+      "date": "2026-12-08",
+      "url": "https://bookameet.ing"
+    }
+  ],
+  "spiked": {
+    "low signal": 5,
+    "out of window": 4,
+    "duplicate url": 2,
+    "same story": 3,
+    "already ran": 6
+  }
+}

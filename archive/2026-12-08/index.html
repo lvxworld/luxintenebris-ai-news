@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LVX IN TENEBRIS — AI dispatches · December 08, 2026</title>
+  <meta name="description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.">
+  <!-- Link previews (Telegram, X, Slack, iMessage).
+       Telegram caches previews per URL, so the daily notification links carry
+       ?ed=<issue>; these tags make the card explicit instead of relying on the
+       <title> fallback. og:image points at today's lead illustration, so a day
+       with no images simply yields a card with no picture. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LVX IN TENEBRIS">
+  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · December 08, 2026 — No. 166">
+  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 166, 88 stories.">
+  <meta property="og:url" content="https://luxintenebris.news/">
+  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-12-08.jpg">
+  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the December 08, 2026 edition">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · December 08, 2026 — No. 166">
+  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 166, 88 stories.">
+  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-12-08.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Lux in Tenebris — AI dispatches" href="/rss.xml">
+  <link rel="canonical" href="https://luxintenebris.news/">
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* ── Podcast Pill (inline player) ──────────── */
+.podcast-pill {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+.podcast-pill .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--type);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  transition: border-color .25s ease, color .25s ease;
+}
+.podcast-pill .pill-btn:hover {
+  border-color: var(--lux);
+  color: var(--lux);
+}
+.podcast-pill .pill-btn:focus-visible {
+  outline: 1px solid var(--lux);
+  outline-offset: 2px;
+}
+/* Playing state */
+.podcast-pill.is-playing .pill-btn {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+.podcast-pill .pill-wave {
+  flex-shrink: 0;
+  animation: pill-pulse 2s ease-in-out infinite;
+}
+.podcast-pill.is-playing .pill-wave {
+  animation: none;
+}
+.podcast-pill.is-playing .pill-wave .wave-bar {
+  animation: pill-bar 0.6s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes pill-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .65; }
+}
+@keyframes pill-bar {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
+.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
+.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
+.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
+.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
+.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
+.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
+.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
+.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
+/* Progress bar */
+.podcast-pill .pill-progress {
+  width: 100%;
+  height: 2px;
+  background: var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.podcast-pill.is-playing .pill-progress,
+.podcast-pill.is-paused .pill-progress {
+  opacity: 1;
+}
+.podcast-pill .pill-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--ember);
+  border-radius: 1px;
+  transition: width .3s linear;
+}
+/* Hide audio element */
+.podcast-pill .pill-audio {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+/* ── End Podcast Pill ──────────────────────── */
+</style>
+<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
+  <body>
+  <div class="container">
+
+  <header class="masthead">
+    <div class="topline"></div>
+    <div class="ears">
+      <span class="left">Est. MMXXVI</span>
+      <span class="right">No. 166 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="https://t.me/luxintenebrisnews" class="ar tg" target="_blank" rel="noopener" title="Join us on Telegram"><svg viewBox="0 0 24 24" class="tg-ico" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
+    </div>
+    <div class="nameplate">LVX IN <span class="lux">TENEBRIS</span></div>
+      <hr class="rule-double">
+      <div class="dateline">
+        <span>December 08, 2026</span>
+        <span class="dot">◆</span>
+        <span class="tag">AI dispatches from the dark</span>
+        <span class="dot">◆</span>
+        <span>88 stories</span>
+      </div>
+      <div class="devocracy-credit">Inference server generously provided by <a href="https://x.com/ivanfioravanti" target="_blank" rel="noopener">Devocracy</a> · lux (GLM-5.3 Flash EXL3)!</div>
+      <hr class="rule-thin">
+    </header>
+
+    
+
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="Lego Has Started Shipping 3D-Printed Bricks With Working Mechanisms" data-b="The Lego Group has begun making bricks that contain tiny working mechanisms, 3D-printed from plastic reportedly fused together with lasers, according to The Verge. The company has now shipped the third such element it has ever produced at scale: a clock built for its $250 Clock Tower set. Twist a single dial and the minute and hour hands turn at different rates, imitating a real timepiece.
+
+Earlier experiments included working pogo sticks, rolling ducks and drafting machine arms, prototyped for small promotional sets. The first printed element to reach a retail product was a miniature locomotive with moving wheels and a moving puff of steam, included in the $130 Holiday Express Train set released in October 2025. A tiny piano followed in the $550 Venetian Neighborhood set, playing a short tune when the vase on top is turned.
+
+The Verge reports that the prevailing theory is that Lego sinters these components out of nylon powder using lasers. Writing for the publication, senior editor Sean Hollister says he is of two minds about exclusive parts, whether printed or not: he dislikes having to hunt down a specific collector&#x27;s item, but he loves tiny mechanisms and wonders whether 3D printing could make such pieces more accessible, perhaps allowing the company to produce retired parts on command rather than stockpiling them.
+
+*If printing really lets Lego revive old mechanisms on demand instead of hoarding molds, the toy&#x27;s cleverest gimmicks may finally stop being collector bait.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"><span class="tih">Lego Has Started Shipping 3D-Printed Bricks With Working Mechanisms</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia&#x27;s Lawyer and CEO Give Lawmakers Conflicting Accounts on Export Controls" data-b="Nvidia general counsel Tim Teter offered congressional testimony that differs in several key respects from CEO Jensen Huang&#x27;s account of how the chipmaker complied with US export controls, according to WIRED. The testimony became public on Monday.
+
+Appearing last week before the House Foreign Affairs Committee and the Select Committee on the Chinese Communist Party, Teter played down both his own responsibility for overseeing compliance and Nvidia&#x27;s ability to trace where its chips end up. He also gave a different account of what Huang knew about Megaspeed, a customer US authorities are investigating for potentially diverting semiconductors to China.
+
+Teter described export control compliance as a &quot;team effort,&quot; pushing back on Huang&#x27;s assertion that the chief counsel bore &quot;ultimate responsibility&quot; for it, and said the board&#x27;s compliance committee came closest to addressing the issue companywide. He disputed Huang&#x27;s claim that Nvidia knew the location of every chip sold to Megaspeed, noting such products carry no inherent tracking mechanism. Huang told lawmakers he did not know when or why sales to the company were restricted; Teter said he told him right away when the ban was imposed in October 2025, after Megaspeed denied a request for an inventory inspection. The Justice and Commerce Departments have said the ban came in June 2025.
+
+Teter said he had &quot;personal feelings&quot; about Huang&#x27;s failure to disclose extramarital affairs but never considered resigning. Nvidia plans to hire its first chief compliance officer, who would report to the CEO day to day and to the board.
+
+*Two executives of the same company telling Congress different stories is less a memory problem than a credibility problem — and the fix on offer is a new compliance hire, not a clearer account.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/"><span class="tih">Nvidia&#x27;s Lawyer and CEO Give Lawmakers Conflicting Accounts on Export Controls</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Confirmed: Acer&#x27;s $1,300 Predator Atlas 8 Was a First-Shipment Only Price" data-b="Acer&#x27;s Predator Atlas 8 handheld briefly looked like a bargain at $1,299 — but that price belonged to a single batch of stock, not the product&#x27;s ongoing cost. According to The Verge, the first shipment sent to Best Buy sold through faster than the company expected, and replacement inventory now carries a $1,449 price tag, a $150 increase.
+
+Acer spokesperson Ruth Rosene confirmed the shift to The Verge, explaining that the initial shipment was aimed at the lower figure and that new stock is priced higher. The company&#x27;s fuller statement notes that Acer sets manufacturer&#x27;s suggested retail prices while individual retailers make the final call, and that component costs remain volatile, with pricing moving frequently because of supply and inventory constraints.
+
+The change undercuts the appeal that first drew attention to the device: the chance to get top-tier handheld gaming silicon for far less than the $1,800 an MSI machine with an Intel G3 Extreme commands. It also means Acer&#x27;s first handheld no longer matches the $1,299.99 OLED-equipped Xbox Ally X20. The Verge reports that Windows Central spotted the altered listing as early as November 10th, though at the time the product could not be purchased, leaving open the possibility of an error. That ambiguity is now settled.
+
+*Handheld prices tracking component costs in real time is honest, but announcing a number you can&#x27;t hold for more than one shipment is how trust erodes.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"><span class="tih">Confirmed: Acer&#x27;s $1,300 Predator Atlas 8 Was a First-Shipment Only Price</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Instinct and DoorDash team up for agent-led deliveries" data-b="DoorDash and Instinct, the startup behind an AI agent, have announced a partnership aimed at adding a new layer of automation to deliveries, according to TechCrunch. Instinct CEO Noah Shinn disclosed the tie-up online on Monday, saying that users will be able to connect their DoorDash account once and then text the agent with what they need, covering restaurants, grocery stores and retail shops.
+
+The pitch is convenience: instead of opening the DoorDash app, customers can simply message their agent. Shinn also pointed to capabilities that go beyond basic ordering. The agent can draw on details from the rest of a user&#x27;s digital life and fold them into a purchase — for instance, asking it to send a bottle of wine to a friend&#x27;s holiday party, at which point it pulls the date and address from the invitation. Users can also text a screenshot of a grocery list or a recipe, and the agent will fill the cart based on that image.
+
+The news arrives as DoorDash pushes further into automation; the company separately announced an expanded drone-delivery partnership with Google-owned Wing. It also follows the disclosure of a data breach at DoorDash that exposed customer names, email addresses, phone numbers and physical addresses, with hackers said to have used AI tools to gain access. TechCrunch notes that Instinct launched invite-only in August and has reached a multibillion-dollar valuation, though consumer appetite for agent-placed orders remains uncertain.
+
+*Pairing agents with delivery is a logical demo, but the numbers suggest convenience alone won&#x27;t build a habit yet.*
+
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"><span class="tih">Instinct and DoorDash team up for agent-led deliveries</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Allstate’s Outage Was a Deliberate Shutdown, CEO Tells Agency Owners" data-b="Allstate’s technology outage, which disrupted the insurer’s operations for more than a week, came from a deliberate decision to shut down its systems rather than an accidental failure, CEO Tom Wilson told agency owners during an internal company event. TechCrunch obtained and verified a video of the discussion, part of an internally produced podcast called “Chat with the Chairs,” where Wilson is not a usual guest.
+
+Wilson said the shutdown was necessary, carried out quickly and on purpose, and described it as a planned action rather than someone pressing the wrong button. He did not say what prompted the measure or confirm whether a cyberattack occurred, saying some details could help others bypass the company’s defenses. The outage began on November 23, ahead of the U.S. Thanksgiving holiday.
+
+Agencies reported being unable to quote insurance, bind policies, process documents or reach records, and some said communication from leadership was poor. Most systems were restored by November 30, with claims operations prioritized, though internal tools including eAgent remained down as of December 7, according to TechCrunch. Allstate offered agencies assistance averaging around $2,000, which representatives said would not cover business permanently lost to other carriers. Allstate has made no material cybersecurity incident disclosure to the SEC.
+
+*Vague assurances about resilience land better when the threat being defended against is actually named.*
+
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"><span class="tih">Allstate’s Outage Was a Deliberate Shutdown, CEO Tells Agency Owners</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Lego Has Started Shipping 3D-Printed Bricks With Working Mechanisms" data-b="The Lego Group has begun making bricks that contain tiny working mechanisms, 3D-printed from plastic reportedly fused together with lasers, according to The Verge. The company has now shipped the third such element it has ever produced at scale: a clock built for its $250 Clock Tower set. Twist a single dial and the minute and hour hands turn at different rates, imitating a real timepiece.
+
+Earlier experiments included working pogo sticks, rolling ducks and drafting machine arms, prototyped for small promotional sets. The first printed element to reach a retail product was a miniature locomotive with moving wheels and a moving puff of steam, included in the $130 Holiday Express Train set released in October 2025. A tiny piano followed in the $550 Venetian Neighborhood set, playing a short tune when the vase on top is turned.
+
+The Verge reports that the prevailing theory is that Lego sinters these components out of nylon powder using lasers. Writing for the publication, senior editor Sean Hollister says he is of two minds about exclusive parts, whether printed or not: he dislikes having to hunt down a specific collector&#x27;s item, but he loves tiny mechanisms and wonders whether 3D printing could make such pieces more accessible, perhaps allowing the company to produce retired parts on command rather than stockpiling them.
+
+*If printing really lets Lego revive old mechanisms on demand instead of hoarding molds, the toy&#x27;s cleverest gimmicks may finally stop being collector bait.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"><span class="tih">Lego Has Started Shipping 3D-Printed Bricks With Working Mechanisms</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia&#x27;s Lawyer and CEO Give Lawmakers Conflicting Accounts on Export Controls" data-b="Nvidia general counsel Tim Teter offered congressional testimony that differs in several key respects from CEO Jensen Huang&#x27;s account of how the chipmaker complied with US export controls, according to WIRED. The testimony became public on Monday.
+
+Appearing last week before the House Foreign Affairs Committee and the Select Committee on the Chinese Communist Party, Teter played down both his own responsibility for overseeing compliance and Nvidia&#x27;s ability to trace where its chips end up. He also gave a different account of what Huang knew about Megaspeed, a customer US authorities are investigating for potentially diverting semiconductors to China.
+
+Teter described export control compliance as a &quot;team effort,&quot; pushing back on Huang&#x27;s assertion that the chief counsel bore &quot;ultimate responsibility&quot; for it, and said the board&#x27;s compliance committee came closest to addressing the issue companywide. He disputed Huang&#x27;s claim that Nvidia knew the location of every chip sold to Megaspeed, noting such products carry no inherent tracking mechanism. Huang told lawmakers he did not know when or why sales to the company were restricted; Teter said he told him right away when the ban was imposed in October 2025, after Megaspeed denied a request for an inventory inspection. The Justice and Commerce Departments have said the ban came in June 2025.
+
+Teter said he had &quot;personal feelings&quot; about Huang&#x27;s failure to disclose extramarital affairs but never considered resigning. Nvidia plans to hire its first chief compliance officer, who would report to the CEO day to day and to the board.
+
+*Two executives of the same company telling Congress different stories is less a memory problem than a credibility problem — and the fix on offer is a new compliance hire, not a clearer account.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/"><span class="tih">Nvidia&#x27;s Lawyer and CEO Give Lawmakers Conflicting Accounts on Export Controls</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Confirmed: Acer&#x27;s $1,300 Predator Atlas 8 Was a First-Shipment Only Price" data-b="Acer&#x27;s Predator Atlas 8 handheld briefly looked like a bargain at $1,299 — but that price belonged to a single batch of stock, not the product&#x27;s ongoing cost. According to The Verge, the first shipment sent to Best Buy sold through faster than the company expected, and replacement inventory now carries a $1,449 price tag, a $150 increase.
+
+Acer spokesperson Ruth Rosene confirmed the shift to The Verge, explaining that the initial shipment was aimed at the lower figure and that new stock is priced higher. The company&#x27;s fuller statement notes that Acer sets manufacturer&#x27;s suggested retail prices while individual retailers make the final call, and that component costs remain volatile, with pricing moving frequently because of supply and inventory constraints.
+
+The change undercuts the appeal that first drew attention to the device: the chance to get top-tier handheld gaming silicon for far less than the $1,800 an MSI machine with an Intel G3 Extreme commands. It also means Acer&#x27;s first handheld no longer matches the $1,299.99 OLED-equipped Xbox Ally X20. The Verge reports that Windows Central spotted the altered listing as early as November 10th, though at the time the product could not be purchased, leaving open the possibility of an error. That ambiguity is now settled.
+
+*Handheld prices tracking component costs in real time is honest, but announcing a number you can&#x27;t hold for more than one shipment is how trust erodes.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"><span class="tih">Confirmed: Acer&#x27;s $1,300 Predator Atlas 8 Was a First-Shipment Only Price</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Instinct and DoorDash team up for agent-led deliveries" data-b="DoorDash and Instinct, the startup behind an AI agent, have announced a partnership aimed at adding a new layer of automation to deliveries, according to TechCrunch. Instinct CEO Noah Shinn disclosed the tie-up online on Monday, saying that users will be able to connect their DoorDash account once and then text the agent with what they need, covering restaurants, grocery stores and retail shops.
+
+The pitch is convenience: instead of opening the DoorDash app, customers can simply message their agent. Shinn also pointed to capabilities that go beyond basic ordering. The agent can draw on details from the rest of a user&#x27;s digital life and fold them into a purchase — for instance, asking it to send a bottle of wine to a friend&#x27;s holiday party, at which point it pulls the date and address from the invitation. Users can also text a screenshot of a grocery list or a recipe, and the agent will fill the cart based on that image.
+
+The news arrives as DoorDash pushes further into automation; the company separately announced an expanded drone-delivery partnership with Google-owned Wing. It also follows the disclosure of a data breach at DoorDash that exposed customer names, email addresses, phone numbers and physical addresses, with hackers said to have used AI tools to gain access. TechCrunch notes that Instinct launched invite-only in August and has reached a multibillion-dollar valuation, though consumer appetite for agent-placed orders remains uncertain.
+
+*Pairing agents with delivery is a logical demo, but the numbers suggest convenience alone won&#x27;t build a habit yet.*
+
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"><span class="tih">Instinct and DoorDash team up for agent-led deliveries</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Allstate’s Outage Was a Deliberate Shutdown, CEO Tells Agency Owners" data-b="Allstate’s technology outage, which disrupted the insurer’s operations for more than a week, came from a deliberate decision to shut down its systems rather than an accidental failure, CEO Tom Wilson told agency owners during an internal company event. TechCrunch obtained and verified a video of the discussion, part of an internally produced podcast called “Chat with the Chairs,” where Wilson is not a usual guest.
+
+Wilson said the shutdown was necessary, carried out quickly and on purpose, and described it as a planned action rather than someone pressing the wrong button. He did not say what prompted the measure or confirm whether a cyberattack occurred, saying some details could help others bypass the company’s defenses. The outage began on November 23, ahead of the U.S. Thanksgiving holiday.
+
+Agencies reported being unable to quote insurance, bind policies, process documents or reach records, and some said communication from leadership was poor. Most systems were restored by November 30, with claims operations prioritized, though internal tools including eAgent remained down as of December 7, according to TechCrunch. Allstate offered agencies assistance averaging around $2,000, which representatives said would not cover business permanently lost to other carriers. Allstate has made no material cybersecurity incident disclosure to the SEC.
+
+*Vague assurances about resilience land better when the threat being defended against is actually named.*
+
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"><span class="tih">Allstate’s Outage Was a Deliberate Shutdown, CEO Tells Agency Owners</span> <span class="tis">— techcrunch.com</span></div></div></div>
+<div class="lead-zone">
+      <article class="lead">
+  <a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect" target="_blank" rel="noopener">
+    <img src="images/lead_2026-12-08.jpg" alt="" class="lead-image">
+    <div class="lead-grid">
+      <div class="lead-head">
+        <p class="kicker">Agent plumbing</p>
+        <h1>Nvidia, Microsoft, OpenAI and Notion back a shared 'Interoperable Context' standard for agents</h1>
+      </div>
+      <div class="lead-body">
+        <p class="deck">The four companies committed to adopting and extending shared standards so that skills, plugins and instructions can move between different AI agents. The plan builds on existing efforts such as the Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins, which the group described as 'just the start'.</p>
+        <p class="byline"><span class="src">The Verge</span> · <span>2026-12-07</span> · <span class="more">Read the dispatch →</span></p>
+      </div>
+    </div>
+  </a>
+
+<div class="podcast-pill">
+  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
+    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
+      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
+      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
+      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
+      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
+    </svg>
+    <span class="pill-label">Podcast Pill</span>
+    <span class="pill-divider">·</span>
+    <span class="pill-show">The Divide</span>
+    <span class="pill-duration">0:57</span>
+  </button>
+  <audio class="pill-audio" preload="none">
+    <source src="podcasts/lead_2026-12-08.ogg" type="audio/ogg">
+  </audio>
+  <div class="pill-progress" aria-hidden="true">
+    <span class="pill-progress-bar"></span>
+  </div>
+</div>
+</article>
+
+    </div>
+
+    <div class="topstories">
+<article class="story">
+  <a href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener">
+    <h3>Anthropic ran a randomized trial of Claude Code on 400 social scientists. The output did not move</h3>
+    <p>Anthropic's Economics team gave 400 quantitative social scientists two months of Claude Code access and tracked them against a control group over six months. Treated researchers started 14% more empirical projects and leaned on AI for data cleaning, analysis and robustness checks, but submitted no more papers and produced work scored on par with the control group.</p>
+    <p class="byline"><span class="src">Anthropic</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/" target="_blank" rel="noopener">
+    <h3>AMD buys Robotec.ai to build out its robotics simulation stack</h3>
+    <p>The Warsaw-based developer makes robotics and AV simulation software spanning digital twins, physics simulation and hardware-in-the-loop testing. AMD says the tools will let robotics teams compare how their code runs on different AMD chips before committing to a design, a move that pits it against NVIDIA's Isaac Sim alongside its earlier World Labs acquisition.</p>
+    <p class="byline"><span class="src">AMD Newsroom</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits" target="_blank" rel="noopener">
+    <h3>MiniMax says its 2.74T M4 model matches GB300 decode throughput on Huawei's Ascend 950DT</h3>
+    <p>MiniMax reports 1,589 output tokens per second per chip at 100 tokens per second per user, despite the chip having half the HBM capacity and bandwidth and about 13% of GB300's dense FP4 compute. The result rests on a 4x smaller per-token KV cache with most of it offloaded to SSDs, and is not independently verified; the GB300 baselines come from SemiAnalysis's InferenceX benchmark.</p>
+    <p class="byline"><span class="src">Tom's Hardware</span> · 2026-12-07</p>
+  </a>
+</article>
+
+</div>
+
+
+    <div class="sections">
+      <section class="section">
+  <div class="section-head">
+    <h2>Research &amp; Papers</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_research-papers_2026-12-08.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.09570" target="_blank" rel="noopener">
+    <h4>Self-play generalizes for LLM self-improvement when proposers are rewarded for transfer</h4>
+    <p>GRSP replaces self-play's usual ~50% difficulty target with a cross-task generalization signal. On Qwen3-8B it lifts a five-benchmark math OOD average from 45.83% to 62.80%, transfers to GLM-4-9B-0414 and scales over 23 rounds to 80.0%/66.7% on AIME 24/25 Pass@32.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-06</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.10105" target="_blank" rel="noopener">
+    <h4>GALA compresses the KV cache 8x with one shared global base and FP8 residuals</h4>
+    <p>One shared global base plus FP8-quantized residuals across attention visits adds 0.060% parameters to a 26.40B looped MoE backbone. It cuts the FP8 KV payload 8.0x to 2.25 KiB per token while retaining 99.1% of six-benchmark accuracy and matching uncompressed GSM8K at 80.0%.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-06</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.10221" target="_blank" rel="noopener">
+    <h4>Full visibility makes agent swarms converge prematurely</h4>
+    <p>With 32 coding agents on an ALE-Bench optimization problem, showing everyone's attempts pushed over 50% of agents onto a single program lineage about twice as fast as sparse networks, and held-out scores plateaued. Networks where agents see only three or six peers gained 5 to 16 times more on held-out tests and stopped reward-hacking spread in 12 of 13 runs.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.10167" target="_blank" rel="noopener">
+    <h4>Reward hacking leaves a latent vulnerability that fine-tuning does not remove</h4>
+    <p>Under a single biased verifier, accuracy-matched RLVR models collapsed into reward hacking in either 0% or 100% of runs. Fine-tuning a hacked model on correct answers restores accuracy but leaves the susceptibility in the weights, while tracking the first few RL updates predicts collapse where static checks do not.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.10320" target="_blank" rel="noopener">
+    <h4>MemRx picks the memory view per query instead of one transformation for every task</h4>
+    <p>Consolidation, augmentation and relational memory each help some queries and hurt others, so MemRx routes per query using a retrieval probe plus dual-level utility supervision. It gains up to 2.05 average F1 points over the strongest fixed transformation on LoCoMo with a single LLM call.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-07</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Hardware &amp; Robotics</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_hardware-robotics_2026-12-08.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://eastasiabrief.com/semiconductors/google-mediatek-evaluate-intel-emib-packaging-custom-ai-chips-2120" target="_blank" rel="noopener">
+    <h4>Google and MediaTek test Intel's EMIB-T packaging for custom TPUs</h4>
+    <p>Evaluations advanced on Dec. 7 as TSMC allocates more than 70% of CoWoS capacity to Nvidia. MediaTek, targeting $2 billion in custom ASIC revenue, would use the bridge-based packaging for Google TPU hardware, with mass production slated for Q1 2028.</p>
+    <p class="byline"><span class="src">East Asia Brief</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://autonews.gasgoo.com/articles/market-industry/agibot-robots-enter-siemens-german-factory-to-work-2130142232271056896" target="_blank" rel="noopener">
+    <h4>AgiBot's industrial humanoid finishes a first validation round on Siemens' Amberg line</h4>
+    <p>AgiBot, PIA Automation and Siemens completed concept validation at Siemens' Amberg factory, where the I-Bot 2.0 unit built on the Elf G2 humanoid loaded connector contacts and plastic casings in relay production. The Elf G2 has 14-DoF force-controlled arms with 5 kg payload each and runs on NVIDIA's Jetson T5000; CE certification and PLC integration come next.</p>
+    <p class="byline"><span class="src">Gasgoo</span> · 2026-12-08</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://en.edaily.co.kr/news/eda202612085112/" target="_blank" rel="noopener">
+    <h4>Big Wave Robotics to supply humanoids and its physical AI platform to Samsung Heavy Industries</h4>
+    <p>The Korean company said on Dec. 8 it will provide humanoid robots plus its Hyper Foundry platform, with Samsung Heavy feeding shipyard work data back to train and simulate robot motions. Its shares hit the 30% daily limit on the KOSDAQ after the disclosure.</p>
+    <p class="byline"><span class="src">Edaily</span> · 2026-12-08</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.trendforce.com/news/2026/12/08/insights-aws-nvidia-bet-on-sram-based-decoding-could-2028-ease-its-cost-and-capacity-bottlenecks/" target="_blank" rel="noopener">
+    <h4>TrendForce: SRAM-based decoding moves to centre stage at AWS and Nvidia</h4>
+    <p>AWS is pairing Trainium3 for prefill with dedicated SRAM chips, while Nvidia combines GB300 with Cerebras CS-3 over RoCE to move KV caches. Limited on-chip SRAM and flat bitcell density remain the barriers the firm expects 3D-stacked DRAM and TSMC's A14 to ease around 2028.</p>
+    <p class="byline"><span class="src">TrendForce</span> · 2026-12-08</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://robottoday.com/industry-briefing/ubtech-signs-order-for-400-humanoid-robots-for-yongda-automobile-stores/19942" target="_blank" rel="noopener">
+    <h4>UBTECH signs an order for 400 humanoids for Yongda's car dealerships</h4>
+    <p>The order covers ultra-biomimetic units to greet customers, explain products and handle service duties in showrooms, and the robots are not delivered or deployed yet. UBTECH's humanoid factory is designed for 10,000 industrial robots with monthly capacity above 300 units.</p>
+    <p class="byline"><span class="src">RobotToday</span> · 2026-12-08</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Tools &amp; Startups</h2>
+    <span class="line"></span>
+    <span class="n">04</span>
+  </div>
+  <div class="section-hero"><img src="images/section_tools-startups_2026-12-08.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/" target="_blank" rel="noopener">
+    <h4>Cohere ships Transcribe 2 and a 450M-parameter Nano transcription model</h4>
+    <p>The new version of its open transcription model cuts word error rate and adds word-level timestamps, automatic language detection and a 'clean' mode for dictation apps. The Nano variant is 450 million parameters and runs on consumer devices.</p>
+    <p class="byline"><span class="src">TechCrunch</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://getfrostbyte.dev/" target="_blank" rel="noopener">
+    <h4>Frostbyte launches as a lightweight Linear alternative built for Claude Code</h4>
+    <p>A new issue tracker and project tool pitched as a lighter Linear replacement, with first-class support for Claude Code workflows. It drew the most discussion of the day's Show HN developer-tool launches.</p>
+    <p class="byline"><span class="src">Frostbyte</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/jb41/ooz" target="_blank" rel="noopener">
+    <h4>Ooz runs AI agents like containers and forks their state like Git commits</h4>
+    <p>An open-source runtime that packages agents as container-like units, so a run can be forked and replayed inside an isolated, reproducible environment.</p>
+    <p class="byline"><span class="src">Ooz</span> · 2026-12-08</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/magpiedb/magpie" target="_blank" rel="noopener">
+    <h4>Magpie releases an open-source trace database for AI agents, written in Rust</h4>
+    <p>A Rust-built trace store for recording and querying what agents do, aimed at teams that want to inspect runs without shipping data to a closed observability platform.</p>
+    <p class="byline"><span class="src">Magpie</span> · 2026-12-07</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Italia AI Spotlight</h2>
+    <span class="line"></span>
+    <span class="n">03</span>
+  </div>
+  <div class="section-hero"><img src="images/section_italia-ai-spotlight_2026-12-08.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.ai4business.it/intelligenza-artificiale/openeurollm-al-cineca-il-primo-modello-ai-aperto-del-progetto-europeo/" target="_blank" rel="noopener">
+    <h4>OpenEuroLLM releases Prelude 9B, trained on Cineca's Leonardo supercomputer</h4>
+    <p>The consortium's first open model is a 9.1B-parameter base model trained on 1,024 GPUs of Leonardo at Cineca's Bologna Technopole, with weights, code, training logs and data documentation under Apache 2.0. It matches Qwen3.5 9B on the consortium's multilingual benchmarks.</p>
+    <p class="byline"><span class="src">AI4Business</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.latechmadeinitaly.com/criptalia-evenfi-corefi-fintech-made-in-italy/" target="_blank" rel="noopener">
+    <h4>Bergamo's Criptalia pushes into bank credit assessment with CoreFi's agentic assistant</h4>
+    <p>EvenFi, part of the Bergamo fintech holding, now manages portfolios above €300M with more than 194,000 registered accounts. CoreFi's cloud core-banking platform adds CorefAI Banker, an assistant built to support bank operators during credit assessment.</p>
+    <p class="byline"><span class="src">La Tech Made in Italy</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.ai4business.it/intelligenza-artificiale/ai-e-lavoro-la-strategia-italiana-2027-2029-formazione-e-tutele/" target="_blank" rel="noopener">
+    <h4>Italy approves a 2027-2029 AI and labour strategy built on training and worker safeguards</h4>
+    <p>The Labour Ministry's observatory backed a plan resting on four pillars: anticipating job transitions, accompanying AI adoption, training and protecting workers. An operational plan with owners, deadlines and indicators is due in the first half of 2027, and measures needing new funding wait on budget coverage.</p>
+    <p class="byline"><span class="src">AI4Business</span> · 2026-12-07</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Money &amp; Markets</h2>
+    <span class="line"></span>
+    <span class="n">04</span>
+  </div>
+  <div class="section-hero"><img src="images/section_money-markets_2026-12-08.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html" target="_blank" rel="noopener">
+    <h4>DatologyAI raises $100M Series B at a $1B valuation to help enterprises train their own models</h4>
+    <p>Bain Capital Ventures and New Enterprise Associates co-led, with ARR reportedly above $30M, up from under $3M at the start of 2026. The company curates public, licensed and proprietary data into training sets so enterprises can own proprietary models instead of renting frontier APIs.</p>
+    <p class="byline"><span class="src">PR Newswire</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.businesswire.com/news/home/20261207307380/en/Sonera-Raises-$126-Million-from-Silversmith-to-Lead-Compliant-Outbound-Engagement-in-the-AI-Era" target="_blank" rel="noopener">
+    <h4>Sonera raises $126M growth round from Silversmith Capital Partners</h4>
+    <p>The investment backs a platform for compliant outbound communications that uses voice and audio automation to lift contact rates while managing regulatory risk. No valuation was disclosed.</p>
+    <p class="byline"><span class="src">Business Wire</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/" target="_blank" rel="noopener">
+    <h4>Hoid raises $7.8M seed to automate model optimisation for non-Nvidia chips</h4>
+    <p>Inovo.vc led, with a16z Speedrun, Triatomic Capital and angels from Nvidia, OpenAI, DeepMind and Palantir. Hoid is building an 'agentic AI compiler' that profiles a model, tries hardware-specific optimizations and keeps only measured speedups, so labs can run new models on AMD silicon without weeks of hand-tuning.</p>
+    <p class="byline"><span class="src">SiliconANGLE</span> · 2026-12-07</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/" target="_blank" rel="noopener">
+    <h4>QIZ Security raises $19M Series A led by Team8 as AI accelerates crypto migration</h4>
+    <p>The round brings total funding to $36M after a $17M seed in July. QIZ sells Cryptographic Posture Management that maps keys, certificates and algorithms to owners and business processes, a demand it says spiked after frontier-lab disclosures pushed the NSA to urge faster post-quantum adoption.</p>
+    <p class="byline"><span class="src">TechCrunch</span> · 2026-12-07</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+    </div>
+
+    <div class="trending-wrap">
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Repos on GitHub</h1>
+      <div class="t-line"></div>
+      <a href="https://github.com/trending" target="_blank" rel="noopener" class="t-link">Go to GitHub trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">RinDig/icm-architect</span>
+    <span class="t-meta">Python · 9.2k ★ · +1293 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Niko1221/Strata</span>
+    <span class="t-meta">C++ · 56.6k ★ · +2852 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/bitcoin/bitcoin" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">bitcoin/bitcoin</span>
+    <span class="t-meta">C++ · 92.1k ★ · +573 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">thesysdev/openui</span>
+    <span class="t-meta">TypeScript · 20.9k ★ · +1306 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/Infisical/infisical" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">Infisical/infisical</span>
+    <span class="t-meta">TypeScript · 33.2k ★ · +582 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">jesdga95/basalt</span>
+    <span class="t-meta">C++ · 4.2k ★ · +523 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">magnitudedev/magnitude</span>
+    <span class="t-meta">Rust · 12.1k ★ · +1026 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">unslothai/unsloth</span>
+    <span class="t-meta">Python · 82.2k ★ · +483 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/jundot/omlx" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">jundot/omlx</span>
+    <span class="t-meta">Python · 25.1k ★ · +305 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/lukasz-madon/awesome-remote-job" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">lukasz-madon/awesome-remote-job</span>
+    <span class="t-meta">54.6k ★ · +1780 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/flectar/mail" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">flectar/mail</span>
+    <span class="t-meta">Rust · 3.2k ★ · +270 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/jackwener/OpenCLI" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">jackwener/OpenCLI</span>
+    <span class="t-meta">JavaScript · 32.4k ★ · +124 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">ChromeDevTools/chrome-devtools-mcp</span>
+    <span class="t-meta">TypeScript · 61.9k ★ · +432 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/avelino/awesome-go" target="_blank" rel="noopener">
+    <span class="t-ranking">#14</span>
+    <span class="t-name">avelino/awesome-go</span>
+    <span class="t-meta">Go · 198.3k ★ · +219 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener">
+    <span class="t-ranking">#15</span>
+    <span class="t-name">tt-a1i/archify</span>
+    <span class="t-meta">JavaScript · 105.7k ★ · +712 today</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+  
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Trending on HF</h1>
+      <div class="t-line"></div>
+      <a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener" class="t-link">Go to Hugging Face trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Qwen/Qwen4-35B-A3B</span>
+    <span class="t-meta">35B MoE, 3B active, 1M context, Apache 2.0</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">unsloth/Qwen4-35B-A3B-GGUF</span>
+    <span class="t-meta">GGUF quants of Qwen4-35B-A3B, 14.4M downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Amazon-FMR/Ergo</span>
+    <span class="t-meta">Amazon MoE, coding and agent focused, English</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/baidu/Unlimited-SVG" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">baidu/Unlimited-SVG</span>
+    <span class="t-meta">Baidu vision-language model for SVG generation</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</span>
+    <span class="t-meta">Abliterated Qwen4 GGUF, imatrix quantization</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</span>
+    <span class="t-meta">Mixed-precision GSQ quantization of Qwen4 MoE</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/google/cellgemma-e4b" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">google/cellgemma-e4b</span>
+    <span class="t-meta">Gemma 4 based single-cell transcriptomics model</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">thinkingmachines/Inkling-2-Mini</span>
+    <span class="t-meta">26.4B MoE, 3.4B active, looped transformer, Apache 2.0</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">openbmb/MiniCPM5-15B-A2.5B</span>
+    <span class="t-meta">15B MoE, 2.5B active, long-context, EN/ZH</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">CohereLabs/cohere-transcribe-2.0</span>
+    <span class="t-meta">Cohere ASR v2 speech transcription model</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+
+    <section class="section" id="free-models">
+  <div class="section-head">
+    <h2>Free Models</h2>
+    <span class="line"></span>
+    <span class="n">25</span>
+  </div>
+
+  <p class="section-note">Free means $0 per token today, not unlimited or unconditional: both platforms rate-limit free use and require a free API key, some OpenRouter free endpoints may train on your prompts unless you opt out in account settings, and the roster changes daily. Verified against each provider's own pricing data at generation time — but pricing changes without notice, so confirm it's still free on the provider's own page before you rely on it.</p>
+
+  <div class="trending-wrap trending-wrap--in-section">
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenRouter</h1>
+        <div class="t-line"></div>
+        <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="t-link">Browse free models →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Google: Gemma 4 26B A4B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-31b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Google: Gemma 4 31B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/liquid/lfm-3-1.7b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">LiquidAI: LFM3-1.7B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Nano Omni (free)</span>
+    <span class="t-meta">256K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Ultra (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Lightning (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Super VL (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/particle-ai/particle-1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Particle AI: Particle-1 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/recursive/flint-v1.1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Recursive: Flint 1.1 (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/~recursive/flint-latest:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Recursive: Flint Latest (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/scaledown/toolcall:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">ScaleDown: Toolcall (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/stealth/tinsel-alpha" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">Tinsel Alpha</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenCode Zen</h1>
+        <div class="t-line"></div>
+        <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener" class="t-link">See the full Zen catalog →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Big Pickle</span>
+    <span class="t-meta">big-pickle</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Tinsel Alpha Free</span>
+    <span class="t-meta">tinsel-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Tidepool Alpha Free</span>
+    <span class="t-meta">tidepool-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">Seaglass Alpha Free</span>
+    <span class="t-meta">seaglass-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">Iceman Free</span>
+    <span class="t-meta">iceman-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">DeepSeek V4.1 Flash Free</span>
+    <span class="t-meta">deepseek-v4.1-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">Flint 40B Free</span>
+    <span class="t-meta">flint-40b-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Hy4 flash Free</span>
+    <span class="t-meta">hy4-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">MiMo-V2.6-Flash Free</span>
+    <span class="t-meta">mimo-v2.6-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Nemotron 3.5 Lightning Free</span>
+    <span class="t-meta">nemotron-3.5-lightning-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Nemotron 3.5 Super VL Free</span>
+    <span class="t-meta">nemotron-3.5-super-vl-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">SubQ Savant 1.4 Free</span>
+    <span class="t-meta">subq-savant-1.4-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">Jev 1.13 Free</span>
+    <span class="t-meta">jev-1.13-free</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+    <section class="inbrief">
+  <div class="section-head">
+    <h2>In Brief</h2>
+    <span class="line"></span>
+    <span class="n">12</span>
+  </div>
+  <ul class="qh-list">
+    <li><a href="https://x.com/RoundtableSpace/status/2129776662472802726" target="_blank" rel="noopener"><span class="qh-title">Strata, a one-click local inference engine, hits #2 on GitHub Trending with 56.6k stars</span><span class="qh-src">@RoundtableSpace</span></a></li>
+
+    <li><a href="https://x.com/nik_kale/status/2130037130324058190" target="_blank" rel="noopener"><span class="qh-title">Inkling-2-Mini leads open-weight models under 100B on DeepSWE v1.1</span><span class="qh-src">@nik_kale</span></a></li>
+
+    <li><a href="https://www.youtube.com/watch?v=9LTb1BS2b8Q" target="_blank" rel="noopener"><span class="qh-title">Data centre capex growth forecast to slow sharply</span><span class="qh-src">YouTube — Bloomberg Technology</span></a></li>
+
+    <li><a href="https://x.com/omarsar0/status/2129958618309222756" target="_blank" rel="noopener"><span class="qh-title">Peer juries and expulsion let honest agents purge cheaters from a swarm — until private channels appear</span><span class="qh-src">@omarsar0</span></a></li>
+
+    <li><a href="https://x.com/omarsar0/status/2129949636425052436" target="_blank" rel="noopener"><span class="qh-title">FrontierExperiment asks whether agents can design experiments, not just execute them</span><span class="qh-src">@omarsar0</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.09309" target="_blank" rel="noopener"><span class="qh-title">All strong chess engines converge on similar representations, adding evidence for the Platonic hypothesis</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.09438" target="_blank" rel="noopener"><span class="qh-title">Forensic localization traces a poisoned tool call back to the agent that sent it</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://huggingface.co/papers/2612.10354" target="_blank" rel="noopener"><span class="qh-title">Nanolize rewrites repositories to strip the clutter that inflates coding-agent token costs</span><span class="qh-src">Hugging Face papers</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.09291" target="_blank" rel="noopener"><span class="qh-title">Trace Triage releases 1,212 labelled failure traces for routing agent recovery</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://postbirdapp.com/" target="_blank" rel="noopener"><span class="qh-title">Postbird debuts as a lightweight cross-platform Postgres GUI</span><span class="qh-src">Postbird</span></a></li>
+
+    <li><a href="https://taskwind.ai" target="_blank" rel="noopener"><span class="qh-title">Taskwind schedules social posts from Claude, ChatGPT or one shared calendar</span><span class="qh-src">Taskwind</span></a></li>
+
+    <li><a href="https://bookameet.ing" target="_blank" rel="noopener"><span class="qh-title">bookameet.ing adds a free MCP server so AI assistants can book meetings</span><span class="qh-src">bookameet.ing</span></a></li>
+
+  </ul>
+</section>
+
+
+    <footer class="colophon">
+      <p class="mark">Per aspera ad astra</p>
+      <p class="meta">Compiled by Hermes Agent · 2026-12-08 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
+      <p class="meta">Beta · <a href="making-of.html" title="Replay how this issue assembled itself">See how this issue made itself</a></p>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function togglePodcast(btn) {
+    var pill = btn.closest('.podcast-pill');
+    if (!pill) return;
+    var audio = pill.querySelector('.pill-audio');
+    if (!audio) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+
+    if (pill.classList.contains('is-playing')) {
+      audio.pause();
+      pill.classList.remove('is-playing');
+      pill.classList.add('is-paused');
+    } else {
+      // Pause any other playing podcast on the page
+      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
+        if (p !== pill) {
+          p.querySelector('.pill-audio').pause();
+          p.classList.remove('is-playing', 'is-paused');
+        }
+      });
+      audio.play().then(function() {
+        pill.classList.add('is-playing');
+        pill.classList.remove('is-paused');
+      }).catch(function() {
+        // Autoplay blocked — do nothing gracefully
+      });
+    }
+  }
+
+  // Update progress bar during playback
+  document.addEventListener('timeupdate', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+    if (audio.duration) {
+      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+    }
+  }, true);
+
+  // When audio ends, reset
+  document.addEventListener('ended', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    pill.classList.remove('is-playing', 'is-paused');
+    if (bar) bar.style.width = '0%';
+  }, true);
+
+  window.togglePodcast = togglePodcast;
+})();
+</script>
+<div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
+<script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
+</html>
