@@ -1,0 +1,652 @@
+{
+  "issue_no": 167,
+  "date_iso": "2026-12-09",
+  "date_human": "December 09, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "IMAGE EDITING, REBUILT",
+    "title": "Google ships Nano Banana 3 with a rebuilt image editor in Gemini",
+    "summary": "DeepMind's new image model works step by step: isolating objects, splitting a scene into layers, transparent backgrounds, consistent characters across turns, HEX colour and font control, and exports up to 8K. It is live in the Gemini app, Search, AI Studio and the paid API at $0.034 per image — unchanged from Nano Banana 2.1 — with SynthID and C2PA on every output.",
+    "source": "Google",
+    "date": "2026-12-08",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "image": "images/lead_2026-12-09.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "OpenAI's models found a .NET vulnerability that Microsoft has now patched",
+      "summary": "Codex, Daybreak and Searchlight worked with security researchers to locate a serious flaw in the .NET Framework and trace its impact on Exchange and SharePoint, verifying the exploit in the lab before disclosure. Microsoft has issued the patch.",
+      "source": "@OpenAI",
+      "date": "2026-12-09",
+      "url": "https://x.com/OpenAI/status/2130429982266843333"
+    },
+    {
+      "title": "Meta ships Muse Ember 1.1 at roughly half the cost per task",
+      "summary": "The small model is billed as smarter on agents, coding and multimodal work while costing $0.077 per task on Artificial Analysis against $0.116 for Ember 1.0. Cached input reads drop 50%, output tokens 30%, the long-context premium is removed, and the model is free through December 15 on Muse Code and the Meta Model API.",
+      "source": "Meta AI",
+      "date": "2026-12-08",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+      "title": "Canva launches Cora, one agent across its whole visual suite",
+      "summary": "Cora takes on whole projects rather than single tasks — presentations, docs, sheets, whiteboards, websites, video and social posts — replacing a dozen task-specific assistants with one agent. It rolls out to Free and Pro users in stages, and Canva says the rebuild cut its AI delivery costs by up to 95%.",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    },
+    {
+      "title": "Overland AI raises $360M at a $1.5B valuation for driverless military vehicles",
+      "summary": "Benchmark led the round, taking total funding to about $500M including roughly $60M of venture debt. OverDrive drives off-road vehicles without GPS and is deployed with the US Army, Marine Corps and special operations on contracts worth more than $230M.",
+      "source": "GeekWire",
+      "date": "2026-12-08",
+      "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "EconSecBench finds every frontier model loses money on business requests",
+          "summary": "The 48-scenario benchmark runs 2,880 agent-environment episodes across ten models on benign and adversarial business tasks. All ten lost money under adversarial interaction, at loss rates from 5.6% to 74.3%, and nine of ten also lost money in the genuine settings.",
+          "source": "arXiv",
+          "date": "2026-12-08",
+          "url": "https://arxiv.org/abs/2612.12320"
+        },
+        {
+          "title": "Dolos hides prompt injections inside images behind an attacker-chosen trigger",
+          "summary": "The adversarial image lies dormant until its trigger phrase appears, then hijacks the agent. A defender who holds the image, knows it is malicious and queries the target model directly recovered the payload in only 6% of cases, against 77-81% for plain-text attacks.",
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.11588"
+        },
+        {
+          "title": "BLADE cuts N:M compression search to a fraction of the GPU cost",
+          "summary": "The method recasts whole-model pruning as block-local Gumbel-softmax mask searches trained against dense-model outputs, so each block absorbs upstream error. It matches MaskLLM's 2:4 accuracy with about 26x less GPU memory and 49x fewer GPU-hours, and at 4:8 beats the strongest baseline by 2-3.5 points on every model.",
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.12170"
+        },
+        {
+          "title": "DejaVuBench: agent memory does not survive ultra-long horizons",
+          "summary": "Six task suites push single runs to 6-35M new tokens, far past a 1M-token context. Across nine frontier and open-weight models, external memory cut exploration cost without lifting task success, and memory-based self-improvement failed to beat independent sampling.",
+          "source": "Hugging Face papers",
+          "date": "2026-12-07",
+          "url": "https://huggingface.co/papers/2612.10884"
+        },
+        {
+          "title": "AutoSim has coding agents write readable physics simulators from raw measurements",
+          "summary": "Programmatic regression replaces black-box fitting with programs an agent writes, runs and revises against data. AutoSim had the lowest median prediction error on 9 of 20 physical datasets, and an audit found the generated solvers readable, executable and editable.",
+          "source": "arXiv",
+          "date": "2026-12-07",
+          "url": "https://arxiv.org/abs/2612.11280"
+        }
+      ],
+      "image": "images/section_research-papers_2026-12-09.jpg"
+    },
+    {
+      "title": "Open Source & Models",
+      "items": [
+        {
+          "title": "BLIP-3D opens the recipe, data and weights for unified 3D generation",
+          "summary": "One 3D diffusion transformer, conditioned on dense visual plus vision-language features, handles text-to-3D, image-to-3D and multi-view-to-3D. The release ships 1.92M training-ready assets, per-part material descriptions, code and weights under a non-commercial licence; annotators preferred it in 60% of image-to-3D and 67% of text-to-3D comparisons.",
+          "source": "@_akhaliq",
+          "date": "2026-12-08",
+          "url": "https://x.com/_akhaliq/status/2130220256451084794"
+        },
+        {
+          "title": "Nous Research takes Hermes Agent out of beta at 1.0.0",
+          "summary": "Version 1.0.0 unifies local machines, remote servers and Hermes Cloud with multi-machine group chats, permissioned desktop access for cloud agents and local-to-cloud migration. Prompt caching cuts API spend about 15%, and the installer update is roughly 50x faster.",
+          "source": "@NousResearch",
+          "date": "2026-12-09",
+          "url": "https://x.com/NousResearch/status/2130395444509323555"
+        },
+        {
+          "title": "WorldBind paints world coordinates as colour to fix 4D scene composition",
+          "summary": "The model takes paired RGB and XYZ inputs so shared world coordinates link the guidance video to each reference image, and trains only on monocular video through cross-time reprojection. One model covers six tasks, beats specialised methods on camera retargeting and motion editing, and an LLM agent helps author scenes in Blender.",
+          "source": "@_akhaliq",
+          "date": "2026-12-08",
+          "url": "https://x.com/_akhaliq/status/2130428108163719498"
+        }
+      ],
+      "image": "images/section_open-source-models_2026-12-09.jpg"
+    },
+    {
+      "title": "YouTube & Video",
+      "items": [
+        {
+          "title": "Bloomberg: AI breakthroughs are outpacing digital security defenses",
+          "summary": "A Bloomberg Technology segment on how fast capability gains are creating new threats to digital security infrastructure.",
+          "source": "YouTube — Bloomberg Technology",
+          "date": "2026-12-08",
+          "url": "https://www.youtube.com/watch?v=Z2oHGckkaks"
+        },
+        {
+          "title": "Bloomberg: Amazon's warehouse robot revolution is just beginning",
+          "summary": "Bloomberg Technology looks at Amazon's expanding warehouse robotics program and argues the automation push is still early.",
+          "source": "YouTube — Bloomberg Technology",
+          "date": "2026-12-08",
+          "url": "https://www.youtube.com/watch?v=WeHaVY7zSWE"
+        }
+      ],
+      "image": "images/section_youtube-video_2026-12-09.jpg"
+    },
+    {
+      "title": "Hardware & Robotics",
+      "items": [
+        {
+          "title": "SK hynix weighs putting inference math on the HBM base die",
+          "summary": "Industry sources say the next-generation design would handle simple multiply-accumulate operations in memory while the GPU keeps the complex work, with commercialization targeted around 2030. Software compilers and a standard programming model are named as the prerequisites.",
+          "source": "Chosun Ilbo",
+          "date": "2026-12-08",
+          "url": "https://www.chosun.com/english/industry-en/2026/12/08/Z7J2XZLWAZCEJGCB5CIKRMKJSI/"
+        },
+        {
+          "title": "CXMT starts HBM3E mass production with yields estimated near 25-40%",
+          "summary": "DIGITIMES, citing a Morgan Stanley note, puts the November start at roughly 40% initial yield; Nomura estimates final-inspection yield near 25%. Customer qualification and shipment volumes for Chinese HBM remain unconfirmed.",
+          "source": "XenoSpectrum",
+          "date": "2026-12-08",
+          "url": "https://xenospectrum.com/en/cxmt-hbm3e-yield-customer-shipments/"
+        },
+        {
+          "title": "NVIDIA claims up to 10x per-GPU throughput on Vera Rubin for coding agents",
+          "summary": "Early SGLang benchmarks put Amazon's 1.1T-parameter Ergo at up to 89,500 tokens per second per GPU on Vera Rubin NVL72, against 58,500 on GB300 NVL72. NVIDIA's own figures hold only at the high-interactivity end of the workload.",
+          "source": "NVIDIA Technical Blog",
+          "date": "2026-12-08",
+          "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/"
+        },
+        {
+          "title": "Tensor Robocar reaches series production in Vietnam with eight Thor chips aboard",
+          "summary": "The first production-grade Level 4 Robocars came off VinFast's Hai Phong line after a November 28 start of production, with indoor and outdoor sensor calibration before shipping. The vehicle carries eight Blackwell-based DRIVE AGX Thor chips, five lidars, 17 cameras and six radars, with UAE deliveries planned for early 2027.",
+          "source": "Robotics.world",
+          "date": "2026-12-08",
+          "url": "https://robotics.world/news/tensor-robocar-production-vinfast"
+        },
+        {
+          "title": "Johns Hopkins humanoid works an eight-hour shift without overheating",
+          "summary": "A thermally aware controller plus a safety filter let the physical robot finish 17 tasks across eight hours without falling or cooking a motor, by combining learned body dynamics with a physics-based thermal model and a conformal-prediction deployment monitor.",
+          "source": "Robotics.world",
+          "date": "2026-12-08",
+          "url": "https://robotics.world/news/jhu-beat-it-humanoid-eight-hour-test"
+        }
+      ],
+      "image": "images/section_hardware-robotics_2026-12-09.jpg"
+    },
+    {
+      "title": "Tools & Startups",
+      "items": [
+        {
+          "title": "Meta brings its personal agent Muse to the EU",
+          "summary": "Muse runs on the Muse Spark model and is available to users 18+ on iOS, Android and muse.ai, with local connector partners for shopping and booking. Every user gets an isolated cloud VM, and actions require approval before they run.",
+          "source": "Meta",
+          "date": "2026-12-08",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+        },
+        {
+          "title": "QuickBooks arrives inside Claude as an approved-action plugin",
+          "summary": "The MCP plugin sets up books, categorizes transactions, reconciles accounts and pulls profit-and-loss reports in conversation, proposing changes the user approves before they post. It and a companion Intuit Accountant Suite plugin are US-only for now.",
+          "source": "Anthropic",
+          "date": "2026-12-08",
+          "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+        },
+        {
+          "title": "Roblox starts rolling Build out to US players",
+          "summary": "Build turns a typed idea into a playable game, and on mobile players can point at objects, sketch layouts or talk to agents while walking through the world they are building. The US rollout is staged, with global availability planned for 2027.",
+          "source": "Roblox",
+          "date": "2026-12-08",
+          "url": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond"
+        },
+        {
+          "title": "NOFire opens a control room for governing agents in production",
+          "summary": "Announced at Black Hat Europe, Control Room centralizes permissions, human approvals, audit trails and outcome verification, while Brig Enterprise gives each agent an isolated sandbox whose restrictions are enforced outside the agent itself. Private beta, built on NOFire's Apache-2.0 Brig sandbox.",
+          "source": "NOFire",
+          "date": "2026-12-08",
+          "url": "https://www.nofire.ai/newsroom/control-room-brig-enterprise-launch"
+        },
+        {
+          "title": "Concept exits stealth with Operator, an agent you hire for a job",
+          "summary": "Operator onboards like a new hire — job description, first-month goals, Slack and email access — and works on what matters to the business instead of waiting for assignments. It runs on Concept's Opera-1 model, and the launch came with an $18M seed led by Andreessen Horowitz.",
+          "source": "Concept",
+          "date": "2026-12-08",
+          "url": "https://concept.dev/blog/introducing-operator"
+        }
+      ],
+      "image": "images/section_tools-startups_2026-12-09.jpg"
+    },
+    {
+      "title": "Italia AI Spotlight",
+      "items": [
+        {
+          "title": "Cato reaches 175 clients and €1M ARR reading Italy's public tenders",
+          "summary": "Founded in September 2025, the Milan startup uses AI to read procurement notices and help companies prepare bids. After a €6M round in September it reports about 175 clients and €1M in ARR, and is studying expansion into markets such as Germany.",
+          "source": "StartupItalia",
+          "date": "2026-12-08",
+          "url": "https://startupitalia.eu/startup/ora-la-burocrazia-delle-gare-dappalto-puo-essere-affrontata-con-lai-cato-e-come-se-fosse-un-collega-quasi-200-le-aziende-che-ci-hanno-scelto/"
+        },
+        {
+          "title": "DRIMZ AI signs a multi-year AI partnership with the Prato Nevoso ski resort",
+          "summary": "The Genoa startup will build digital infrastructure linking data, processes and business functions across the Piedmont resort, covering joint R&D, proprietary technology and staff training from the 2026-2027 season.",
+          "source": "StartupItalia",
+          "date": "2026-12-08",
+          "url": "https://startupitalia.eu/tech/prato-nevoso-intelligenza-artificiale/"
+        },
+        {
+          "title": "Sardinia's Xference wins the ANGI innovation award for private inference",
+          "summary": "Cagliari-based Xference took the Premio ANGI — Oscar dell'Innovazione in the space technologies and enterprise AI category for an inference stack that runs only in certified Italian data centres, with an on-premise option. It previously raised a €700K pre-seed.",
+          "source": "The Intelligent",
+          "date": "2026-12-08",
+          "url": "https://theintelligent.it/tecnologia/2026/la-startup-sarda-xference-vince-loscar-dellinnovazione-angi-linfrastruttura-di"
+        },
+        {
+          "title": "Now Vision lands in Cemex Ventures' Top 50 ConTech list",
+          "summary": "The Pescara startup's agents compare 360-degree site images against plans, cost estimates and schedules, cutting reporting time by up to 80%. It follows a €2M pre-seed led by Techshop Capital with CDP Venture Capital.",
+          "source": "ItaliaOggi",
+          "date": "2026-12-08",
+          "url": "https://www.italiaoggi.it/economia-e-politica/now-vision-tra-le-top-startup-globali-innovazione-nei-cantieri-ckqcy765"
+        }
+      ],
+      "image": "images/section_italia-ai-spotlight_2026-12-09.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "Mecka raises $126M at $1.4B, two months after its Series B",
+          "summary": "Lightspeed led the Series C for the New York company, which sells egocentric video and sensor data for training humanoid robots and industrial machinery models to major AI labs. It says it passed $100M in annualized run-rate revenue and expects $300M by year-end.",
+          "source": "TechCrunch",
+          "date": "2026-12-08",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+        },
+        {
+          "title": "White Circle raises $60M at a $500M valuation for real-time agent supervision",
+          "summary": "DST Global Partners led the Series A for the Paris company, less than seven months after its seed. Its model-agnostic layer red-teams models and checks every message and tool call against a customer's own rules while agents run; Lovable already uses it in production.",
+          "source": "Tech.eu",
+          "date": "2026-12-08",
+          "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/"
+        },
+        {
+          "title": "Epana launches with $118M to hunt durable remissions in autoimmune disease",
+          "summary": "Dimension Capital, Perceptive Advisors and Hummingbird Ventures led the Series A for the San Francisco biotech, which uses AI and proprietary data to target autoimmune and chronic inflammatory conditions while leaving healthy immune cells alone.",
+          "source": "Fierce Biotech",
+          "date": "2026-12-08",
+          "url": "https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m"
+        },
+        {
+          "title": "Reflexivity raises $52M Series C led by the London Stock Exchange Group",
+          "summary": "The round roughly doubles the New York startup's $30M Series B and grants LSEG exclusivity against direct financial-data competitors. Its AI research agents for trading desks sit on a proprietary knowledge graph mapping millions of company, supply chain and market relationships.",
+          "source": "GlobeNewswire",
+          "date": "2026-12-08",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html"
+        }
+      ],
+      "image": "images/section_money-markets_2026-12-09.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "meta": "TypeScript · 62.2k ★ · +398 today"
+        },
+        {
+          "name": "helm/helm",
+          "url": "https://github.com/helm/helm",
+          "meta": "Go · 30.7k ★ · +23 today"
+        },
+        {
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "meta": "Python · 10.0k ★ · +1709 today"
+        },
+        {
+          "name": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "meta": "TypeScript · 83.4k ★ · +129 today"
+        },
+        {
+          "name": "prettier/prettier",
+          "url": "https://github.com/prettier/prettier",
+          "meta": "JavaScript · 52.7k ★ · +19 today"
+        },
+        {
+          "name": "fluxcd/flux2",
+          "url": "https://github.com/fluxcd/flux2",
+          "meta": "Go · 8.7k ★ · +13 today"
+        },
+        {
+          "name": "rohitg00/ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "meta": "Python · 82.4k ★ · +219 today"
+        },
+        {
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "meta": "TypeScript · 21.5k ★ · +1187 today"
+        },
+        {
+          "name": "elastic/elasticsearch",
+          "url": "https://github.com/elastic/elasticsearch",
+          "meta": "Java · 79.1k ★ · +18 today"
+        },
+        {
+          "name": "nodejs/node",
+          "url": "https://github.com/nodejs/node",
+          "meta": "JavaScript · 123.7k ★ · +45 today"
+        },
+        {
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "meta": "Rust · 13.1k ★ · +1409 today"
+        },
+        {
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "meta": "Python · 9.2k ★ · +714 today"
+        },
+        {
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "meta": "Python · 82.5k ★ · +465 today"
+        },
+        {
+          "name": "rancher/rancher",
+          "url": "https://github.com/rancher/rancher",
+          "meta": "Go · 26.2k ★ · +14 today"
+        },
+        {
+          "name": "goharbor/harbor",
+          "url": "https://github.com/goharbor/harbor",
+          "meta": "Go · 30.0k ★ · +24 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "name": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "meta": "Qwen4 MoE, 3B active params, multimodal, Apache 2.0"
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "meta": "GGUF quants of Qwen4 MoE for local inference, 17M downloads"
+        },
+        {
+          "name": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "meta": "1.1T MoE coding model, custom licence"
+        },
+        {
+          "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "meta": "Abliterated uncensored Qwen4 GGUF for llama.cpp"
+        },
+        {
+          "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "meta": "Mixed-precision quantisation study of Qwen4 MoE"
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "meta": "3.3B vision-language model for SVG generation, MIT"
+        },
+        {
+          "name": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "meta": "26B looped MoE, image-text-to-text, Apache 2.0"
+        },
+        {
+          "name": "CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "meta": "2B open ASR, 14 languages, word timestamps, Apache 2.0"
+        },
+        {
+          "name": "openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "meta": "15B MoE with 2.5B active, long-context, Apache 2.0"
+        },
+        {
+          "name": "google/medgemma-2-E4B-it",
+          "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+          "meta": "8B medical Gemma 4, any-to-any, gated licence"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Meta: Muse Ember 1.1 (free)",
+          "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint 1.1 (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Recursive: Flint Latest (free)",
+          "url": "https://openrouter.ai/~recursive/flint-latest:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-12-09",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Muse Ember 1.1 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "muse-ember-1.1-free"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "seaglass-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-40b-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "SubQ Savant 1.4 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "subq-savant-1.4-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "Claude Fable 5.2 helped a PhD student find a dwarf planet candidate in TESS data",
+      "source": "@AnthropicAI",
+      "date": "2026-12-09",
+      "url": "https://x.com/AnthropicAI/status/2130380794904317956"
+    },
+    {
+      "title": "LoopMax accelerates looped transformers 9.9x with depth-wise speculative decoding",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11533"
+    },
+    {
+      "title": "RoboCommons turns user-specified behaviours into reusable robot evaluations",
+      "source": "arXiv",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.12064"
+    },
+    {
+      "title": "D-Robotics passes 10M robot chip shipments and previews its Sunrise 7 lineup",
+      "source": "RobotToday",
+      "date": "2026-12-08",
+      "url": "https://robottoday.com/industry-briefing/d-robotics-reports-more-than-10-million-chip-shipments-and-introduces-agentic-making/19957"
+    },
+    {
+      "title": "AGIBOT puts Genie G2 humanoids inline on a Nanjing chip packaging line",
+      "source": "RobotHOT",
+      "date": "2026-12-08",
+      "url": "https://www.robothot.com/agibots-jingling-g2-robots-deployed-on-huatian-technology-chip-packaging-and-testing-line"
+    },
+    {
+      "title": "Highway 9 launches an NVIDIA Aerial fabric for industrial robot fleets",
+      "source": "AtomLog",
+      "date": "2026-12-08",
+      "url": "https://atomlog.ai/flash/AL-F-261209-33"
+    },
+    {
+      "title": "Inco AI raises $45M seed to tune inference with agents",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    },
+    {
+      "title": "Formal raises $35M Series A from a16z to enforce least privilege for agents",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+    },
+    {
+      "title": "Obin raises $28M to put governed agents inside financial institutions",
+      "source": "Axios",
+      "date": "2026-12-08",
+      "url": "https://www.axios.com/pro/fintech-deals/2026/12/08/obin-28m-automate-financial-workflows"
+    },
+    {
+      "title": "Opmed raises $30M to put agents on hospital scheduling",
+      "source": "The Next Web",
+      "date": "2026-12-08",
+      "url": "https://thenextweb.com/news/opmed-30m-series-b-hospital-ai-agents"
+    },
+    {
+      "title": "Minimail is an open-source Gmail client built for several accounts and agents",
+      "source": "Hacker News",
+      "date": "2026-12-08",
+      "url": "https://news.ycombinator.com/item?id=50807502"
+    },
+    {
+      "title": "Hotline lets you text your local Claude Code or Codex from a phone",
+      "source": "Hacker News",
+      "date": "2026-12-08",
+      "url": "https://news.ycombinator.com/item?id=50813415"
+    }
+  ],
+  "spiked": {
+    "low signal": 7,
+    "out of window": 1,
+    "duplicate url": 2,
+    "same story": 6,
+    "already ran": 8
+  }
+}
