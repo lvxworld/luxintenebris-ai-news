@@ -4,210 +4,6 @@
   },
   "headlines": [
     {
-      "text": "RedMagic 12 Pro+ launches in China with Snapdragon 8 Elite Extreme Gen 6",
-      "source": "Gagadget",
-      "date": "2026-10-16",
-      "issue": 113
-    },
-    {
-      "text": "Ubuntu 26.10 'Stonking Stingray' ships with GNOME 51 and Rust coreutils",
-      "source": "Product Hunt",
-      "date": "2026-10-16",
-      "issue": 113
-    },
-    {
-      "text": "OpenMuse debuts as a self-hostable open-source AI assistant",
-      "source": "Product Hunt",
-      "date": "2026-10-16",
-      "issue": 113
-    },
-    {
-      "text": "withHuman adds open-source human approval checkpoints to agent workflows",
-      "source": "Product Hunt",
-      "date": "2026-10-16",
-      "issue": 113
-    },
-    {
-      "text": "Taiwan prepares to curb AI chip exports to China as part of US trade deal",
-      "source": "StartupHub.ai",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Reflection AI open-sources Beam: Apache 2.0 501B MoE for coding agents",
-      "source": "@togethercompute",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Li Auto's chip unit Machxin secures $243M for 5nm automotive AI processor",
-      "source": "Tech Startups",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Mosaic: RL across sessions, not just trajectories",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "MAI-Gym: open all-in-one platform for GUI agent evaluation and RL training",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "OpenGCUA builds a fully open stack for generalist computer use",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Intern Lumina U2 unifies understanding and generation in one diffusion LLM",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Speculative Forcing speeds autoregressive video generation 1.5x",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Llmspeed \u2014 feel how fast a local LLM runs before you buy the hardware",
-      "source": "Hacker News",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Fakeipedia \u2014 Wikipedia for worlds that don't exist",
-      "source": "Hacker News",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Twain \u2014 a diff viewer like Meld, for the age of AI",
-      "source": "Hacker News",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "CtxWise \u2014 MCP schema tree-shaker and firewall for Claude and Codex",
-      "source": "Hacker News",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Rugsnare documents MCP contract drift: agents following instructions you never approved",
-      "source": "Hacker News",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Italy's first quantum supercomputer Volta B1 inaugurated in Como",
-      "source": "AI4Business",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "AI Act: Italy's enforcement powers, procedures and sanctions take effect October 23",
-      "source": "AI4Business",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Italian cloud market hits \u20ac9.48 billion in 2026, driven by AI",
-      "source": "AI4Business",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Two out of three Italian SMEs still don't use AI in a structured way",
-      "source": "AI4Business",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Mueon raises $65M Series A for modular 'Cubelets' computing platform",
-      "source": "Tech Startups",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "North.cloud raises $60M Series B to automate cloud and AI spend",
-      "source": "Tech Startups",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Construction robotics startup Origin discloses $20M as it exits stealth",
-      "source": "Tech Startups",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Nvidia employee detained in Taiwan over AI chip smuggling to China",
-      "source": "i6eal",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Memory stocks slide as Samsung, SK hynix lose 22-26% in five days on Chinese competition",
-      "source": "TechOra",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "MCP Router \u2014 a self-built proxy for Claude Code after benchmarking 6 MCP proxies",
-      "source": "Hacker News",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "TensorPix real-estate video maker \u2014 house walkthrough videos from photos only",
-      "source": "TensorPix",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "100kb-SDK \u2014 client-side WASM image and PDF optimizer to cut S3 bills",
-      "source": "Hacker News",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Pogi \u2014 AWS, Google Cloud and Azure on your machine, in one binary",
-      "source": "Hacker News",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "CoWorld Reasoner: agentic multimodal reasoning with an evolving video world model harness",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "Waypoint-OPD: transferring RL-induced policy shifts via gated on-policy distillation",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "SCOPE: semantic bounded credit optimization for prompt engineering in text-to-image generation",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
-      "text": "SWE-at-Scale: scalable issue synthesis from historical bug fixes",
-      "source": "arXiv",
-      "date": "2026-10-17",
-      "issue": 114
-    },
-    {
       "text": "DeepSeek-V4.1-Flash-1017 lands as a same-price Pareto update with MIT weights",
       "source": "Hacker News",
       "date": "2026-10-18",
@@ -12002,6 +11798,210 @@
       "source": "HuggingFace",
       "date": "2026-12-12",
       "issue": 170
+    },
+    {
+      "text": "OpenAI publishes 12 mathematics papers claiming solutions to open problems",
+      "source": "kimmonismus (X)",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Huawei says it shipped more than 1 million Ascend AI products in 2026",
+      "source": "The Next Web",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Google DeepMind posts roughly 4 million lines of machine-checkable proof code",
+      "source": "ZryMiller (X)",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Two-thirds of planned Texas data centers have no customer, ERCOT audit finds",
+      "source": "Tom's Hardware",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Iconiq raises $5.66B for its eighth flagship venture fund",
+      "source": "Startup Researcher",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "B-MEM grounds agent skill use in an explicit belief state",
+      "source": "HuggingFace",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Steer-S1 scales steerable world-action models for robots",
+      "source": "HuggingFace",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "WM4VLA forecasts the next frame to keep real-time robots in sync",
+      "source": "HuggingFace",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "EfficientStream runs an hour of live video on a phone at 8% battery",
+      "source": "HuggingFace",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Proof or Hack? a test for verifier hacks that spread between agents",
+      "source": "HuggingFace",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Aleph Alpha releases Bienenelfe-Mini, an 11.9B MoE with 0.65B active",
+      "source": "Hugging Face",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "FM-Pochi-32B is a fully open 32B model that clears IMO bronze",
+      "source": "tonnyzhou (X)",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Ant Group's inclusionAI refreshes Realtime-Venus, an Apache 2.0 audio-video model",
+      "source": "Hugging Face",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Zen 7 Coder 35B-A3B ships in NVFP4 for Blackwell under Apache 2.0",
+      "source": "Hugging Face",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "LG Display shows a face panel built for humanoid robots, taking a CES 2027 award",
+      "source": "MoneyToday",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Analysts name xAI as Broadcom's unidentified fifth custom AI chip customer",
+      "source": "24/7 Wall St.",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "HyperAccel raises its inference card price by up to 50% as DRAM costs surge",
+      "source": "The Elec",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Chieftek ships its first cleanroom humanoids this month",
+      "source": "Buy My Robots",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "ManyCoreSoft fits 16 FuriosaAI NPUs in a liquid-cooled server at PUE 1.16",
+      "source": "Die Signal",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "GitHub Copilot adds decision models for cheap routing and classification",
+      "source": "GitHub Changelog",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "ClangNotch puts coding-agent monitoring in the macOS notch",
+      "source": "Hacker News",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "HV is a terminal multiplexer aimed at agents, native on Windows",
+      "source": "Hacker News",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "TracePcap pairs Suricata with a local LLM for packet-capture forensics",
+      "source": "Hacker News",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Flashion's Mercurio searches boutiques that never had an online catalogue",
+      "source": "BreakingTech",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Cogit AI unveils Wuin, a network of personal knowledge agents",
+      "source": "iHAL",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "xAI discloses Grok 1.6T's training mix: over 10 trillion text tokens and a billion images",
+      "source": "fujita_mika_ai (X)",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Paul Triolo argues open-weight capability is outpacing the safety work around it",
+      "source": "pstAsiatech (X)",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "David Sacks escalates his regulatory-capture fight with Anthropic into the press",
+      "source": "thetect0nic (X)",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "A developer hands an entire open-source release to Astra: 26 PRs merged, macOS build signed",
+      "source": "nilsgroove (X)",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "MubitLabs releases a 7.6B Rust coding model built with weight-space programming",
+      "source": "Hugging Face",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Substrate opens a workspace where humans and agents share the same messages and tasks",
+      "source": "Hacker News",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Weaver launches a proactive email and messaging agent",
+      "source": "Product Hunt",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Advantest runs Grace Blackwell inference inside the chip test cell",
+      "source": "Chip Dispatch",
+      "date": "2026-12-13",
+      "issue": 171
+    },
+    {
+      "text": "Can coding agents build a search engine? Search-Engine Bench says not yet",
+      "source": "Hugging Face",
+      "date": "2026-12-13",
+      "issue": 171
     }
   ]
 }
