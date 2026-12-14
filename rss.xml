@@ -6,11 +6,18 @@
     <description>A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.</description>
     <language>en</language>
     <atom:link href="https://luxintenebris.news/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
-      <title>Lux in Tenebris — AI dispatches · December 13, 2026 — No. 171</title>
+      <title>Lux in Tenebris — AI dispatches · December 14, 2026 — No. 172</title>
       <link>https://luxintenebris.news/</link>
       <guid isPermaLink="true">https://luxintenebris.news/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A PaddlePaddle developer posted, then deleted, bug-report lines describing a training run on an unnamed &amp;quot;B30Z&amp;quot; cluster whose specs match Nvidia&amp;#x27;s B300: 275GB per chip, SM 10.3 compute. At eight GPUs per node across 768 servers that is roughly three times the 2,048 H800s DeepSeek used for V3. Baidu appears to have trained ERNIE-5.5-Omni-Flash on the hardware, which U.S. export controls bar Nvidia from selling into China.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"&gt;Huawei to detail a 4,096-bit custom HBM stack at ISSCC 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/ylecun/status/2132046597387178193"&gt;LeCun says AMI Labs raised $1B to turn JEPA research into systems&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Lux in Tenebris — AI dispatches · December 13, 2026 — No. 171</title>
+      <link>https://luxintenebris.news/archive/2026-12-13/</link>
+      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-12-13/</guid>
       <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;OpenAI has released twelve mathematics papers that it says settle several long-standing open problems, including an extended form of the Riemann hypothesis and the abc conjecture, both among the hardest unsolved questions in the field. No independent verification has been published yet: treat these as claims until mathematicians have checked them.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"&gt;Huawei says it shipped more than 1 million Ascend AI products in 2026&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/ZryMiller/status/2131853290669568100"&gt;Google DeepMind posts roughly 4 million lines of machine-checkable proof code&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher"&gt;Two-thirds of planned Texas data centers have no customer, ERCOT audit finds&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.startupresearcher.com/news/iconiq-raises-us-5-66-billion-for-new-flagship-venture-fund"&gt;Iconiq raises $5.66B for its eighth flagship venture fund&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-26/</guid>
       <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;Nous Research posted a high-engagement announcement (340K+ views) launching the next version of Hermes, highlighting voice mode and a dual-track approach with base and fine-tuned variants. The team stressed that no official mobile apps are in any app store yet, and that Hermes-branded third-party downloads are scams — legitimate projects do not use the Hermes branding.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.techpowerup.com/354110/geforce-unlocked-modders-boost-rtx-20-rtx-30-and-rtx-40-compute-performance-by-up-to-2x"&gt;GeForce Unlocked: modders boost RTX 20/30/40 compute performance by up to 2x&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lux in Tenebris — AI dispatches · October 25, 2026 — No. 122</title>
-      <link>https://luxintenebris.news/archive/2026-10-25/</link>
-      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-10-25/</guid>
-      <pubDate>Sun, 25 Oct 2026 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;DeepSeek open-sourced DeepInfer, the Apache-2.0 inference engine behind DeepSeek-V4.1-Flash, and within days vLLM and SGLang integrated its open MoE kernels and now claim parity or better — up to 1.04x prefill and +7.4% decode on GB300 clusters. SGLang ships a complete production serving stack with a reproducible benchmark guide. The open ecosystem is closing the gap faster than anyone expected.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.therobotreport.com/eka-robotics-raises-150m-scale-vision-force-action-model-robots/"&gt;Eka Robotics raises $150M Series A to scale its vision-force-action model for robots&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.therobotreport.com/unitree-shares-down-53-from-ipo-debut/"&gt;Unitree shares down 53% from Shanghai IPO debut&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.producthunt.com/products/1password"&gt;1Password for Agents lets AI sign in without ever seeing your passwords&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
