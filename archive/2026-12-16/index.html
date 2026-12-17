@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LVX IN TENEBRIS — AI dispatches · December 16, 2026</title>
+  <meta name="description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.">
+  <!-- Link previews (Telegram, X, Slack, iMessage).
+       Telegram caches previews per URL, so the daily notification links carry
+       ?ed=<issue>; these tags make the card explicit instead of relying on the
+       <title> fallback. og:image points at today's lead illustration, so a day
+       with no images simply yields a card with no picture. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LVX IN TENEBRIS">
+  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · December 16, 2026 — No. 174">
+  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 174, 99 stories.">
+  <meta property="og:url" content="https://luxintenebris.news/">
+  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-12-16.jpg">
+  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the December 16, 2026 edition">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · December 16, 2026 — No. 174">
+  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 174, 99 stories.">
+  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-12-16.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Lux in Tenebris — AI dispatches" href="/rss.xml">
+  <link rel="canonical" href="https://luxintenebris.news/">
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* ── Podcast Pill (inline player) ──────────── */
+.podcast-pill {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+.podcast-pill .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--type);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  transition: border-color .25s ease, color .25s ease;
+}
+.podcast-pill .pill-btn:hover {
+  border-color: var(--lux);
+  color: var(--lux);
+}
+.podcast-pill .pill-btn:focus-visible {
+  outline: 1px solid var(--lux);
+  outline-offset: 2px;
+}
+/* Playing state */
+.podcast-pill.is-playing .pill-btn {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+.podcast-pill .pill-wave {
+  flex-shrink: 0;
+  animation: pill-pulse 2s ease-in-out infinite;
+}
+.podcast-pill.is-playing .pill-wave {
+  animation: none;
+}
+.podcast-pill.is-playing .pill-wave .wave-bar {
+  animation: pill-bar 0.6s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes pill-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .65; }
+}
+@keyframes pill-bar {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
+.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
+.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
+.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
+.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
+.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
+.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
+.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
+.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
+/* Progress bar */
+.podcast-pill .pill-progress {
+  width: 100%;
+  height: 2px;
+  background: var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.podcast-pill.is-playing .pill-progress,
+.podcast-pill.is-paused .pill-progress {
+  opacity: 1;
+}
+.podcast-pill .pill-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--ember);
+  border-radius: 1px;
+  transition: width .3s linear;
+}
+/* Hide audio element */
+.podcast-pill .pill-audio {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+/* ── End Podcast Pill ──────────────────────── */
+</style>
+<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
+  <body>
+  <div class="container">
+
+  <header class="masthead">
+    <div class="topline"></div>
+    <div class="ears">
+      <span class="left">Est. MMXXVI</span>
+      <span class="right">No. 174 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="https://t.me/luxintenebrisnews" class="ar tg" target="_blank" rel="noopener" title="Join us on Telegram"><svg viewBox="0 0 24 24" class="tg-ico" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
+    </div>
+    <div class="nameplate">LVX IN <span class="lux">TENEBRIS</span></div>
+      <hr class="rule-double">
+      <div class="dateline">
+        <span>December 16, 2026</span>
+        <span class="dot">◆</span>
+        <span class="tag">AI dispatches from the dark</span>
+        <span class="dot">◆</span>
+        <span>99 stories</span>
+      </div>
+      <div class="devocracy-credit">Inference server generously provided by <a href="https://x.com/ivanfioravanti" target="_blank" rel="noopener">Devocracy</a> · lux (GLM-5.3 Flash EXL3)!</div>
+      <hr class="rule-thin">
+    </header>
+
+    
+
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="Vanta cuts 16% of staff despite strong revenue" data-b="Vanta, a San Francisco company that sells software helping businesses meet security and privacy standards, announced layoffs affecting 16% of its workforce, according to TechCrunch. The decision comes days after the company reached $400 million in annualized recurring revenue, the report said. Citing PitchBook data, TechCrunch noted the three-year-old firm employed more than 1,970 people, meaning the reduction would impact over 315 staff members.
+
+Chief executive Christina Cacioppo explained the move to employees by pointing to revenue per employee trending in an unfavorable direction. In a blog post cited by TechCrunch, she wrote that the company had modeled growth on the premise that hiring would generate revenue and that cutting staff would sacrifice it, but found the reverse held true as headcount doubled. She described overlapping teams and responsibilities across go-to-market, general and administrative, and engineering, product and design functions, saying the organization became slower and less empowered as it expanded.
+
+Cacioppo also argued that artificial intelligence now handles much of the work involved in building software, which she said calls for smaller, more focused engineering teams.
+
+TechCrunch reports Vanta has raised over $500 million to date, including a $150 million round the previous year that valued the startup at $4.15 billion.
+
+*Headcount as a proxy for capacity is a hard habit to break, and a CEO saying so out loud is rarer than the layoff itself.*
+
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"><span class="tih">Vanta cuts 16% of staff despite strong revenue</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Mountain Hardwear Discounts: 15% Off for December 2026" data-b="Outdoor gear from Mountain Hardwear tends to be expensive, and WIRED&#x27;s coupon roundup lays out several ways to pay less. According to WIRED, the brand has been a fixture in the outdoor world for more than thirty years and operates as a subsidiary of Columbia — described in the piece as the parent company&#x27;s &quot;little brother.&quot; Its catalog covers premium clothing and equipment built for mountain sports, including hiking apparel, backpacks and tents aimed at athletes and enthusiasts.
+
+The simplest discount, WIRED reports, comes from joining the brand&#x27;s mailing list: a 10% offer for email sign-ups alone, rising to 15% for shoppers who receive both emails and SMS texts. Subscribers also get word of new releases, collaborations and flash sales.
+
+A membership program is another route, according to WIRED. Members receive a 15% welcome promo code by email, free ground shipping in the 48 contiguous states, early access to promotions, extended cutoff dates for sales, and notifications about member-exclusive discounts during sales. WIRED also points to a 20% birthday coupon code for a next purchase, and notes that during sales members are alerted to bigger offers.
+
+*Editorial note: a coupon page is thin material for a tech daily, but the mechanics — email capture, paid membership, birthday perks — are a neat map of how outdoor brands price loyalty.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/mountain-hardwear-promo-codes/"><span class="tih">Mountain Hardwear Discounts: 15% Off for December 2026</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Dyson Discounts and Coupon Codes for December" data-b="WIRED has published a roundup of Dyson deals and coupon codes, aimed at shoppers who want the brand&#x27;s vacuums, hair tools or air purifiers without paying full price. According to WIRED, the company&#x27;s rotating offers are collected on its Dyson Deals Hub, with discounts changing weekly across product categories.
+
+Several concrete discounts are highlighted. Registering the serial number of a Dyson product already owned unlocks 15 percent off a next order, a perk WIRED describes as a reward for repeat customers rather than newcomers. A second route requires no existing device: shoppers can sign up with a mobile number through a pop-up on Dyson&#x27;s homepage, reply &quot;Y&quot; to the confirmation text, and receive a link containing a single-use code for 10 percent off. Subscribing to Dyson&#x27;s texts or email newsletters also surfaces exclusive sale events and new product releases.
+
+On the outlet side, WIRED reports refurbished vacuums, hair tools and air purifiers discounted up to 30 percent, inspected and restored with Dyson&#x27;s warranty, though with a shorter coverage window than new units. For gifts, the piece notes a delivery cutoff of 3pm EST on December 18 to arrive by December 24.
+
+*Italics take: the serial-number registration is the rare loyalty perk that costs nothing but a few minutes.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/dyson-cordless-vacuum-promo-code/"><span class="tih">Dyson Discounts and Coupon Codes for December</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Meta launches Muse in India weeks after barring rival agents from WhatsApp" data-b="Meta has introduced its AI agent Muse in India, according to TechCrunch, which notes the country is WhatsApp&#x27;s largest market with more than 500 million users. The launch follows the agent&#x27;s US debut by over three months and comes shortly after Meta blocked rival agents Instinct and Twin from WhatsApp. iOS users get access first, with Android — holding over 90% of the local smartphone market — to follow. Muse assists with shopping, briefings, schedules and email, and connects to tools including Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly and Spotify. Indian integrations cover delivery and retail such as Zomato, Swiggy, Blinkit, JioMart and BigBasket, travel and entertainment including MakeMyTrip, Paytm Travel and BookMyShow, plus cult.fit, Ultrahuman, Urban Company and Uber Parcel, with UPI accepted for payments. Subscriptions run ₹1,599 a month for the Power tier and ₹8,999 for Maximum, broadly matching US prices of $20 and $100; OpenAI&#x27;s Dots is included in ChatGPT Plus at ₹1,999 in India. Meta said Muse works on WhatsApp without the WhatsApp Business API, and VP of AI products Vishal Shah said each user gets a dedicated virtual machine, which must be scaled carefully. Muse replaces the Meta AI icon on WhatsApp, though Shah said Meta AI is staying. Instinct exited WhatsApp over its policies on third-party chatbots and moved to Signal, Telegram and its own standalone app, raising concern among Indian users. Sensor Tower estimates 35 million downloads and $3.1 million in net in-app revenue since September.
+
+*An agent that arrives after the drawbridge is pulled up tells you more about distribution power than about product quality.*
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"><span class="tih">Meta launches Muse in India weeks after barring rival agents from WhatsApp</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="LG Adds a Cyan LED to Its RGB LED TV Backlight for CES 2027" data-b="LG is preparing to show the next generation of its RGB LED televisions at CES 2027, and the most notable change is the addition of a cyan light source. According to The Verge, the 116-inch Quad Color Micro RGB AI MRGB99 will use a backlight built from LED chips combining red, green, blue, and cyan emitters, extending the three-color approach of the previous model. Those chips are described as 33 percent smaller than the ones used in LG&#x27;s 2026 sets, which allows more of them to be placed in the backlight matrix.
+
+Alongside the new backlight, LG is pairing an updated color filter. The company claims the set reaches up to 130 percent of the BT.2020 color space area, compared with up to 100 percent for its 2026 RGB LED models. The Verge notes that packing more LEDs into the matrix could increase the number of dimming zones and improve precision, potentially reducing color bleed and blooming.
+
+The MRGB99 is also set to become the first television certified by the Natural Colour System, an international color standard previously used mainly in architecture, paints, and interior design. LG says other 2027 MRGB models will receive the certification too, though it is unclear whether they share the cyan LEDs.
+
+*Adding a fourth emitter is a sensible engineering bet, though the real test is whether it visibly improves luma and color detail rather than just the spec sheet.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"><span class="tih">LG Adds a Cyan LED to Its RGB LED TV Backlight for CES 2027</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Vanta cuts 16% of staff despite strong revenue" data-b="Vanta, a San Francisco company that sells software helping businesses meet security and privacy standards, announced layoffs affecting 16% of its workforce, according to TechCrunch. The decision comes days after the company reached $400 million in annualized recurring revenue, the report said. Citing PitchBook data, TechCrunch noted the three-year-old firm employed more than 1,970 people, meaning the reduction would impact over 315 staff members.
+
+Chief executive Christina Cacioppo explained the move to employees by pointing to revenue per employee trending in an unfavorable direction. In a blog post cited by TechCrunch, she wrote that the company had modeled growth on the premise that hiring would generate revenue and that cutting staff would sacrifice it, but found the reverse held true as headcount doubled. She described overlapping teams and responsibilities across go-to-market, general and administrative, and engineering, product and design functions, saying the organization became slower and less empowered as it expanded.
+
+Cacioppo also argued that artificial intelligence now handles much of the work involved in building software, which she said calls for smaller, more focused engineering teams.
+
+TechCrunch reports Vanta has raised over $500 million to date, including a $150 million round the previous year that valued the startup at $4.15 billion.
+
+*Headcount as a proxy for capacity is a hard habit to break, and a CEO saying so out loud is rarer than the layoff itself.*
+
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"><span class="tih">Vanta cuts 16% of staff despite strong revenue</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Mountain Hardwear Discounts: 15% Off for December 2026" data-b="Outdoor gear from Mountain Hardwear tends to be expensive, and WIRED&#x27;s coupon roundup lays out several ways to pay less. According to WIRED, the brand has been a fixture in the outdoor world for more than thirty years and operates as a subsidiary of Columbia — described in the piece as the parent company&#x27;s &quot;little brother.&quot; Its catalog covers premium clothing and equipment built for mountain sports, including hiking apparel, backpacks and tents aimed at athletes and enthusiasts.
+
+The simplest discount, WIRED reports, comes from joining the brand&#x27;s mailing list: a 10% offer for email sign-ups alone, rising to 15% for shoppers who receive both emails and SMS texts. Subscribers also get word of new releases, collaborations and flash sales.
+
+A membership program is another route, according to WIRED. Members receive a 15% welcome promo code by email, free ground shipping in the 48 contiguous states, early access to promotions, extended cutoff dates for sales, and notifications about member-exclusive discounts during sales. WIRED also points to a 20% birthday coupon code for a next purchase, and notes that during sales members are alerted to bigger offers.
+
+*Editorial note: a coupon page is thin material for a tech daily, but the mechanics — email capture, paid membership, birthday perks — are a neat map of how outdoor brands price loyalty.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/mountain-hardwear-promo-codes/"><span class="tih">Mountain Hardwear Discounts: 15% Off for December 2026</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Dyson Discounts and Coupon Codes for December" data-b="WIRED has published a roundup of Dyson deals and coupon codes, aimed at shoppers who want the brand&#x27;s vacuums, hair tools or air purifiers without paying full price. According to WIRED, the company&#x27;s rotating offers are collected on its Dyson Deals Hub, with discounts changing weekly across product categories.
+
+Several concrete discounts are highlighted. Registering the serial number of a Dyson product already owned unlocks 15 percent off a next order, a perk WIRED describes as a reward for repeat customers rather than newcomers. A second route requires no existing device: shoppers can sign up with a mobile number through a pop-up on Dyson&#x27;s homepage, reply &quot;Y&quot; to the confirmation text, and receive a link containing a single-use code for 10 percent off. Subscribing to Dyson&#x27;s texts or email newsletters also surfaces exclusive sale events and new product releases.
+
+On the outlet side, WIRED reports refurbished vacuums, hair tools and air purifiers discounted up to 30 percent, inspected and restored with Dyson&#x27;s warranty, though with a shorter coverage window than new units. For gifts, the piece notes a delivery cutoff of 3pm EST on December 18 to arrive by December 24.
+
+*Italics take: the serial-number registration is the rare loyalty perk that costs nothing but a few minutes.*
+
+*— Written by AI (lux)*" data-s="wired.com" data-u="https://www.wired.com/story/dyson-cordless-vacuum-promo-code/"><span class="tih">Dyson Discounts and Coupon Codes for December</span> <span class="tis">— wired.com</span></div><div class="ti" onclick="openArt(this)" data-h="Meta launches Muse in India weeks after barring rival agents from WhatsApp" data-b="Meta has introduced its AI agent Muse in India, according to TechCrunch, which notes the country is WhatsApp&#x27;s largest market with more than 500 million users. The launch follows the agent&#x27;s US debut by over three months and comes shortly after Meta blocked rival agents Instinct and Twin from WhatsApp. iOS users get access first, with Android — holding over 90% of the local smartphone market — to follow. Muse assists with shopping, briefings, schedules and email, and connects to tools including Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly and Spotify. Indian integrations cover delivery and retail such as Zomato, Swiggy, Blinkit, JioMart and BigBasket, travel and entertainment including MakeMyTrip, Paytm Travel and BookMyShow, plus cult.fit, Ultrahuman, Urban Company and Uber Parcel, with UPI accepted for payments. Subscriptions run ₹1,599 a month for the Power tier and ₹8,999 for Maximum, broadly matching US prices of $20 and $100; OpenAI&#x27;s Dots is included in ChatGPT Plus at ₹1,999 in India. Meta said Muse works on WhatsApp without the WhatsApp Business API, and VP of AI products Vishal Shah said each user gets a dedicated virtual machine, which must be scaled carefully. Muse replaces the Meta AI icon on WhatsApp, though Shah said Meta AI is staying. Instinct exited WhatsApp over its policies on third-party chatbots and moved to Signal, Telegram and its own standalone app, raising concern among Indian users. Sensor Tower estimates 35 million downloads and $3.1 million in net in-app revenue since September.
+
+*An agent that arrives after the drawbridge is pulled up tells you more about distribution power than about product quality.*
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"><span class="tih">Meta launches Muse in India weeks after barring rival agents from WhatsApp</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="LG Adds a Cyan LED to Its RGB LED TV Backlight for CES 2027" data-b="LG is preparing to show the next generation of its RGB LED televisions at CES 2027, and the most notable change is the addition of a cyan light source. According to The Verge, the 116-inch Quad Color Micro RGB AI MRGB99 will use a backlight built from LED chips combining red, green, blue, and cyan emitters, extending the three-color approach of the previous model. Those chips are described as 33 percent smaller than the ones used in LG&#x27;s 2026 sets, which allows more of them to be placed in the backlight matrix.
+
+Alongside the new backlight, LG is pairing an updated color filter. The company claims the set reaches up to 130 percent of the BT.2020 color space area, compared with up to 100 percent for its 2026 RGB LED models. The Verge notes that packing more LEDs into the matrix could increase the number of dimming zones and improve precision, potentially reducing color bleed and blooming.
+
+The MRGB99 is also set to become the first television certified by the Natural Colour System, an international color standard previously used mainly in architecture, paints, and interior design. LG says other 2027 MRGB models will receive the certification too, though it is unclear whether they share the cyan LEDs.
+
+*Adding a fourth emitter is a sensible engineering bet, though the real test is whether it visibly improves luma and color detail rather than just the spec sheet.*
+
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"><span class="tih">LG Adds a Cyan LED to Its RGB LED TV Backlight for CES 2027</span> <span class="tis">— theverge.com</span></div></div></div>
+<div class="lead-zone">
+      <article class="lead">
+  <a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html" target="_blank" rel="noopener">
+    <img src="images/lead_2026-12-16.jpg" alt="" class="lead-image">
+    <div class="lead-grid">
+      <div class="lead-head">
+        <p class="kicker">China shipments paused</p>
+        <h1>Nvidia pauses China shipments of AI chips that comply with US export rules</h1>
+      </div>
+      <div class="lead-body">
+        <p class="deck">Nvidia told Chinese customers it is halting shipments of four AI products that fall inside US export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned December deliveries of the RTX Pro 5500 and a 256-card rack system, Reuters reports. The move reverses Nvidia's strategy of selling export-compliant hardware to China, where revenue from China- and Hong Kong-based customers reached $11.05 billion last quarter.</p>
+        <p class="byline"><span class="src">CNBC</span> · <span>2026-12-15</span> · <span class="more">Read the dispatch →</span></p>
+      </div>
+    </div>
+  </a>
+
+<div class="podcast-pill">
+  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
+    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
+      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
+      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
+      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
+      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
+    </svg>
+    <span class="pill-label">Podcast Pill</span>
+    <span class="pill-divider">·</span>
+    <span class="pill-show">The Divide</span>
+    <span class="pill-duration">0:57</span>
+  </button>
+  <audio class="pill-audio" preload="none">
+    <source src="podcasts/lead_2026-12-16.ogg" type="audio/ogg">
+  </audio>
+  <div class="pill-progress" aria-hidden="true">
+    <span class="pill-progress-bar"></span>
+  </div>
+</div>
+</article>
+
+    </div>
+
+    <div class="topstories">
+<article class="story">
+  <a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/" target="_blank" rel="noopener">
+    <h3>Google DeepMind launches Lyria 4, a music model built for section-level editing</h3>
+    <p>Lyria 4 builds a structural map of a song so creators can swap sections, change genre, edit stems or translate languages without regenerating the whole track. Outputs carry SynthID watermarks and it rolls out in Google Flow Music, the Gemini API, Google AI Studio and the Gemini app.</p>
+    <p class="byline"><span class="src">Google DeepMind</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener">
+    <h3>OpenAI shows GPT-6 Cyber rewriting exploits live against an NGINX server</h3>
+    <p>OpenAI published results of GPT-6 Cyber achieving code execution against a live NGINX HTTP/2 server under heavy load, rewriting its exploit after the first script failed, in a technique it calls 'dynamic weird machine programming'. It frames risk as exploit reliability times systems exposed times system importance, and says the demonstrated vulnerability was remediated.</p>
+    <p class="byline"><span class="src">OpenAI</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">
+    <h3>Google ships a proactive Gemini agent with a persistent Agent tab</h3>
+    <p>The new Gemini agent runs one continuous conversation across chat and background errands over Gmail, Calendar, Drive, Docs, Sheets and the web, with proactive morning briefs and live Activity progress. It starts free in the US, Canada, Australia and South Korea on mobile, web, macOS and Windows.</p>
+    <p class="byline"><span class="src">Google</span> · 2026-12-15</p>
+  </a>
+</article>
+
+</div>
+
+
+    <div class="sections">
+      <section class="section">
+  <div class="section-head">
+    <h2>Research &amp; Papers</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_research-papers_2026-12-16.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://huggingface.co/papers/2612.24780" target="_blank" rel="noopener">
+    <h4>Unlimited SVG Works trains a 3B model to turn images into layered SVG</h4>
+    <p>A 3B-parameter mixture-of-experts model with 0.5B active parameters converts images into structured SVG with explicit graphical primitives and layers, trained with render-verified recursive improvement and RL. On the new Unlimited SVG Bench it scores 68.6, ahead of Claude Opus 5.5 (46.6) and behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4).</p>
+    <p class="byline"><span class="src">HuggingFace</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://x.com/AnthropicAI/status/2132907661876142081" target="_blank" rel="noopener">
+    <h4>Anthropic says agent teams now carry most of its internal research</h4>
+    <p>Anthropic says AI agent work hours at the company rose roughly 500-fold since late 2025, the median researcher now runs up to 10 agents at once and 38% of agents work in teams of 100 or more. It reports 99% of public internal messages are now to or from agents and discusses the safety implications of the shift.</p>
+    <p class="byline"><span class="src">@AnthropicAI</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/papers/2612.24280" target="_blank" rel="noopener">
+    <h4>More agents, more echo: why multi-agent systems overlook what one agent knows</h4>
+    <p>Multi-agent LLM systems reproduce the human hidden-profile trap: when decision-relevant facts are split across agents while shared facts point elsewhere, accuracy falls as agents are added. The authors trace it to dependence created by the system itself and propose an 8-byte fingerprint back-channel so each fact reaches the decision once.</p>
+    <p class="byline"><span class="src">HuggingFace</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/papers/2612.24625" target="_blank" rel="noopener">
+    <h4>CertMem makes agent memory answer only when every repair agrees</h4>
+    <p>CertMem stores session-extracted facts as versions under key constraints, dependency rules and deletions, and returns a value only if it holds in every preferred repair, otherwise reporting the answer as undetermined and why. Across three benchmarks it cuts wrong answers under dependency changes and matches the strongest baselines while reading several times fewer tokens than full context.</p>
+    <p class="byline"><span class="src">HuggingFace</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">
+    <h4>Anthropic Economic Index finds ~20% productivity growth in AI-exposed industries</h4>
+    <p>The December Economic Index report, 'Undercurrents', finds AI-exposed sectors such as software development and banking grew productivity about 20% since 2022 versus roughly 3% in less-exposed sectors, and notes computing major enrollment at four-year US colleges down nearly 20% from its 2024 peak. The index moves to monthly data releases covering Chat, Cowork, the first-party API and Claude Code.</p>
+    <p class="byline"><span class="src">Anthropic</span> · 2026-12-15</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>YouTube &amp; Video</h2>
+    <span class="line"></span>
+    <span class="n">03</span>
+  </div>
+  <div class="section-hero"><img src="images/section_youtube-video_2026-12-16.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.youtube.com/watch?v=tAdxaAf3Pds" target="_blank" rel="noopener">
+    <h4>G20 warns on AI risk as Nvidia shares slide</h4>
+    <p>Bloomberg Technology reports the G20 sounding an alarm over AI-related economic and systemic risks on the same day Nvidia's stock fell, adding political and market pressure to the AI buildout narrative.</p>
+    <p class="byline"><span class="src">YouTube - Bloomberg Technology</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.youtube.com/watch?v=R1NIo-6d7uM" target="_blank" rel="noopener">
+    <h4>Mizuho: Anthropic's compute efficiency is its differentiator</h4>
+    <p>Mizuho analysts argue Anthropic's superior compute efficiency sets it apart from rivals, framing efficiency per unit of compute as the key competitive metric in the frontier model race.</p>
+    <p class="byline"><span class="src">YouTube - Bloomberg Technology</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.youtube.com/watch?v=arDChGn9LJI" target="_blank" rel="noopener">
+    <h4>Matt Wolfe tests a new on-device model that runs on phones without Wi-Fi</h4>
+    <p>Matt Wolfe highlights a newly released model built for phones that runs fully on-device with no internet connection required.</p>
+    <p class="byline"><span class="src">YouTube - Matt Wolfe</span> · 2026-12-15</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Hardware &amp; Robotics</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_hardware-robotics_2026-12-16.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.tweaktown.com/news/115302/hygon-unveils-3000w-dcu-4g-ai-chip-with-288gb-hbm3e-claims-60-percent-of-nvidia-b300s-compute/index.html" target="_blank" rel="noopener">
+    <h4>Hygon unveils a 3,000W DCU-4G accelerator with 288GB of HBM3E</h4>
+    <p>At HAIC 2026 in Beijing, Hygon launched the DCU-4G (Shensuan 4): 290 billion transistors across chiplets, 288GB of HBM3E at 7.2TB/s, 6.3 PFLOPS FP4 and a 3,000W peak TDP cooled by a diamond heat-spreading layer. Hygon claims 42-64% of Nvidia B300 compute; the part is in customer sampling with no price or ship date, and Sugon showed scaleX192 supernodes built on it.</p>
+    <p class="byline"><span class="src">TweakTown</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027" target="_blank" rel="noopener">
+    <h4>Agility Robotics sets the world premiere of Digit 5 for CES 2027</h4>
+    <p>Agility will debut its next-generation Digit 5 humanoid on January 6 at CES 2027 with live demonstrations; the robot carries more than $300 million in previously announced multiyear orders. Early access is targeted for the first half of 2027 and general availability by the end of the year.</p>
+    <p class="byline"><span class="src">Agility Robotics</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/" target="_blank" rel="noopener">
+    <h4>Boston Dynamics and Veho put Spot on residential parcel routes</h4>
+    <p>The two are running a pilot around Boston where Spot carries parcels from the van to the doorstep alongside a driver, following routes a human operator maps first and coordinated by Boston Dynamics' Orbit software. Driver training starts in early 2027 with broader deployment expected later that year.</p>
+    <p class="byline"><span class="src">Boston Dynamics</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://global.sharp/corporate/news/261215-a.html" target="_blank" rel="noopener">
+    <h4>Renesas to buy Sharp's Kameyama plant for $525M to make AI data center power chips</h4>
+    <p>Renesas agreed to acquire Sharp's Kameyama Plant No. 2 in Mie Prefecture for 85 billion yen (about $525 million), with the transfer set for April 2027. It plans a 300mm line making power MOSFETs and other power semiconductors for AI data centers, saying it can start production sooner than building a new fab.</p>
+    <p class="byline"><span class="src">Sharp Corporation</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers" target="_blank" rel="noopener">
+    <h4>ABB opens its industrial robots to ROS 2, C++ and Python</h4>
+    <p>ABB Robotics released OmniCore RobotDriver, a client library plus official ROS 2 driver that streams positions and commands at up to a 4ms sample rate and returns timestamped joint positions, velocities and torques so developers can record motion to train AI models. It requires a RobotWare 8 option and is not a safety function.</p>
+    <p class="byline"><span class="src">ABB</span> · 2026-12-15</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Tools &amp; Startups</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_tools-startups_2026-12-16.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" target="_blank" rel="noopener">
+    <h4>Google releases Gemini Decision 2 at $0.10 per million input tokens</h4>
+    <p>Gemini Decision 2 scores text, image, audio, video and PDF inputs in roughly 120-170ms and ties for the top spot on the Artificial Analysis Decision Index at 79. It is live in Google AI Studio and in public preview for Gemini for business at $0.10 per 1M input tokens with no output charge.</p>
+    <p class="byline"><span class="src">Google DeepMind</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/cleett/amda" target="_blank" rel="noopener">
+    <h4>AMDA runs CUDA binaries on AMD GPUs without ROCm</h4>
+    <p>An open-source pure-Rust layer executes unmodified CUDA binaries on AMD GPUs with no ROCm installation, shipping as a roughly 10 MB tool. The Show HN post reached 165 points on December 15.</p>
+    <p class="byline"><span class="src">GitHub</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://claude.com/changelog/home-screen-widgets-from-claude" target="_blank" rel="noopener">
+    <h4>Claude can now generate custom home screen widgets on iOS and Android</h4>
+    <p>In beta on Pro, Max and Ultra plans, Claude builds personal phone widgets on request from one connected app, approved websites or Claude itself, and keeps updating while the app is closed. Requires iOS 26.4 or Android 12+, and requests count toward plan usage limits.</p>
+    <p class="byline"><span class="src">Anthropic</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://krisp.ai/blog/introducing-voice-isolation-api/" target="_blank" rel="noopener">
+    <h4>Krisp launches a Voice Isolation API for voice agents</h4>
+    <p>The hosted API strips background voices and noise in real time so a voice agent keeps only the primary speaker before speech-to-text and turn detection, offered as a WebSocket streaming API and a VIVA SDK for on-server processing. Krisp's benchmark reports a 74.8% lower word error rate than raw audio.</p>
+    <p class="byline"><span class="src">Krisp</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://platform.scispace.com/products/task-api" target="_blank" rel="noopener">
+    <h4>SciSpace opens a research agent API for cited reports and systematic reviews</h4>
+    <p>Search and asynchronous Task endpoints run its research agent over 300M+ papers plus trial registries, patents and 77 databases in one call, returning cited reports, extraction tables and PRISMA flows. Pricing is pay-as-you-go per run at $0.015 per search query.</p>
+    <p class="byline"><span class="src">SciSpace</span> · 2026-12-15</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Italia AI Spotlight</h2>
+    <span class="line"></span>
+    <span class="n">04</span>
+  </div>
+  <div class="section-hero"><img src="images/section_italia-ai-spotlight_2026-12-16.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://startupitalia.eu/startup/sibill-round-serie-b-da-256-milioni-guidato-da-cdp-e-kfund/" target="_blank" rel="noopener">
+    <h4>Sibill closes €25.6M Series B led by CDP Venture Capital and Kfund</h4>
+    <p>The Milan-based AI platform for SME financial management, accounting and payments raised €25.6M in a round co-led by CDP Venture Capital's Large Ventures Fund and Madrid's Kfund, with Creandum and Keen Venture Partners returning. Total funding reaches €44.3M; Sibill says ARR has more than doubled, with 6,000 customers and 150 employees.</p>
+    <p class="byline"><span class="src">StartupItalia</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://venturemagazine.it/articolo/proximity-capital-40-milioni-per-le-startup-b2b-c79aab90" target="_blank" rel="noopener">
+    <h4>Proximity Capital closes €40M first tranche of a €60M B2B AI fund</h4>
+    <p>The Italian VC's fund, managed by Gradiente SGR and backed by CDP Venture Capital's VenturItaly II fund of funds, targets pre-seed and seed software startups in Italy and Europe. Its first investment is GraceX, the Rome-based enterprise AI memory startup.</p>
+    <p class="byline"><span class="src">Venture Magazine</span> · 2026-12-16</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://startupitalia.eu/startup/tutto-su-sios26-winter-16-dicembre-milano/" target="_blank" rel="noopener">
+    <h4>SIOS26 Winter brings StartupItalia's 'AI for Real' summit to Milan</h4>
+    <p>The end-of-year event runs on 16 December at Palazzo Mezzanotte in Milan around the technological, labour and financial impact of AI. It also crowns the Italian Startup of the Year from a shortlist of 100 companies.</p>
+    <p class="byline"><span class="src">StartupItalia</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.ai4business.it/intelligenza-artificiale/finance/la-grande-corsa-dellai-nel-finance-opportunita-e-rischi/" target="_blank" rel="noopener">
+    <h4>AI spending in Italy's financial sector reaches €676M, up 65% year on year</h4>
+    <p>Banks and insurers are pushing many projects into production, according to a sector report cited by AI4Business, but few scale to enterprise level because of fragmented data and skills gaps. Spending is aimed at operational efficiency rather than new revenue streams.</p>
+    <p class="byline"><span class="src">AI4Business</span> · 2026-12-15</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Money &amp; Markets</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_money-markets_2026-12-16.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener">
+    <h4>Goodfire, one of OpenAI's safety auditors, raises $200M at a $2.1B valuation</h4>
+    <p>The interpretability and safety startup, which audits model behavior for frontier labs including OpenAI, raised $200M in a Series C led by NEA. Zanbato, Battery Ventures and Sound Ventures joined, alongside existing backers Lightspeed, Juniper Ventures, Menlo Park Ventures and Salesforce.</p>
+    <p class="byline"><span class="src">TechCrunch</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html" target="_blank" rel="noopener">
+    <h4>AI testing startup Irregular raises $200M at a $1.5B valuation</h4>
+    <p>The Tel Aviv-based evaluation company hosted the testing environments behind this summer's rogue-agent breaches at OpenAI, Anthropic and Meta. Greenoaks led the round, with Thrive Capital, Sequoia and Redpoint Ventures participating.</p>
+    <p class="byline"><span class="src">CNBC</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/" target="_blank" rel="noopener">
+    <h4>Agent-swarm startup All Purpose emerges with $180M raised</h4>
+    <p>The company configures teams of AI agents for enterprises and public institutions and says it has raised $180M across three rounds, the latest a Series A led by NEA above a $1B valuation. Menlo Ventures, First Round, Sequoia, Mozilla Ventures and dozens of angels joined.</p>
+    <p class="byline"><span class="src">SiliconANGLE</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute/" target="_blank" rel="noopener">
+    <h4>Calcore raises €31M to turn Europe's energy into AI compute</h4>
+    <p>The French energy-first AI infrastructure startup, which develops and operates data centres across Europe, raised €31M (about $33M) in a seed round led by Serena and Impala with business angels participating.</p>
+    <p class="byline"><span class="src">Tech.eu</span> · 2026-12-15</p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.eu-startups.com/2026/12/madrids-zinco-raises-e23-28-million-in-series-a-funding-to-expand-ai-powered-professional-services-for-european-smes/" target="_blank" rel="noopener">
+    <h4>Madrid's Zinco raises €23.28M Series A for AI-native professional services</h4>
+    <p>Zinco acquires and modernises accounting and advisory practices for European SMEs. Left Lane Capital led the round, with Concept Ventures participating.</p>
+    <p class="byline"><span class="src">EU-Startups</span> · 2026-12-15</p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+    </div>
+
+    <div class="trending-wrap">
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Repos on GitHub</h1>
+      <div class="t-line"></div>
+      <a href="https://github.com/trending" target="_blank" rel="noopener" class="t-link">Go to GitHub trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">ChromeDevTools/chrome-devtools-mcp</span>
+    <span class="t-meta">TypeScript · 62.2k ★ · +398 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/helm/helm" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">helm/helm</span>
+    <span class="t-meta">Go · 30.7k ★ · +23 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">RinDig/icm-architect</span>
+    <span class="t-meta">Python · 10.0k ★ · +1709 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/ruvnet/ruflo" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">ruvnet/ruflo</span>
+    <span class="t-meta">TypeScript · 83.4k ★ · +129 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/prettier/prettier" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">prettier/prettier</span>
+    <span class="t-meta">JavaScript · 52.7k ★ · +19 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/fluxcd/flux2" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">fluxcd/flux2</span>
+    <span class="t-meta">Go · 8.7k ★ · +13 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/rohitg00/ai-engineering-from-scratch" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">rohitg00/ai-engineering-from-scratch</span>
+    <span class="t-meta">Python · 82.4k ★ · +219 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">thesysdev/openui</span>
+    <span class="t-meta">TypeScript · 21.5k ★ · +1187 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/elastic/elasticsearch" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">elastic/elasticsearch</span>
+    <span class="t-meta">Java · 79.1k ★ · +18 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/nodejs/node" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">nodejs/node</span>
+    <span class="t-meta">JavaScript · 123.7k ★ · +45 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">magnitudedev/magnitude</span>
+    <span class="t-meta">Rust · 13.1k ★ · +1409 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">BitterSecurity/Decepticon</span>
+    <span class="t-meta">Python · 9.2k ★ · +714 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">unslothai/unsloth</span>
+    <span class="t-meta">Python · 82.5k ★ · +465 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/rancher/rancher" target="_blank" rel="noopener">
+    <span class="t-ranking">#14</span>
+    <span class="t-name">rancher/rancher</span>
+    <span class="t-meta">Go · 26.2k ★ · +14 today</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/goharbor/harbor" target="_blank" rel="noopener">
+    <span class="t-ranking">#15</span>
+    <span class="t-name">goharbor/harbor</span>
+    <span class="t-meta">Go · 30.0k ★ · +24 today</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+  
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Trending on HF</h1>
+      <div class="t-line"></div>
+      <a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener" class="t-link">Go to Hugging Face trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">deepseek-ai/DeepSeek-V4.1-Flash-1214</span>
+    <span class="t-meta">MIT · image-text-to-text · agentic upgrade, 3.0k likes, 22k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Qwen/Qwen4-35B-A3B</span>
+    <span class="t-meta">Apache 2.0 · 57B MoE, 3B active · image-text-to-text · 10.0k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</span>
+    <span class="t-meta">Qwen4-35B-A3B GGUF quantization, uncensored fine-tune · 12.1M downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">ideogram-ai/Ideogram-4.6-dev</span>
+    <span class="t-meta">image-to-image · text-in-image generation, gated dev release</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</span>
+    <span class="t-meta">GSQ-RCO quantized GGUF of Qwen4-35B-A3B · 4.8M downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">unsloth/Qwen4-35B-A3B-GGUF</span>
+    <span class="t-meta">Unsloth GGUF build of Qwen4-35B-A3B · 31.9M downloads, 4.1k likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">ACE-Music/ACE-Music-V1-Flash</span>
+    <span class="t-meta">text-to-audio · ACE Music v1 Flash, local-inference edition, top open-weight vocals on AA</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Nanbeige/Nanbeige4.3-3B</span>
+    <span class="t-meta">Apache 2.0 · 3B non-embedding, Looped Transformer agentic model, beats 9B–15B baselines</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">ideogram-ai/Ideogram-4.6-dev-Comfy</span>
+    <span class="t-meta">ComfyUI packaging of Ideogram-4.6-dev · 384k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">ukisai/Swift-Qwen4-35B-A3B</span>
+    <span class="t-meta">Apache 2.0 · reasoning-efficient Qwen4 derivative, -54% thinking tokens, +7pp Terminal-Bench</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+
+    <section class="section" id="free-models">
+  <div class="section-head">
+    <h2>Free Models</h2>
+    <span class="line"></span>
+    <span class="n">25</span>
+  </div>
+
+  <p class="section-note">Free means $0 per token today, not unlimited or unconditional: both platforms rate-limit free use and require a free API key, some OpenRouter free endpoints may train on your prompts unless you opt out in account settings, and the roster changes daily. Verified against each provider's own pricing data at generation time — but pricing changes without notice, so confirm it's still free on the provider's own page before you rely on it.</p>
+
+  <div class="trending-wrap trending-wrap--in-section">
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenRouter</h1>
+        <div class="t-line"></div>
+        <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="t-link">Browse free models →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Google: Gemma 4 26B A4B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-31b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Google: Gemma 4 31B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/liquid/lfm-3-1.7b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">LiquidAI: LFM3-1.7B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Nano Omni (free)</span>
+    <span class="t-meta">256K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Ultra (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Lightning (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Super VL (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/recursive/flint-v1.1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Recursive: Flint 1.1 (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/~recursive/flint-latest:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Recursive: Flint Latest (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/scaledown/toolcall:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">ScaleDown: Toolcall (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/scaledown/toolcall-fast:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">ScaleDown: Toolcall Fast (free)</span>
+    <span class="t-meta">100K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/z-ai/glm-5.3:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">Z.ai: GLM 5.3 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/~z-ai/glm-latest:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">Z.ai: GLM Latest (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenCode Zen</h1>
+        <div class="t-line"></div>
+        <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener" class="t-link">See the full Zen catalog →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Big Pickle</span>
+    <span class="t-meta">big-pickle</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Muse Ember 1.1 Free</span>
+    <span class="t-meta">muse-ember-1.1-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Tidepool Alpha Free</span>
+    <span class="t-meta">tidepool-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">Iceman Free</span>
+    <span class="t-meta">iceman-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">DeepSeek V4.1 Flash 1214 Free</span>
+    <span class="t-meta">deepseek-v4.1-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">Flint 1.1 Free</span>
+    <span class="t-meta">flint-v1.1-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">Hy4 flash Free</span>
+    <span class="t-meta">hy4-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">MiMo-V2.6-Flash Free</span>
+    <span class="t-meta">mimo-v2.6-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Nemotron 3.5 Lightning Free</span>
+    <span class="t-meta">nemotron-3.5-lightning-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Nemotron 3.5 Super VL Free</span>
+    <span class="t-meta">nemotron-3.5-super-vl-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">SubQ Savant 1.4 Free</span>
+    <span class="t-meta">subq-savant-1.4-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">Jev 1.13 Free</span>
+    <span class="t-meta">jev-1.13-free</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+    <section class="inbrief">
+  <div class="section-head">
+    <h2>In Brief</h2>
+    <span class="line"></span>
+    <span class="n">12</span>
+  </div>
+  <ul class="qh-list">
+    <li><a href="https://x.com/lmsysorg/status/2132888457341288722" target="_blank" rel="noopener"><span class="qh-title">LMSYS and AMD tune Qwen3.8-Flash-Next to 232.6k tokens/s on a single MI355X</span><span class="qh-src">@lmsysorg</span></a></li>
+
+    <li><a href="https://x.com/lmsysorg/status/2133104157552955416" target="_blank" rel="noopener"><span class="qh-title">SGLang kernel work brings DeepSeek-V4.1-Flash to Huawei Ascend 950</span><span class="qh-src">@lmsysorg</span></a></li>
+
+    <li><a href="https://x.com/omarsar0/status/2132858225422971027" target="_blank" rel="noopener"><span class="qh-title">DeepMind study: LLMs attribute minds by agency, not experience, in moral judgments</span><span class="qh-src">@omarsar0</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.23876" target="_blank" rel="noopener"><span class="qh-title">Graph-Looped Transformers lower validation loss at every model size</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.24751" target="_blank" rel="noopener"><span class="qh-title">Merging RL experts adds skills but compounds drift</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.25035" target="_blank" rel="noopener"><span class="qh-title">Agnosia strips harmful visual concepts from VLMs without fine-tuning</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://huggingface.co/papers/2612.24195" target="_blank" rel="noopener"><span class="qh-title">UniBody distills SAM 3D Body into a single whole-body decoder</span><span class="qh-src">HuggingFace</span></a></li>
+
+    <li><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" target="_blank" rel="noopener"><span class="qh-title">Anthropic lays out seven principles for independent evaluators inside frontier labs</span><span class="qh-src">Anthropic</span></a></li>
+
+    <li><a href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener"><span class="qh-title">OpenAI: frontier firms are 7x more likely to run computer-use agents</span><span class="qh-src">OpenAI</span></a></li>
+
+    <li><a href="https://www.channelnews.com.au/ces-2027-lg-to-unveil-two-legged-humanoid-cloid-robot/" target="_blank" rel="noopener"><span class="qh-title">LG to unveil a bipedal CLOiD humanoid at CES 2027</span><span class="qh-src">ChannelNews</span></a></li>
+
+    <li><a href="https://www.roboticstomorrow.com/news/2026/12/15/pudu-robotics-to-return-to-ces-2027-with-north-american-debuts-of-humanoid-and-semi-humanoid-robots-showcasing-expanded-robotics-portfolio/27516" target="_blank" rel="noopener"><span class="qh-title">Pudu Robotics to bring D9 and D7 humanoids to North America at CES 2027</span><span class="qh-src">RoboticsTomorrow</span></a></li>
+
+    <li><a href="https://newsroom.amd.com/news/amd-hyperloom-expands-to-select-radeon-gpus-and-ryzen-ai-max/" target="_blank" rel="noopener"><span class="qh-title">AMD extends Hyperloom optimization to Radeon GPUs and Ryzen AI Max+ 395</span><span class="qh-src">AMD Newsroom</span></a></li>
+
+  </ul>
+</section>
+
+
+    <footer class="colophon">
+      <p class="mark">Per aspera ad astra</p>
+      <p class="meta">Compiled by Hermes Agent · 2026-12-16 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
+      <p class="meta">Beta · <a href="making-of.html" title="Replay how this issue assembled itself">See how this issue made itself</a></p>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function togglePodcast(btn) {
+    var pill = btn.closest('.podcast-pill');
+    if (!pill) return;
+    var audio = pill.querySelector('.pill-audio');
+    if (!audio) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+
+    if (pill.classList.contains('is-playing')) {
+      audio.pause();
+      pill.classList.remove('is-playing');
+      pill.classList.add('is-paused');
+    } else {
+      // Pause any other playing podcast on the page
+      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
+        if (p !== pill) {
+          p.querySelector('.pill-audio').pause();
+          p.classList.remove('is-playing', 'is-paused');
+        }
+      });
+      audio.play().then(function() {
+        pill.classList.add('is-playing');
+        pill.classList.remove('is-paused');
+      }).catch(function() {
+        // Autoplay blocked — do nothing gracefully
+      });
+    }
+  }
+
+  // Update progress bar during playback
+  document.addEventListener('timeupdate', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+    if (audio.duration) {
+      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+    }
+  }, true);
+
+  // When audio ends, reset
+  document.addEventListener('ended', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    pill.classList.remove('is-playing', 'is-paused');
+    if (bar) bar.style.width = '0%';
+  }, true);
+
+  window.togglePodcast = togglePodcast;
+})();
+</script>
+<div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
+<script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
+</html>

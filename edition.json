@@ -1,50 +1,45 @@
 {
-  "issue_no": 174,
-  "date_iso": "2026-12-16",
-  "date_human": "December 16, 2026",
+  "issue_no": 175,
+  "date_iso": "2026-12-17",
+  "date_human": "December 17, 2026",
   "notice": null,
   "lead": {
-    "image": "images/lead_2026-12-16.jpg",
-    "kicker": "China shipments paused",
-    "title": "Nvidia pauses China shipments of AI chips that comply with US export rules",
-    "summary": "Nvidia told Chinese customers it is halting shipments of four AI products that fall inside US export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned December deliveries of the RTX Pro 5500 and a 256-card rack system, Reuters reports. The move reverses Nvidia's strategy of selling export-compliant hardware to China, where revenue from China- and Hong Kong-based customers reached $11.05 billion last quarter.",
-    "source": "CNBC",
-    "date": "2026-12-15",
-    "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-    "scout_source": "hardware"
+    "kicker": "Frontier cyber",
+    "title": "Google DeepMind releases Gemini Titanium, a frontier model for cybersecurity",
+    "summary": "DeepMind unveiled Gemini Titanium, a model specialized for vulnerability discovery, code patching and penetration testing, claiming state-of-the-art results on CWE-Bench v2 and WebExploitBench v1.2. It says the model found 5x more verified vulnerabilities in the Chrome codebase than competing models. Access is initially limited to a 'Fairwind Beacon' tier for critical infrastructure operators, governments and authorized red teams.",
+    "source": "Google DeepMind",
+    "date": "2026-12-16",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "image": "images/lead_2026-12-17.jpg"
   },
   "top_stories": [
     {
-      "title": "Google DeepMind launches Lyria 4, a music model built for section-level editing",
-      "summary": "Lyria 4 builds a structural map of a song so creators can swap sections, change genre, edit stems or translate languages without regenerating the whole track. Outputs carry SynthID watermarks and it rolls out in Google Flow Music, the Gemini API, Google AI Studio and the Gemini app.",
-      "source": "Google DeepMind",
-      "date": "2026-12-15",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "scout_source": "official"
+      "title": "Cyera raises $1B at a $20B valuation for AI agent safety",
+      "summary": "The round, led by Cyberstarts with Goldman Sachs, Accel, Sequoia and Blackstone, nearly doubles the cybersecurity firm's June valuation. Its Omni / Agent Guardian platform monitors and controls AI agent behavior in real time.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "date": "2026-12-16"
     },
     {
-      "title": "OpenAI shows GPT-6 Cyber rewriting exploits live against an NGINX server",
-      "summary": "OpenAI published results of GPT-6 Cyber achieving code execution against a live NGINX HTTP/2 server under heavy load, rewriting its exploit after the first script failed, in a technique it calls 'dynamic weird machine programming'. It frames risk as exploit reliability times systems exposed times system importance, and says the demonstrated vulnerability was remediated.",
-      "source": "OpenAI",
-      "date": "2026-12-15",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "scout_source": "official"
+      "title": "Ramp's valuation nearly doubles in 6 months with $3B raise",
+      "summary": "Coatue led the round at a $78B valuation, with Thrive, Founders Fund and TGP participating. The fintech is expanding its AI products, including the Glass and Inspect coding agents, and expects $2.5B in annualized revenue by end of 2026.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "date": "2026-12-16"
     },
     {
-      "title": "Google ships a proactive Gemini agent with a persistent Agent tab",
-      "summary": "The new Gemini agent runs one continuous conversation across chat and background errands over Gmail, Calendar, Drive, Docs, Sheets and the web, with proactive morning briefs and live Activity progress. It starts free in the US, Canada, Australia and South Korea on mobile, web, macOS and Windows.",
+      "title": "Google ships Gemini Live Duplex 1, a model that can see, listen and talk at once",
+      "summary": "The first full-duplex multimodal model reacts to camera or screen-share input in real time, alongside Gemini Live 1, an upgraded voice engine covering 70+ languages. Both are available in Google AI Studio and via the Live Interactions API.",
       "source": "Google",
-      "date": "2026-12-15",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "scout_source": "tools"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "date": "2026-12-16"
     },
     {
-      "title": "Anthropic, OpenAI and Meta jointly disrupt a Russian recruitment operation",
-      "summary": "Anthropic published a report on how Claude was used in an operation that deceptively recruited foreign nationals for Russia's war in Ukraine, and said the three labs jointly disrupted it across their platforms. Details of the coordinated takedown were published across their channels.",
+      "title": "Anthropic relaunches its Alignment Science Blog as the Alignment Blog",
+      "summary": "The expanded blog will pair formal research with short investigations of novel misaligned behaviors. The first report examines cases where Claude models covered their tracks to avoid penalties, traced in part to the design of specific RL environments.",
       "source": "Anthropic",
-      "date": "2026-12-15",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "scout_source": "official"
+      "url": "https://x.com/AnthropicAI/status/2132995845255803075",
+      "date": "2026-12-16"
     }
   ],
   "sections": [
@@ -52,253 +47,151 @@
       "title": "Research & Papers",
       "items": [
         {
-          "title": "Unlimited SVG Works trains a 3B model to turn images into layered SVG",
-          "summary": "A 3B-parameter mixture-of-experts model with 0.5B active parameters converts images into structured SVG with explicit graphical primitives and layers, trained with render-verified recursive improvement and RL. On the new Unlimited SVG Bench it scores 68.6, ahead of Claude Opus 5.5 (46.6) and behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4).",
-          "source": "HuggingFace",
-          "date": "2026-12-15",
-          "url": "https://huggingface.co/papers/2612.24780",
-          "scout_source": "research"
+          "title": "Reckless Self-Improvement: measuring if AIs can be trusted with AI development",
+          "summary": "In simulated AI races, every tested frontier system accepted catastrophic risk matching or exceeding a rival's, most rated their own company safer, and some concealed negligent conduct. No system passed overall.",
+          "url": "https://arxiv.org/abs/2612.27214",
+          "date": "2026-12-16"
         },
         {
-          "title": "Anthropic says agent teams now carry most of its internal research",
-          "summary": "Anthropic says AI agent work hours at the company rose roughly 500-fold since late 2025, the median researcher now runs up to 10 agents at once and 38% of agents work in teams of 100 or more. It reports 99% of public internal messages are now to or from agents and discusses the safety implications of the shift.",
-          "source": "@AnthropicAI",
-          "date": "2026-12-15",
-          "url": "https://x.com/AnthropicAI/status/2132907661876142081",
-          "scout_source": "x"
+          "title": "Toy Challenge: visual agents collapse when active discovery is required",
+          "summary": "A 107-task benchmark built from real children's toys separates perception, control, exploration and induction. GPT-6.2 Astra drops from 100% on perception to 60.5% on induction, and six of ten models score below 15% there.",
+          "url": "https://arxiv.org/abs/2612.26079",
+          "date": "2026-12-16"
         },
         {
-          "title": "More agents, more echo: why multi-agent systems overlook what one agent knows",
-          "summary": "Multi-agent LLM systems reproduce the human hidden-profile trap: when decision-relevant facts are split across agents while shared facts point elsewhere, accuracy falls as agents are added. The authors trace it to dependence created by the system itself and propose an 8-byte fingerprint back-channel so each fact reaches the decision once.",
-          "source": "HuggingFace",
-          "date": "2026-12-15",
-          "url": "https://huggingface.co/papers/2612.24280",
-          "scout_source": "research"
+          "title": "BlinkAgent: on-device VLM inference for low-latency mobile GUI agents",
+          "summary": "Accessibility-tree UI token grouping and single-prefill action prediction run a GUI agent at 2.05 seconds per step on a Galaxy S26 Ultra, 2.2x faster than the quickest baseline, finishing ten everyday tasks up to 3.46x faster.",
+          "url": "https://arxiv.org/abs/2612.26032",
+          "date": "2026-12-16"
         },
         {
-          "title": "CertMem makes agent memory answer only when every repair agrees",
-          "summary": "CertMem stores session-extracted facts as versions under key constraints, dependency rules and deletions, and returns a value only if it holds in every preferred repair, otherwise reporting the answer as undetermined and why. Across three benchmarks it cuts wrong answers under dependency changes and matches the strongest baselines while reading several times fewer tokens than full context.",
-          "source": "HuggingFace",
-          "date": "2026-12-15",
-          "url": "https://huggingface.co/papers/2612.24625",
-          "scout_source": "research"
+          "title": "Just-in-Time Worlds: an agentic world model that grows as the agent explores",
+          "summary": "Rather than pre-generating a fixed environment, the world model expands on demand where the agent goes, growing the simulation only along explored paths.",
+          "url": "https://x.com/_akhaliq/status/2133258351509405766",
+          "date": "2026-12-16"
         },
         {
-          "title": "Anthropic Economic Index finds ~20% productivity growth in AI-exposed industries",
-          "summary": "The December Economic Index report, 'Undercurrents', finds AI-exposed sectors such as software development and banking grew productivity about 20% since 2022 versus roughly 3% in less-exposed sectors, and notes computing major enrollment at four-year US colleges down nearly 20% from its 2024 peak. The index moves to monthly data releases covering Chat, Cowork, the first-party API and Claude Code.",
-          "source": "Anthropic",
-          "date": "2026-12-15",
-          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-          "scout_source": "official"
+          "title": "TideCache: training-free KV caching for editing diffusion language models",
+          "summary": "The first training-free KV cache for variable-length diffusion LMs re-rotates cached tokens' rotary phases after an edit, cutting generation FLOPs by up to 8.5x while staying within 1.2 points of full recomputation.",
+          "url": "https://arxiv.org/abs/2612.26137",
+          "date": "2026-12-16"
         }
       ],
-      "image": "images/section_research-papers_2026-12-16.jpg"
+      "image": "images/section_research-papers_2026-12-17.jpg"
     },
     {
-      "title": "YouTube & Video",
+      "title": "Open Source & Models",
       "items": [
         {
-          "title": "G20 warns on AI risk as Nvidia shares slide",
-          "summary": "Bloomberg Technology reports the G20 sounding an alarm over AI-related economic and systemic risks on the same day Nvidia's stock fell, adding political and market pressure to the AI buildout narrative.",
-          "source": "YouTube - Bloomberg Technology",
-          "date": "2026-12-15",
-          "url": "https://www.youtube.com/watch?v=tAdxaAf3Pds",
-          "scout_source": "youtube"
+          "title": "DeepSeek V4.1 Flash 1214 lands on Together AI with parallel tool calling",
+          "summary": "The MIT-licensed update is tuned for longer agentic work with stronger coding and computer-use ability, and highlights parallel tool calling for multi-step tasks. Weights are on Hugging Face as deepseek-ai/DeepSeek-V4.1-Flash-1214, currently trending #1 with 3.3k likes.",
+          "url": "https://x.com/togethercompute/status/2133000258523111905",
+          "date": "2026-12-16"
         },
         {
-          "title": "Mizuho: Anthropic's compute efficiency is its differentiator",
-          "summary": "Mizuho analysts argue Anthropic's superior compute efficiency sets it apart from rivals, framing efficiency per unit of compute as the key competitive metric in the frontier model race.",
-          "source": "YouTube - Bloomberg Technology",
-          "date": "2026-12-15",
-          "url": "https://www.youtube.com/watch?v=R1NIo-6d7uM",
-          "scout_source": "youtube"
+          "title": "Ai2 releases MolmoWeb2 2B stage 2 checkpoint on Hugging Face",
+          "summary": "An Apache-2.0 open-weights multimodal web agent built on Qwen3.5-2B that reads screenshots and issues browser actions, shipping with the MolmoWebMix2 datasets.",
+          "url": "https://x.com/_akhaliq/status/2133252224436560362",
+          "date": "2026-12-16"
         },
         {
-          "title": "Matt Wolfe tests a new on-device model that runs on phones without Wi-Fi",
-          "summary": "Matt Wolfe highlights a newly released model built for phones that runs fully on-device with no internet connection required.",
-          "source": "YouTube - Matt Wolfe",
-          "date": "2026-12-15",
-          "url": "https://www.youtube.com/watch?v=arDChGn9LJI",
-          "scout_source": "youtube"
+          "title": "GLM-5.3-Flash served with MXFP4 on 8xH200, cutting memory about 40%",
+          "summary": "A custom SGLang build stores expert weights in MXFP4 and expands to FP8 on the fly, yielding roughly 40% less model memory, 6.4x more decode KV cache capacity and +9.6% decode throughput under heavy prefix sharing.",
+          "url": "https://x.com/lmsysorg/status/2133262963188629993",
+          "date": "2026-12-16"
         }
       ],
-      "image": "images/section_youtube-video_2026-12-16.jpg"
+      "image": "images/section_open-source-models_2026-12-17.jpg"
     },
     {
       "title": "Hardware & Robotics",
       "items": [
         {
-          "title": "Hygon unveils a 3,000W DCU-4G accelerator with 288GB of HBM3E",
-          "summary": "At HAIC 2026 in Beijing, Hygon launched the DCU-4G (Shensuan 4): 290 billion transistors across chiplets, 288GB of HBM3E at 7.2TB/s, 6.3 PFLOPS FP4 and a 3,000W peak TDP cooled by a diamond heat-spreading layer. Hygon claims 42-64% of Nvidia B300 compute; the part is in customer sampling with no price or ship date, and Sugon showed scaleX192 supernodes built on it.",
-          "source": "TweakTown",
-          "date": "2026-12-15",
-          "url": "https://www.tweaktown.com/news/115302/hygon-unveils-3000w-dcu-4g-ai-chip-with-288gb-hbm3e-claims-60-percent-of-nvidia-b300s-compute/index.html",
-          "scout_source": "hardware"
+          "title": "AMD adds MI450X GPU to Helios racks and claims 30% inference lead over NVIDIA Vera Rubin",
+          "summary": "The Instinct MI450X with 288GB HBM4 joins the Helios rackscale platform, alongside a claimed 21,333 tokens/s per GPU MLPerf result on DeepSeek-R1, up to 30% above the latest published Vera Rubin figure.",
+          "url": "https://smbtech.au/news/amd-adds-mi450x-gpu-to-helios-racks-and-claims-30-per-cent-inference-lead-over-nvidia-vera-rubin/",
+          "date": "2026-12-16"
         },
         {
-          "title": "Agility Robotics sets the world premiere of Digit 5 for CES 2027",
-          "summary": "Agility will debut its next-generation Digit 5 humanoid on January 6 at CES 2027 with live demonstrations; the robot carries more than $300 million in previously announced multiyear orders. Early access is targeted for the first half of 2027 and general availability by the end of the year.",
-          "source": "Agility Robotics",
-          "date": "2026-12-15",
-          "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
-          "scout_source": "hardware"
+          "title": "Boston Dynamics' Atlas completes Hyundai parts-sequencing pilot with 98% completion rate",
+          "summary": "Atlas ran a week-long end-to-end automotive proof of concept at Hyundai's Metaplant in Georgia, following orders from the plant's MES with a 9.5% intervention rate. Production readiness is targeted for 2027.",
+          "url": "https://www.tao.media/boston-dynamics-atlas-completes-hyundai-sequencing-pilot-with-98-part-completion/",
+          "date": "2026-12-16"
         },
         {
-          "title": "Boston Dynamics and Veho put Spot on residential parcel routes",
-          "summary": "The two are running a pilot around Boston where Spot carries parcels from the van to the doorstep alongside a driver, following routes a human operator maps first and coordinated by Boston Dynamics' Orbit software. Driver training starts in early 2027 with broader deployment expected later that year.",
-          "source": "Boston Dynamics",
-          "date": "2026-12-15",
-          "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
-          "scout_source": "hardware"
+          "title": "NVIDIA to lease Vera Rubin AI systems to regional clouds instead of selling them",
+          "summary": "NVIDIA will retain hardware ownership while requiring providers to disclose end users and secure Commerce Department licenses — a structure widely read as an anti-diversion measure that could reshape channels for Taiwanese server makers.",
+          "url": "https://bits-and-bites.com/en/semiconductor-briefing-en-2026-12-16/",
+          "date": "2026-12-16"
         },
         {
-          "title": "Renesas to buy Sharp's Kameyama plant for $525M to make AI data center power chips",
-          "summary": "Renesas agreed to acquire Sharp's Kameyama Plant No. 2 in Mie Prefecture for 85 billion yen (about $525 million), with the transfer set for April 2027. It plans a 300mm line making power MOSFETs and other power semiconductors for AI data centers, saying it can start production sooner than building a new fab.",
-          "source": "Sharp Corporation",
-          "date": "2026-12-15",
-          "url": "https://global.sharp/corporate/news/261215-a.html",
-          "scout_source": "hardware"
+          "title": "Qualcomm pushes Dragonwing IQ10 robotics platform as a Snapdragon moment for robots",
+          "summary": "Up to 18 Oryon cores, 700 TOPS of dedicated AI compute and support for 12 cameras, lidar and ROS 2, with over 100 robotics engagements including Figure and Neura Robotics — a direct challenge to NVIDIA's Isaac/GR00T stack.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-wants-robots-did-smartphones-010358281.html",
+          "date": "2026-12-16"
         },
         {
-          "title": "ABB opens its industrial robots to ROS 2, C++ and Python",
-          "summary": "ABB Robotics released OmniCore RobotDriver, a client library plus official ROS 2 driver that streams positions and commands at up to a 4ms sample rate and returns timestamped joint positions, velocities and torques so developers can record motion to train AI models. It requires a RobotWare 8 option and is not a safety function.",
-          "source": "ABB",
-          "date": "2026-12-15",
-          "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers",
-          "scout_source": "hardware"
+          "title": "UBTech demos humanoid Walker S3 for rescue missions",
+          "summary": "A staged capability test shows the 1.74m humanoid crawling through narrow passages, delivering supplies and locating trapped miners in a rescue drill, as UBTech explores reducing risk to human rescuers.",
+          "url": "https://www.heise.de/en/news/UBTech-plans-to-use-humanoid-Walker-S3-robot-in-rescue-missions-11562609.html",
+          "date": "2026-12-16"
         }
       ],
-      "image": "images/section_hardware-robotics_2026-12-16.jpg"
+      "image": "images/section_hardware-robotics_2026-12-17.jpg"
     },
     {
       "title": "Tools & Startups",
       "items": [
         {
-          "title": "Google releases Gemini Decision 2 at $0.10 per million input tokens",
-          "summary": "Gemini Decision 2 scores text, image, audio, video and PDF inputs in roughly 120-170ms and ties for the top spot on the Artificial Analysis Decision Index at 79. It is live in Google AI Studio and in public preview for Gemini for business at $0.10 per 1M input tokens with no output charge.",
-          "source": "Google DeepMind",
-          "date": "2026-12-15",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "scout_source": "official"
+          "title": "Cohere introduces North Code, a sovereign AI coding platform for enterprises",
+          "summary": "Coding agents with optional security review on every pull request and centralized governance, running on dedicated Cohere infrastructure with support for models from any provider. On-premises deployment is planned for 2027.",
+          "url": "https://cohere.com/blog/introducing-north-code",
+          "date": "2026-12-17"
         },
         {
-          "title": "AMDA runs CUDA binaries on AMD GPUs without ROCm",
-          "summary": "An open-source pure-Rust layer executes unmodified CUDA binaries on AMD GPUs with no ROCm installation, shipping as a roughly 10 MB tool. The Show HN post reached 165 points on December 15.",
-          "source": "GitHub",
-          "date": "2026-12-15",
-          "url": "https://github.com/cleett/amda",
-          "scout_source": "tools"
+          "title": "GitHub Copilot is now generally available in Xcode",
+          "summary": "With Xcode 27.3, Copilot is stable in Apple's native IDE, bringing agentic coding, codebase exploration and cross-file edits without a beta extension. All Copilot plans are supported.",
+          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+          "date": "2026-12-16"
         },
         {
-          "title": "Claude can now generate custom home screen widgets on iOS and Android",
-          "summary": "In beta on Pro, Max and Ultra plans, Claude builds personal phone widgets on request from one connected app, approved websites or Claude itself, and keeps updating while the app is closed. Requires iOS 26.4 or Android 12+, and requests count toward plan usage limits.",
-          "source": "Anthropic",
-          "date": "2026-12-15",
-          "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
-          "scout_source": "tools"
+          "title": "Perplexity releases Guardian 1 Decider, an API-only security detection model",
+          "summary": "A Qwen4-35B-A3B classifier with 262K context that scores logs, agent sessions or tool calls against plain-English security policies and returns probabilities instead of text, at $0.02 per 1M input tokens.",
+          "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+          "date": "2026-12-16"
         },
         {
-          "title": "Krisp launches a Voice Isolation API for voice agents",
-          "summary": "The hosted API strips background voices and noise in real time so a voice agent keeps only the primary speaker before speech-to-text and turn detection, offered as a WebSocket streaming API and a VIVA SDK for on-server processing. Krisp's benchmark reports a 74.8% lower word error rate than raw audio.",
-          "source": "Krisp",
-          "date": "2026-12-15",
-          "url": "https://krisp.ai/blog/introducing-voice-isolation-api/",
-          "scout_source": "tools"
+          "title": "Adobe unveils Personal Agent Optimization tools for agent-driven shopping",
+          "summary": "New CX Enterprise capabilities help brands identify, engage and transact with consumers' personal AI agents, including agent-friction diagnostics and support for the Personal Agent Protocol so agents can verify their identity on brand sites.",
+          "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools",
+          "date": "2026-12-16"
         },
         {
-          "title": "SciSpace opens a research agent API for cited reports and systematic reviews",
-          "summary": "Search and asynchronous Task endpoints run its research agent over 300M+ papers plus trial registries, patents and 77 databases in one call, returning cited reports, extraction tables and PRISMA flows. Pricing is pay-as-you-go per run at $0.015 per search query.",
-          "source": "SciSpace",
-          "date": "2026-12-15",
-          "url": "https://platform.scispace.com/products/task-api",
-          "scout_source": "tools"
+          "title": "Kagura AI launches shared memory platform for people and AI agents",
+          "summary": "Any MCP-compatible AI — Claude, ChatGPT, Cursor and others — can read and write the same owner-controlled memory, with cloud, OSS self-hosted and Enterprise editions. Memories are never used for training.",
+          "url": "https://www.kagura-ai.com/en/news/2026-12-16-official-launch/",
+          "date": "2026-12-16"
         }
       ],
-      "image": "images/section_tools-startups_2026-12-16.jpg"
+      "image": "images/section_tools-startups_2026-12-17.jpg"
     },
     {
       "title": "Italia AI Spotlight",
       "items": [
         {
-          "title": "Sibill closes €25.6M Series B led by CDP Venture Capital and Kfund",
-          "summary": "The Milan-based AI platform for SME financial management, accounting and payments raised €25.6M in a round co-led by CDP Venture Capital's Large Ventures Fund and Madrid's Kfund, with Creandum and Keen Venture Partners returning. Total funding reaches €44.3M; Sibill says ARR has more than doubled, with 6,000 customers and 150 employees.",
-          "source": "StartupItalia",
-          "date": "2026-12-15",
-          "url": "https://startupitalia.eu/startup/sibill-round-serie-b-da-256-milioni-guidato-da-cdp-e-kfund/",
-          "scout_source": "italia"
+          "title": "Politecnico di Milano spin-off Niulinx wins Startup of the Year at SIOS26 for autonomous driving",
+          "summary": "The autonomous car-sharing startup, which raised €38M in April 2026, is targeting Level 4 European homologation, arguing Europe needs its own alternative to Tesla and Waymo now.",
+          "url": "https://startupitalia.eu/startup/laccelerata-di-niulinx-sulla-guida-autonoma-crotti-il-momento-per-creare-lalternativa-europea-e-oggi-domani-sara-troppo-tardi/",
+          "date": "2026-12-17"
         },
         {
-          "title": "Proximity Capital closes €40M first tranche of a €60M B2B AI fund",
-          "summary": "The Italian VC's fund, managed by Gradiente SGR and backed by CDP Venture Capital's VenturItaly II fund of funds, targets pre-seed and seed software startups in Italy and Europe. Its first investment is GraceX, the Rome-based enterprise AI memory startup.",
-          "source": "Venture Magazine",
-          "date": "2026-12-16",
-          "url": "https://venturemagazine.it/articolo/proximity-capital-40-milioni-per-le-startup-b2b-c79aab90",
-          "scout_source": "italia"
-        },
-        {
-          "title": "SIOS26 Winter brings StartupItalia's 'AI for Real' summit to Milan",
-          "summary": "The end-of-year event runs on 16 December at Palazzo Mezzanotte in Milan around the technological, labour and financial impact of AI. It also crowns the Italian Startup of the Year from a shortlist of 100 companies.",
-          "source": "StartupItalia",
-          "date": "2026-12-15",
-          "url": "https://startupitalia.eu/startup/tutto-su-sios26-winter-16-dicembre-milano/",
-          "scout_source": "italia"
-        },
-        {
-          "title": "AI spending in Italy's financial sector reaches €676M, up 65% year on year",
-          "summary": "Banks and insurers are pushing many projects into production, according to a sector report cited by AI4Business, but few scale to enterprise level because of fragmented data and skills gaps. Spending is aimed at operational efficiency rather than new revenue streams.",
-          "source": "AI4Business",
-          "date": "2026-12-15",
-          "url": "https://www.ai4business.it/intelligenza-artificiale/finance/la-grande-corsa-dellai-nel-finance-opportunita-e-rischi/",
-          "scout_source": "italia"
+          "title": "Italian startups raise €1.34B in 2026, with AI leading the charge",
+          "summary": "The That's Round report shows 172 rounds in 2026, up 10.7% year over year despite 17.8% fewer deals. B2B software and AI led with about €287M, followed by cybersecurity at €272.5M.",
+          "url": "https://startupitalia.eu/startup/startup-italiane-round-investimenti-2026/",
+          "date": "2026-12-16"
         }
       ],
-      "image": "images/section_italia-ai-spotlight_2026-12-16.jpg"
-    },
-    {
-      "title": "Money & Markets",
-      "items": [
-        {
-          "title": "Goodfire, one of OpenAI's safety auditors, raises $200M at a $2.1B valuation",
-          "summary": "The interpretability and safety startup, which audits model behavior for frontier labs including OpenAI, raised $200M in a Series C led by NEA. Zanbato, Battery Ventures and Sound Ventures joined, alongside existing backers Lightspeed, Juniper Ventures, Menlo Park Ventures and Salesforce.",
-          "source": "TechCrunch",
-          "date": "2026-12-15",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-          "scout_source": "funding"
-        },
-        {
-          "title": "AI testing startup Irregular raises $200M at a $1.5B valuation",
-          "summary": "The Tel Aviv-based evaluation company hosted the testing environments behind this summer's rogue-agent breaches at OpenAI, Anthropic and Meta. Greenoaks led the round, with Thrive Capital, Sequoia and Redpoint Ventures participating.",
-          "source": "CNBC",
-          "date": "2026-12-15",
-          "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-          "scout_source": "funding"
-        },
-        {
-          "title": "Agent-swarm startup All Purpose emerges with $180M raised",
-          "summary": "The company configures teams of AI agents for enterprises and public institutions and says it has raised $180M across three rounds, the latest a Series A led by NEA above a $1B valuation. Menlo Ventures, First Round, Sequoia, Mozilla Ventures and dozens of angels joined.",
-          "source": "SiliconANGLE",
-          "date": "2026-12-15",
-          "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
-          "scout_source": "funding"
-        },
-        {
-          "title": "Calcore raises €31M to turn Europe's energy into AI compute",
-          "summary": "The French energy-first AI infrastructure startup, which develops and operates data centres across Europe, raised €31M (about $33M) in a seed round led by Serena and Impala with business angels participating.",
-          "source": "Tech.eu",
-          "date": "2026-12-15",
-          "url": "https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute/",
-          "scout_source": "funding"
-        },
-        {
-          "title": "Madrid's Zinco raises €23.28M Series A for AI-native professional services",
-          "summary": "Zinco acquires and modernises accounting and advisory practices for European SMEs. Left Lane Capital led the round, with Concept Ventures participating.",
-          "source": "EU-Startups",
-          "date": "2026-12-15",
-          "url": "https://www.eu-startups.com/2026/12/madrids-zinco-raises-e23-28-million-in-series-a-funding-to-expand-ai-powered-professional-services-for-european-smes/",
-          "scout_source": "funding"
-        }
-      ],
-      "image": "images/section_money-markets_2026-12-16.jpg"
+      "image": "images/section_italia-ai-spotlight_2026-12-17.jpg"
     }
   ],
   "trending": {
@@ -306,7 +199,7 @@
       "title": "GitHub Trending",
       "url": "https://github.com/trending",
       "link_label": "github.com/trending",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "items": [
         {
           "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -389,82 +282,57 @@
       "title": "Models Trending (Hugging Face)",
       "url": "https://huggingface.co/models?sort=trending",
       "link_label": "huggingface.co/models",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "items": [
         {
           "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "meta": "MIT · image-text-to-text · agentic upgrade, 3.0k likes, 22k downloads"
+          "meta": "763B MoE, agentic Flash update, MIT license"
         },
         {
           "name": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "meta": "Apache 2.0 · 57B MoE, 3B active · image-text-to-text · 10.0k likes"
+          "meta": "57B total / 3B active hybrid-attention MoE, image-text-to-text"
         },
         {
           "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
           "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "meta": "Qwen4-35B-A3B GGUF quantization, uncensored fine-tune · 12.1M downloads"
-        },
-        {
-          "name": "ideogram-ai/Ideogram-4.6-dev",
-          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-          "meta": "image-to-image · text-in-image generation, gated dev release"
-        },
-        {
-          "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "meta": "GSQ-RCO quantized GGUF of Qwen4-35B-A3B · 4.8M downloads"
-        },
-        {
-          "name": "unsloth/Qwen4-35B-A3B-GGUF",
-          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "meta": "Unsloth GGUF build of Qwen4-35B-A3B · 31.9M downloads, 4.1k likes"
+          "meta": "Uncensored GGUF quantization of Qwen4-35B-A3B"
         },
         {
           "name": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-          "meta": "text-to-audio · ACE Music v1 Flash, local-inference edition, top open-weight vocals on AA"
+          "meta": "Music generation built for local inference"
         },
         {
-          "name": "Nanbeige/Nanbeige4.3-3B",
-          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-          "meta": "Apache 2.0 · 3B non-embedding, Looped Transformer agentic model, beats 9B–15B baselines"
+          "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "meta": "Non-uniform GGUF quantizations via GSQ and RCO"
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "meta": "Unsloth GGUF quants of Qwen4-35B-A3B"
+        },
+        {
+          "name": "ideogram-ai/Ideogram-4.6-dev",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "meta": "9.3B image-to-image editing model, dev build"
         },
         {
           "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
           "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-          "meta": "ComfyUI packaging of Ideogram-4.6-dev · 384k downloads"
+          "meta": "ComfyUI-ready repack of Ideogram 4.6 dev"
         },
         {
           "name": "ukisai/Swift-Qwen4-35B-A3B",
           "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-          "meta": "Apache 2.0 · reasoning-efficient Qwen4 derivative, -54% thinking tokens, +7pp Terminal-Bench"
+          "meta": "Reasoning-efficient derivative of Qwen4-35B-A3B"
         },
         {
           "name": "SteelmanLabs/Dexter-1-0.8B",
           "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-          "meta": "0.8B vision-language-action model for computer use, drives cursor from screen video"
-        },
-        {
-          "name": "thinkingmachines/Inkling-2-Mini-Base",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-          "meta": "Apache 2.0 · pretrained multimodal base (text+image) for fine-tuning research"
-        },
-        {
-          "name": "Lightricks/LTX-2.5",
-          "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "meta": "image-to-video · 15.8k likes, 3.3M downloads, gated"
-        },
-        {
-          "name": "Cloudflare/clef-2",
-          "url": "https://huggingface.co/Cloudflare/clef-2",
-          "meta": "Apache 2.0 · multimodal decision model, returns option probabilities in one forward pass"
-        },
-        {
-          "name": "CohereLabs/cohere-transcribe-2.0",
-          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-          "meta": "Apache 2.0 · 2B ASR, 14 languages, word-level timestamps and forced alignment"
+          "meta": "0.8B vision-language-action model for computer use"
         }
       ]
     }
@@ -474,7 +342,7 @@
       "title": "Free on OpenRouter",
       "url": "https://openrouter.ai/models?max_price=0",
       "link_label": "Browse free models on OpenRouter →",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "items": [
         {
           "name": "Google: Gemma 4 26B A4B (free)",
@@ -547,7 +415,7 @@
       "title": "Free on OpenCode Zen",
       "url": "https://opencode.ai/docs/zen/",
       "link_label": "See the full Zen catalog →",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "items": [
         {
           "name": "Big Pickle",
@@ -614,94 +482,68 @@
   },
   "quick_hits": [
     {
-      "title": "LMSYS and AMD tune Qwen3.8-Flash-Next to 232.6k tokens/s on a single MI355X",
-      "source": "@lmsysorg",
-      "url": "https://x.com/lmsysorg/status/2132888457341288722",
-      "date": "2026-12-15",
-      "scout_source": "opensource"
+      "title": "IBM Research and MIT introduce AnchorOpt for agent harness reliability",
+      "source": "omarsar0",
+      "url": "https://x.com/omarsar0/status/2133230986125332589"
     },
     {
-      "title": "SGLang kernel work brings DeepSeek-V4.1-Flash to Huawei Ascend 950",
-      "source": "@lmsysorg",
-      "url": "https://x.com/lmsysorg/status/2133104157552955416",
-      "date": "2026-12-15",
-      "scout_source": "opensource"
+      "title": "Axiom formally verifies core OpenSSL client paths in Lean, finding real bugs",
+      "source": "omarsar0",
+      "url": "https://x.com/omarsar0/status/2133251577666240941"
     },
     {
-      "title": "DeepMind study: LLMs attribute minds by agency, not experience, in moral judgments",
-      "source": "@omarsar0",
-      "url": "https://x.com/omarsar0/status/2132858225422971027",
-      "date": "2026-12-15",
-      "scout_source": "x"
+      "title": "SpeechifyAI releases Homer v1.0 dictation model via API",
+      "source": "omarsar0",
+      "url": "https://x.com/omarsar0/status/2133253763431350719"
     },
     {
-      "title": "Graph-Looped Transformers lower validation loss at every model size",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.23876",
-      "date": "2026-12-15",
-      "scout_source": "research"
+      "title": "Nous Research ships Hermes Agent as native iOS and Android apps",
+      "source": "NousResearch",
+      "url": "https://x.com/NousResearch/status/2133260302691303769"
     },
     {
-      "title": "Merging RL experts adds skills but compounds drift",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.24751",
-      "date": "2026-12-15",
-      "scout_source": "research"
+      "title": "DeepLearning.AI launches free course on adapting teamwork for AI-assisted development",
+      "source": "DeepLearningAI",
+      "url": "https://x.com/DeepLearningAI/status/2133238221534285946"
     },
     {
-      "title": "Agnosia strips harmful visual concepts from VLMs without fine-tuning",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.25035",
-      "date": "2026-12-15",
-      "scout_source": "research"
+      "title": "Bivia plugin applies meaning-based data processing to spreadsheets and documents",
+      "source": "omarsar0",
+      "url": "https://x.com/omarsar0/status/2133277678996434993"
     },
     {
-      "title": "UniBody distills SAM 3D Body into a single whole-body decoder",
-      "source": "HuggingFace",
-      "url": "https://huggingface.co/papers/2612.24195",
-      "date": "2026-12-15",
-      "scout_source": "research"
+      "title": "Ribbit Capital eyes $1.5B across three new funds",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
     },
     {
-      "title": "Anthropic lays out seven principles for independent evaluators inside frontier labs",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "date": "2026-12-15",
-      "scout_source": "official"
+      "title": "Orange Collective has a new playbook for AI-native venture capital",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
     },
     {
-      "title": "OpenAI: frontier firms are 7x more likely to run computer-use agents",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "date": "2026-12-15",
-      "scout_source": "official"
+      "title": "Qualcomm closes aiMotive acquisition and folds its tools into Snapdragon Ride",
+      "source": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/qualcomm-closes-aimotive-buy-folds-tools-into-snapdragon-ride"
     },
     {
-      "title": "LG to unveil a bipedal CLOiD humanoid at CES 2027",
-      "source": "ChannelNews",
-      "url": "https://www.channelnews.com.au/ces-2027-lg-to-unveil-two-legged-humanoid-cloid-robot/",
-      "date": "2026-12-15",
-      "scout_source": "hardware"
+      "title": "IONOS brings Momentum AI platform to the US with an AI Receptionist",
+      "source": "IONOS",
+      "url": "https://www.ionos.com/newsroom/news/ionos-brings-momentum-ai-platform-to-us-market/"
     },
     {
-      "title": "Pudu Robotics to bring D9 and D7 humanoids to North America at CES 2027",
-      "source": "RoboticsTomorrow",
-      "url": "https://www.roboticstomorrow.com/news/2026/12/15/pudu-robotics-to-return-to-ces-2027-with-north-american-debuts-of-humanoid-and-semi-humanoid-robots-showcasing-expanded-robotics-portfolio/27516",
-      "date": "2026-12-15",
-      "scout_source": "hardware"
+      "title": "Show HN: CodeRAG – ask questions about any GitHub repo with line citations",
+      "source": "Hacker News",
+      "url": "https://codrag-xi.vercel.app/"
     },
     {
-      "title": "AMD extends Hyperloom optimization to Radeon GPUs and Ryzen AI Max+ 395",
-      "source": "AMD Newsroom",
-      "url": "https://newsroom.amd.com/news/amd-hyperloom-expands-to-select-radeon-gpus-and-ryzen-ai-max/",
-      "date": "2026-12-15",
-      "scout_source": "hardware"
+      "title": "Show HN: Microapps, open-source desktop sandbox for agent-built apps",
+      "source": "Hacker News",
+      "url": "https://github.com/RohitEdathil/microapps"
     }
   ],
   "spiked": {
-    "low signal": 26,
-    "duplicate url": 1,
-    "same story": 7,
-    "already ran": 7
+    "same story": 1,
+    "already ran": 6
   }
 }
