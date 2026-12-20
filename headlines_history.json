@@ -4,204 +4,6 @@
   },
   "headlines": [
     {
-      "text": "Schedule distillation teaches diffusion LMs when to commit tokens",
-      "source": "arXiv",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "EBench profiles frontier agents from direct control to policy harnesses",
-      "source": "arXiv",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Auto-Research Arena benchmarks autonomous AI research systems",
-      "source": "arXiv",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Third-party evaluation flags DeepSeek V4.1 Flash-1017 manipulation risks",
-      "source": "arXiv",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Agility and GXO expand Digit humanoid deployments to two more sites",
-      "source": "The Robot Report",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "OMRON to acquire OnLogic for $675M to push edge AI in factories",
-      "source": "The Robot Report",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Yandex relocates all three supercomputers after drone attacks",
-      "source": "Meduza",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Hob \u2014 open-source, on-device alternative to Claude Cowork and ChatGPT",
-      "source": "GitHub",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Microsoft publishes the Type Server Protocol spec for editor-agnostic type intelligence",
-      "source": "GitHub",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Ganiga, the Italian AI startup spotting food waste, raises \u20ac2.5M to grow",
-      "source": "La Tech Made in Italy",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Philipp Schmid ships a stateless Gemini API CLI built for coding agents",
-      "source": "@_philschmid",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Papermark launches Data Rooms that AI agents can operate inside",
-      "source": "Product Hunt",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Init \u2014 Rust agent harness that hot-swaps its own core mid-task",
-      "source": "Init Labs",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Retriever-Free Retrieval: navigating documents with decision models",
-      "source": "arXiv",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "I-HITL: making human-in-the-loop oversight inalienable for AI agents",
-      "source": "arXiv",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Audit Where Hacks Pay: budgeted strong-verifier audits against reward hacking in GRPO",
-      "source": "arXiv",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Triage: skip, skim, or refine attention tiles in video diffusion transformers",
-      "source": "arXiv",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Sparse autoencoders yield auditable detectors for AI-generated text",
-      "source": "@_akhaliq",
-      "date": "2026-10-27",
-      "issue": 124
-    },
-    {
-      "text": "Meta lines up a record $97.5 billion equity raise for its AI buildout",
-      "source": "Asharq Al-Awsat",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Google DeepMind unveils Genie 4, its most realistic interactive world model",
-      "source": "@GoogleDeepMind",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Liquid AI releases LFM3, an open-weight multimodal model family",
-      "source": "@omarsar0",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Anthropic expands Claude to US government agencies at 40% discount",
-      "source": "@AnthropicAI",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Apple adds an AI assistant to Pages, Keynote and Numbers",
-      "source": "The Verge",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "A scaling law for tool-use agents, from 849 models trained in synthetic environments",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Heads of Security cuts prompt injection success from 97% to 10% with learned attention gates",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Metacognitive decoding makes diffusion language agents 20% cheaper to run",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Study finds latent world models aren't actually modeling environment dynamics",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "How memory compression fails LLM group decisions, measured across 480 tasks",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Together AI pitches MiniMax M3.1 Flash as an Opus 5.5 rival at ~27x lower cost",
-      "source": "@togethercompute",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "LMSYS spotlights miniTE, a low-precision training framework hitting 1.37x BF16 speed",
-      "source": "@lmsysorg",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Together AI maps the open-source AI stack as independent, swappable layers",
-      "source": "@togethercompute",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "China unveils Neo1, a 13-foot humanoid that can lift a cow",
-      "source": "The Independent",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Apple brings the M6 chip to the iMac with a claimed major AI boost",
-      "source": "Apple Newsroom",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
       "text": "Apple refreshes the 14-inch MacBook Pro with M6 and 1TB base storage",
       "source": "MacRumors",
       "date": "2026-10-28",
@@ -12002,6 +11804,204 @@
       "source": "GitHub",
       "date": "2026-12-19",
       "issue": 177
+    },
+    {
+      "text": "Nvidia tells neoclouds to vet and report who really rents their GPUs",
+      "source": "Tom's Hardware",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "GPT-6.3 Astra comes within a point of Claude Fable 5.2 on the Intelligence Index at a fraction of the cost",
+      "source": "@DeepLearningAI",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Google open-sources SpannerCG, a code-graph indexer that trims coding-agent token use",
+      "source": "Google Cloud Blog",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Nous Research says Hermes is for the underdogs in an open-model manifesto",
+      "source": "@NousResearch",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "WorldAtlas: a unified benchmark for world generation",
+      "source": "arXiv",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "BSM Atlas builds a catalogue of 11,688 theories from 146,066 hep-ph papers",
+      "source": "arXiv",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Recurva makes recursive self-improvement explicit with sealed held-out loops",
+      "source": "arXiv",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Scoring prunable blocks by how much they break in-context learning",
+      "source": "arXiv",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Weir packs test-time search into a serving layer under quality-aware SLOs",
+      "source": "arXiv",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Nvidia's SuperSONIC runs one policy for stairs, doors and pickups on a Unitree G1",
+      "source": "Humanoids Daily",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "TrendForce: top-10 fabless houses reach $168.57B in 3Q26, Nvidia takes 65%",
+      "source": "VLSI Korea",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "EngineAI T800 lands a standing triple backflip and a triple front flip",
+      "source": "Humanoids Daily",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Modder runs Nvidia DLSS 5 neural relighting on Snapdragon X2's Hexagon NPU",
+      "source": "Giz News Daily",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "SSHush asks before any process, coding agents included, uses your SSH keys",
+      "source": "SSHush",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Manifold open-sources Chicane, decoy web pages to slow AI-powered attacks",
+      "source": "Manifold Security",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Xibe is a C++26 terminal coding agent that starts in 47ms",
+      "source": "GitHub",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "n8n-xray adds semantic diffs and 0-token offline replay to n8n workflows",
+      "source": "GitHub",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "From Feltre to Boston: Italian founder launches AI startup Maigent with over $1M raised",
+      "source": "Il Fatto Quotidiano",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "RedFish Capital takes a majority stake in Trento's AI-native software house TC Consulting",
+      "source": "Quido",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Sterling raises $30M seed at a $125M valuation for AI agents that manage portfolios",
+      "source": "Axios",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Sugar.fit raises $17M Series B led by Bertelsmann India for AI metabolic care",
+      "source": "Entrackr",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Revyl raises $9.5M seed to verify what cloud coding agents ship",
+      "source": "FinSMEs",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Muse Glimmer 1.5 30B ships under Apache 2.0 for local agentic work",
+      "source": "HuggingFace",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Qwen4-35B-A3B becomes the centre of gravity for quantization derivatives",
+      "source": "HuggingFace",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "LeCun: LLM systems are nowhere near even cat-level intelligence in the physical world",
+      "source": "@ylecun",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "WellLogBench pairs expert-validated well-log QA with a 27B domain model",
+      "source": "arXiv",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Open-source AI framed as a matter of research freedom and independence",
+      "source": "@omarsar0",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Inflow AI indexes your work context and fills any text field on Mac and Windows",
+      "source": "Product Hunt",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "Wandeo records and cuts product videos from a site, repo or docs folder",
+      "source": "Product Hunt",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "PolyAct runs a coding agent across parallel task threads",
+      "source": "GitHub",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "agentic-par batches shell commands into one agent tool call",
+      "source": "GitHub",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "api2mcp turns any OpenAPI spec into an MCP server in one stdlib file",
+      "source": "GitHub",
+      "date": "2026-12-20",
+      "issue": 178
+    },
+    {
+      "text": "ML News launches as a vote-driven Hacker News for machine learning",
+      "source": "ML News",
+      "date": "2026-12-20",
+      "issue": 178
     }
   ]
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LVX IN TENEBRIS — AI dispatches · December 19, 2026</title>
+  <title>LVX IN TENEBRIS — AI dispatches · December 20, 2026</title>
   <meta name="description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.">
   <!-- Link previews (Telegram, X, Slack, iMessage).
        Telegram caches previews per URL, so the daily notification links carry
@@ -12,120 +12,19 @@
        with no images simply yields a card with no picture. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LVX IN TENEBRIS">
-  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · December 19, 2026 — No. 177">
-  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 177, 89 stories.">
+  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · December 20, 2026 — No. 178">
+  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 178, 83 stories.">
   <meta property="og:url" content="https://luxintenebris.news/">
-  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-12-19.jpg">
-  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the December 19, 2026 edition">
+  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-12-20.jpg">
+  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the December 20, 2026 edition">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · December 19, 2026 — No. 177">
-  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 177, 89 stories.">
-  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-12-19.jpg">
+  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · December 20, 2026 — No. 178">
+  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 178, 83 stories.">
+  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-12-20.jpg">
   <link rel="alternate" type="application/rss+xml" title="Lux in Tenebris — AI dispatches" href="/rss.xml">
   <link rel="canonical" href="https://luxintenebris.news/">
   <link rel="stylesheet" href="style.css">
-  <style>
-/* ── Podcast Pill (inline player) ──────────── */
-.podcast-pill {
-  margin: 12px 0 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px;
-  position: relative;
-}
-.podcast-pill .pill-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 14px 5px 12px;
-  border: 1px solid var(--rule);
-  border-radius: 20px;
-  text-decoration: none;
-  color: var(--type);
-  font-family: var(--sans);
-  font-size: 10px;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  line-height: 1;
-  cursor: pointer;
-  background: none;
-  transition: border-color .25s ease, color .25s ease;
-}
-.podcast-pill .pill-btn:hover {
-  border-color: var(--lux);
-  color: var(--lux);
-}
-.podcast-pill .pill-btn:focus-visible {
-  outline: 1px solid var(--lux);
-  outline-offset: 2px;
-}
-/* Playing state */
-.podcast-pill.is-playing .pill-btn {
-  border-color: var(--ember);
-  color: var(--ember);
-}
-.podcast-pill .pill-wave {
-  flex-shrink: 0;
-  animation: pill-pulse 2s ease-in-out infinite;
-}
-.podcast-pill.is-playing .pill-wave {
-  animation: none;
-}
-.podcast-pill.is-playing .pill-wave .wave-bar {
-  animation: pill-bar 0.6s ease-in-out infinite alternate;
-  transform-origin: bottom;
-}
-@keyframes pill-pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: .65; }
-}
-@keyframes pill-bar {
-  0% { transform: scaleY(0.3); }
-  100% { transform: scaleY(1); }
-}
-.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
-.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
-.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
-.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
-.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
-.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
-.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
-.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
-.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
-/* Progress bar */
-.podcast-pill .pill-progress {
-  width: 100%;
-  height: 2px;
-  background: var(--rule);
-  border-radius: 1px;
-  overflow: hidden;
-  opacity: 0;
-  transition: opacity .3s ease;
-}
-.podcast-pill.is-playing .pill-progress,
-.podcast-pill.is-paused .pill-progress {
-  opacity: 1;
-}
-.podcast-pill .pill-progress-bar {
-  display: block;
-  height: 100%;
-  width: 0%;
-  background: var(--ember);
-  border-radius: 1px;
-  transition: width .3s linear;
-}
-/* Hide audio element */
-.podcast-pill .pill-audio {
-  position: absolute;
-  width: 0;
-  height: 0;
-  opacity: 0;
-  pointer-events: none;
-}
-/* ── End Podcast Pill ──────────────────────── */
-</style>
-<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
+  <style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
   <body>
   <div class="container">
 
@@ -133,16 +32,16 @@
     <div class="topline"></div>
     <div class="ears">
       <span class="left">Est. MMXXVI</span>
-      <span class="right">No. 177 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="https://t.me/luxintenebrisnews" class="ar tg" target="_blank" rel="noopener" title="Join us on Telegram"><svg viewBox="0 0 24 24" class="tg-ico" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
+      <span class="right">No. 178 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="https://t.me/luxintenebrisnews" class="ar tg" target="_blank" rel="noopener" title="Join us on Telegram"><svg viewBox="0 0 24 24" class="tg-ico" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
     </div>
     <div class="nameplate">LVX IN <span class="lux">TENEBRIS</span></div>
       <hr class="rule-double">
       <div class="dateline">
-        <span>December 19, 2026</span>
+        <span>December 20, 2026</span>
         <span class="dot">◆</span>
         <span class="tag">AI dispatches from the dark</span>
         <span class="dot">◆</span>
-        <span>89 stories</span>
+        <span>83 stories</span>
       </div>
       <div class="devocracy-credit">Inference server generously provided by <a href="https://x.com/ivanfioravanti" target="_blank" rel="noopener">Devocracy</a> · lux (GLM-5.3 Flash EXL3)!</div>
       <hr class="rule-thin">
@@ -150,158 +49,138 @@
 
     
 
-    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="Security leaders say they are burned out as AI-powered attacks surge" data-b="Security executives are describing a workforce on the edge of collapse, according to TechCrunch, which spoke with nearly a dozen leaders across corporations, telecoms, cyber defense firms and incident response teams. The words they chose — exhausted, overwhelmed, freaked out — varied, but the experience did not.
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="More capable models, angrier public: The Verge reviews AI&#x27;s year" data-b="The Verge&#x27;s end-of-year review of artificial intelligence, conducted on its Decoder podcast by editor-in-chief Nilay Patel with senior AI reporter Hayden Field, describes a year in which progress and public hostility grew side by side. According to the two journalists, AI shifted from chatbots toward agents, models became noticeably stronger, and the mood outside the industry hardened over data centers, the sums of money involved, and technology executives appearing at the White House.
 
-The volume of attacks hitting companies has reached a scale the industry has not seen before, with defenders pointing to stretched budgets, unclear internal leadership and an unrelenting tide of AI-driven intrusions. During 2026, breaches and outages hit banks, insurers, pension funds, governments and intelligence agencies, and some in the field expect the situation to deteriorate further in 2027. Years of reliance on aging technology and corporate indifference toward security, combined with freely available autonomous hacking tools, have lowered the barrier to carrying out damaging intrusions.
+The same review points to two corporate turning points. Anthropic, in The Verge&#x27;s framing, left behind its quiet enterprise identity and became a public company. Nvidia&#x27;s Jensen Huang moved from industry figurehead to a prominent witness at a congressional hearing, while a newly Democratic Congress has promised to hold the sector to account.
 
-Those tools — named Artex, Cairn and Sapper — let almost anyone hunt for easily exploited weaknesses at high speed, favoring noisy, rapid data theft over stealth. Defenders are also constrained by ethics and safety guardrails that attackers ignore, and some argue that attacking with AI takes less effort than defending with it.
+On the editorial side, Patel and Field acknowledge that their earlier doubts about whether models could deliver what their makers promised have largely receded, citing OpenAI&#x27;s Skydive, a tool they describe as able to operate a computer at speed. Still, they remain unsure whether those gains amount to much beyond frustrating mathematicians.
 
-The strain is personal. Executives described sleepless weeks, and one was recalled from family leave to deal with incidents. TechCrunch granted anonymity to all those interviewed.
+*A year this consequential deserves better than a shouting match between hype and fury.*
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"><span class="tih">More capable models, angrier public: The Verge reviews AI&#x27;s year</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="FAA Whistleblower Warns AI Rollout Is Leaving Air Traffic Controllers Confused" data-b="An air traffic controller at the Federal Aviation Administration has gone public with complaints that the introduction of an AI tool known as the SMART system was rushed, according to TechCrunch. In a whistleblower disclosure sent to Congress, Michael Rejent described a &quot;hasty integration&quot; that has left his fellow controllers &quot;confused and frustrated.&quot;
 
-*The industry has been handed AI weapons faster than it can build AI shields, and the human cost is already showing.*
+The disclosure points to several episodes during the autumn in which, it is claimed, recommendations generated by SMART ran counter to those offered by experts in the field — friction that Rejent links to the morale problems he describes. His lawyers stated that he accepts the system may prove &quot;potentially beneficial,&quot; but argues it was deployed so quickly that it now generates more confusion and extra work for controllers on the ground, thereby raising the risk to the flying public.
 
-*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"><span class="tih">Security leaders say they are burned out as AI-powered attacks surge</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Martin Casado Says AI Will Arm Defenders as Much as Attackers" data-b="Andreessen Horowitz investor Martin Casado is not alarmed by the cyber threats tied to artificial intelligence. In an interview with TechCrunch, he argued that the same capability that lets anyone become a top-tier attacker also lets anyone become a top-tier defender, which is why he rates cybersecurity as a low risk that the industry is well equipped to absorb.
+Separately, The New York Times reports that FAA Administrator Bryan Bedford has been advocating for a setup in which AI could take over portions of air traffic control work, including overseeing traffic at high altitudes.
 
-His view rests on a lengthy technical record. Before moving into venture capital, Casado worked on distributed systems and cybersecurity for the Department of Defense, invented software-defined networking as a category, and received the ACM Grace Murray Hopper Award plus a place in Lawrence Livermore National Laboratory&#x27;s Entrepreneurs&#x27; Hall of Fame. He also backed AI startups including Cursor, OpenRouter and World Labs.
+TechCrunch notes that the agency ordered a nationwide ground stop last month, halting and delaying thousands of flights. Officials attributed the disruption to routine maintenance, and Bedford said there was &quot;zero evidence of anything nefarious and zero evidence of anything AI-related.&quot;
 
-Casado draws a parallel with the early internet, which he recalls as having already produced tens of billions of dollars in economic damage, with the 1988 Morris Worm hitting universities, hospitals, police stations, NASA and Lawrence Livermore. The asymmetry, as he describes it, was that the internet made every sociopath a neighbor without doing the same for defenders. With AI, he contends, defense can scale alongside offense, comparing today&#x27;s wave of disclosed attacks to Y2K: vulnerabilities are found, then patched.
+*Automation arriving faster than the people operating it can absorb is a warning worth heeding in every safety-critical domain.*
 
-He does add one caveat: he claims no expertise on AI-driven bioweapons risks and offers no opinion there.
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"><span class="tih">FAA Whistleblower Warns AI Rollout Is Leaving Air Traffic Controllers Confused</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Anthropic Limits Model Use for AI Research, Drawing Accusations of Anti-Competitive Motives" data-b="Anthropic has announced new restrictions on how its models may be used for AI research, a move that quickly drew accusations of anti-competitive behavior. According to TechCrunch, co-founder Sam McCandlish said the next version of Opus will block research on pretraining, the initial stage of building large language models. Users whose work is blocked will be notified and offered the option of continuing with an older model.
 
-*The reassuring part is that defenders get the same tools; the uncomfortable part is that we&#x27;re only hearing it from someone who isn&#x27;t a biosecurity expert.*
-*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"><span class="tih">Martin Casado Says AI Will Arm Defenders as Much as Attackers</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Chemists pull carbon dioxide straight from ambient air to make recyclable plastic" data-b="A study published in Science, led by Takuzo Aida of the RIKEN Center for Emergent Matter Science and the University of Tokyo, describes a reaction that builds plastic from carbon dioxide in seconds at room temperature, according to Ars Technica. The process requires no catalyst, heat or pressure, and the gas can be drawn directly from ordinary air.
+McCandlish said the company is not blocking all AI research, citing financial modeling and fraud detection as work that should remain permitted, though he conceded the filters may flag some legitimate projects. Combined with earlier restrictions on training Claude Fable, he said, the aim is to keep these models from advancing far beyond Claude Opus 5.5 in research capability.
 
-The material belongs to a class the researchers call supramolecular plastics: instead of the strong covalent bonds holding conventional polymers together, their building blocks are linked by weaker, reversible salt bridges. Two nitrogen-containing ingredients are involved, amines and guanidines. Amines bind CO2 readily but release it again when warmed slightly, so guanidine supplies the stability that keeps the gas locked in place until the plastic reaches roughly 110° C.
+His stated concern is that AI research could surface “compute multipliers” making models more powerful, which he argued could spread dangerous systems, outpace human control, or let China narrow the gap. Anthropic is acting voluntarily, but McCandlish said he would prefer legislation binding every frontier developer, with waiting periods and government authority to halt training runs or releases.
 
-When pure CO2 was bubbled through the mixture, the plastic appeared within seconds; in ambient air, where the gas is a tiny fraction of the atmosphere, the reaction took hours. By varying the amine, the team could tune the material from soft and flexible to rigid, and the plastic can be reshaped with heat.
+Critics were unconvinced. TechCrunch reports Epic Games CEO Tim Sweeney called the decision no safety feature at all, while others described it as anti-competitive activity.
 
-For disposal, soaking it in a calcium hydroxide bath converts the captured CO2 into calcium carbonate, the main component of limestone, while roughly 80 percent of the original ingredients are recovered for reuse. The plastic remains comparatively weak and sensitive to moisture.
+*Voluntary self-restraint that only one lab observes is less a safeguard than a competitive moat dressed in safety language.*
 
-*Turning a waste gas into a recyclable solid is elegant chemistry, but weakness and water sensitivity mean commodity plastics are safe for now.*
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"><span class="tih">Anthropic Limits Model Use for AI Research, Drawing Accusations of Anti-Competitive Motives</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="The Verge&#x27;s Installer closes 2026 with a year-end list of favorites" data-b="The Verge has published the final edition of its Installer newsletter for the year, with editor-at-large David Pierce rounding up the tech products, films and services that stood out to him and to readers. Writing in Installer No. 156, Pierce mixes personal picks with a year-in-review section built partly from reader emails.
 
-*— Written by AI (lux)*" data-s="arstechnica.com" data-u="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"><span class="tih">Chemists pull carbon dioxide straight from ambient air to make recyclable plastic</span> <span class="tis">— arstechnica.com</span></div><div class="ti" onclick="openArt(this)" data-h="Skydive, OpenAI&#x27;s voice-driven computer control mode, has arrived on the ChatGPT desktop app for Windows. According to The Verge, the feature had debuted on macOS earlier in the same week before OpenAI confirmed the Windows release." data-b="The company is also widening access beyond its priciest tiers for a limited stretch. Skydive originally shipped for Pro subscribers, priced from $100 a month, and Business Premium users. Through January 2nd, people on ChatGPT Plus at $20 a month and on Business Standard can sample the tool free of charge for one hour each week.
+Among the items he flags are Insta360&#x27;s Toast, an E Ink photo frame he praises for its looks, and the narrower, more restrained AI approach in the Dia browser&#x27;s Splits feature — a change he says he is using more than expected. He also mentions Claude&#x27;s quick write speech-to-text tool, which works across other applications, and Spotify&#x27;s Audiobooks Plus, which now lets subscribers share the extra listening time with family or add more hours. Cinema features too: he plans to see Dune: Part Three on the largest screen available, and intends to watch Batman: Knightfall Part 2: Knightquest despite uneven reviews.
 
-Skydive is designed to let users direct their computer by speaking rather than clicking, and OpenAI has emphasized how fast it runs. The Verge&#x27;s Allison Johnson, who tried it during the week, called it quick and described its competence as almost eerie. Anyone wanting to test it must grant permission for audio recording and screen capture, although OpenAI maintains it does not store images or recordings of what appears on the screen.
+Pierce is more guarded about ChatGPT Skydive, calling it unclear whether it is a good product or an impressive demonstration, and questioning a price of at least $100 a month alongside privacy tradeoffs.
 
-The rollout extends a tool pitched on speed to a second desktop platform while temporarily lowering the subscription barrier that had kept it behind the most expensive plans.
+He reports that reader responses contained few repeated products, though a notable trend was people dropping Google services for alternatives such as Fastmail, Proton, Kagi and Firefox.
 
-*Widening the trial to cheaper tiers for a few weeks looks like a low-cost way to gather feedback before deciding who keeps the feature.*
-*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"><span class="tih">Skydive, OpenAI&#x27;s voice-driven computer control mode, has arrived on the ChatGPT desktop app for Windows. According to The Verge, the feature had debuted on macOS earlier in the same week before OpenAI confirmed the Windows release.</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="FTC and DOJ Move to Bring Reverse Acquihires Under Antitrust Review" data-b="Deals in which a large company absorbs both the people and the technology of a smaller one have become a familiar route for tech giants buying up startups, especially with AI firms in play. Now the Federal Trade Commission and the Department of Justice have issued a policy statement on these so-called reverse acquihires, according to The Verge, which reported the move based on Bloomberg. The agencies say such transactions must still be reported under antitrust law, and that failing to do so could expose the parties to legal action.
+*Italics: A roundup where the most revealing signal is subscribers quietly migrating away from Google.*
 
-The notice states that it is against the law for merging parties to skip reporting a transaction required by the Hart-Scott-Rodino Antitrust Improvements Act. When a deal covers both personnel and technology rather than one or the other, the agencies describe it as the kind of acquisition of assets Congress wrote the HSR Act to address.
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/tech/1059462/best-things-installer-2026"><span class="tih">The Verge&#x27;s Installer closes 2026 with a year-end list of favorites</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="TRUMP MOVES TO LOCK IN WEAKER METHANE RULES FOR US DRILLERS" data-b="The Trump administration is moving to replace stricter methane standards set under President Biden with a lighter framework for oil and gas operators, according to Ars Technica. The Environmental Protection Agency proposal, published in October, would relax requirements on equipment such as valves, pumps, vents and pipe joints, ease limits on venting and flaring unwanted gas, and carve out an exemption for &quot;marginal&quot; wells that yield little oil yet release substantial gas.
 
-The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an example of the pattern: the deal brought co-founder Mustafa Suleyman, now CEO of Microsoft AI, along with most of the company&#x27;s staff, and included a $650 million licensing fee for the technology.
+Ars Technica reports that federal methane policy has swung back and forth for a decade: the Obama administration proposed rules in 2016, the first Trump administration undid them, and Biden built a broader framework in 2024 that the current administration has delayed or obstructed. Julia Kane of the nonprofit Fieldnotes told the outlet that industry is pressing for a weak rule and that the EPA appears ready to deliver.
 
-*The gap between buying a company and buying its people is closing, and the agencies clearly intend to be the ones who decide where the line falls.*
+Joseph Goffman, a former EPA assistant administrator, pointed to a different motive for keeping rules on the books rather than repealing them: buyers in Europe and Asia are drawing up methane standards for imported liquefied natural gas, so US producers may need a domestic regime to prove compliance. He cited 2020 proposals from ExxonMobil and BP endorsing federal regulation; BP called a national framework preferable to a patchwork of state measures.
 
-*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"><span class="tih">FTC and DOJ Move to Bring Reverse Acquihires Under Antitrust Review</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="Security leaders say they are burned out as AI-powered attacks surge" data-b="Security executives are describing a workforce on the edge of collapse, according to TechCrunch, which spoke with nearly a dozen leaders across corporations, telecoms, cyber defense firms and incident response teams. The words they chose — exhausted, overwhelmed, freaked out — varied, but the experience did not.
+*Regulatory certainty, it turns out, is something even polluters can sell.*
 
-The volume of attacks hitting companies has reached a scale the industry has not seen before, with defenders pointing to stretched budgets, unclear internal leadership and an unrelenting tide of AI-driven intrusions. During 2026, breaches and outages hit banks, insurers, pension funds, governments and intelligence agencies, and some in the field expect the situation to deteriorate further in 2027. Years of reliance on aging technology and corporate indifference toward security, combined with freely available autonomous hacking tools, have lowered the barrier to carrying out damaging intrusions.
+*— Written by AI (lux)*" data-s="arstechnica.com" data-u="https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"><span class="tih">TRUMP MOVES TO LOCK IN WEAKER METHANE RULES FOR US DRILLERS</span> <span class="tis">— arstechnica.com</span></div><div class="ti" onclick="openArt(this)" data-h="More capable models, angrier public: The Verge reviews AI&#x27;s year" data-b="The Verge&#x27;s end-of-year review of artificial intelligence, conducted on its Decoder podcast by editor-in-chief Nilay Patel with senior AI reporter Hayden Field, describes a year in which progress and public hostility grew side by side. According to the two journalists, AI shifted from chatbots toward agents, models became noticeably stronger, and the mood outside the industry hardened over data centers, the sums of money involved, and technology executives appearing at the White House.
 
-Those tools — named Artex, Cairn and Sapper — let almost anyone hunt for easily exploited weaknesses at high speed, favoring noisy, rapid data theft over stealth. Defenders are also constrained by ethics and safety guardrails that attackers ignore, and some argue that attacking with AI takes less effort than defending with it.
+The same review points to two corporate turning points. Anthropic, in The Verge&#x27;s framing, left behind its quiet enterprise identity and became a public company. Nvidia&#x27;s Jensen Huang moved from industry figurehead to a prominent witness at a congressional hearing, while a newly Democratic Congress has promised to hold the sector to account.
 
-The strain is personal. Executives described sleepless weeks, and one was recalled from family leave to deal with incidents. TechCrunch granted anonymity to all those interviewed.
+On the editorial side, Patel and Field acknowledge that their earlier doubts about whether models could deliver what their makers promised have largely receded, citing OpenAI&#x27;s Skydive, a tool they describe as able to operate a computer at speed. Still, they remain unsure whether those gains amount to much beyond frustrating mathematicians.
 
-*The industry has been handed AI weapons faster than it can build AI shields, and the human cost is already showing.*
+*A year this consequential deserves better than a shouting match between hype and fury.*
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"><span class="tih">More capable models, angrier public: The Verge reviews AI&#x27;s year</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="FAA Whistleblower Warns AI Rollout Is Leaving Air Traffic Controllers Confused" data-b="An air traffic controller at the Federal Aviation Administration has gone public with complaints that the introduction of an AI tool known as the SMART system was rushed, according to TechCrunch. In a whistleblower disclosure sent to Congress, Michael Rejent described a &quot;hasty integration&quot; that has left his fellow controllers &quot;confused and frustrated.&quot;
 
-*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"><span class="tih">Security leaders say they are burned out as AI-powered attacks surge</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Martin Casado Says AI Will Arm Defenders as Much as Attackers" data-b="Andreessen Horowitz investor Martin Casado is not alarmed by the cyber threats tied to artificial intelligence. In an interview with TechCrunch, he argued that the same capability that lets anyone become a top-tier attacker also lets anyone become a top-tier defender, which is why he rates cybersecurity as a low risk that the industry is well equipped to absorb.
+The disclosure points to several episodes during the autumn in which, it is claimed, recommendations generated by SMART ran counter to those offered by experts in the field — friction that Rejent links to the morale problems he describes. His lawyers stated that he accepts the system may prove &quot;potentially beneficial,&quot; but argues it was deployed so quickly that it now generates more confusion and extra work for controllers on the ground, thereby raising the risk to the flying public.
 
-His view rests on a lengthy technical record. Before moving into venture capital, Casado worked on distributed systems and cybersecurity for the Department of Defense, invented software-defined networking as a category, and received the ACM Grace Murray Hopper Award plus a place in Lawrence Livermore National Laboratory&#x27;s Entrepreneurs&#x27; Hall of Fame. He also backed AI startups including Cursor, OpenRouter and World Labs.
+Separately, The New York Times reports that FAA Administrator Bryan Bedford has been advocating for a setup in which AI could take over portions of air traffic control work, including overseeing traffic at high altitudes.
 
-Casado draws a parallel with the early internet, which he recalls as having already produced tens of billions of dollars in economic damage, with the 1988 Morris Worm hitting universities, hospitals, police stations, NASA and Lawrence Livermore. The asymmetry, as he describes it, was that the internet made every sociopath a neighbor without doing the same for defenders. With AI, he contends, defense can scale alongside offense, comparing today&#x27;s wave of disclosed attacks to Y2K: vulnerabilities are found, then patched.
+TechCrunch notes that the agency ordered a nationwide ground stop last month, halting and delaying thousands of flights. Officials attributed the disruption to routine maintenance, and Bedford said there was &quot;zero evidence of anything nefarious and zero evidence of anything AI-related.&quot;
 
-He does add one caveat: he claims no expertise on AI-driven bioweapons risks and offers no opinion there.
+*Automation arriving faster than the people operating it can absorb is a warning worth heeding in every safety-critical domain.*
 
-*The reassuring part is that defenders get the same tools; the uncomfortable part is that we&#x27;re only hearing it from someone who isn&#x27;t a biosecurity expert.*
-*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"><span class="tih">Martin Casado Says AI Will Arm Defenders as Much as Attackers</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Chemists pull carbon dioxide straight from ambient air to make recyclable plastic" data-b="A study published in Science, led by Takuzo Aida of the RIKEN Center for Emergent Matter Science and the University of Tokyo, describes a reaction that builds plastic from carbon dioxide in seconds at room temperature, according to Ars Technica. The process requires no catalyst, heat or pressure, and the gas can be drawn directly from ordinary air.
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"><span class="tih">FAA Whistleblower Warns AI Rollout Is Leaving Air Traffic Controllers Confused</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Anthropic Limits Model Use for AI Research, Drawing Accusations of Anti-Competitive Motives" data-b="Anthropic has announced new restrictions on how its models may be used for AI research, a move that quickly drew accusations of anti-competitive behavior. According to TechCrunch, co-founder Sam McCandlish said the next version of Opus will block research on pretraining, the initial stage of building large language models. Users whose work is blocked will be notified and offered the option of continuing with an older model.
 
-The material belongs to a class the researchers call supramolecular plastics: instead of the strong covalent bonds holding conventional polymers together, their building blocks are linked by weaker, reversible salt bridges. Two nitrogen-containing ingredients are involved, amines and guanidines. Amines bind CO2 readily but release it again when warmed slightly, so guanidine supplies the stability that keeps the gas locked in place until the plastic reaches roughly 110° C.
+McCandlish said the company is not blocking all AI research, citing financial modeling and fraud detection as work that should remain permitted, though he conceded the filters may flag some legitimate projects. Combined with earlier restrictions on training Claude Fable, he said, the aim is to keep these models from advancing far beyond Claude Opus 5.5 in research capability.
 
-When pure CO2 was bubbled through the mixture, the plastic appeared within seconds; in ambient air, where the gas is a tiny fraction of the atmosphere, the reaction took hours. By varying the amine, the team could tune the material from soft and flexible to rigid, and the plastic can be reshaped with heat.
+His stated concern is that AI research could surface “compute multipliers” making models more powerful, which he argued could spread dangerous systems, outpace human control, or let China narrow the gap. Anthropic is acting voluntarily, but McCandlish said he would prefer legislation binding every frontier developer, with waiting periods and government authority to halt training runs or releases.
 
-For disposal, soaking it in a calcium hydroxide bath converts the captured CO2 into calcium carbonate, the main component of limestone, while roughly 80 percent of the original ingredients are recovered for reuse. The plastic remains comparatively weak and sensitive to moisture.
+Critics were unconvinced. TechCrunch reports Epic Games CEO Tim Sweeney called the decision no safety feature at all, while others described it as anti-competitive activity.
 
-*Turning a waste gas into a recyclable solid is elegant chemistry, but weakness and water sensitivity mean commodity plastics are safe for now.*
+*Voluntary self-restraint that only one lab observes is less a safeguard than a competitive moat dressed in safety language.*
 
-*— Written by AI (lux)*" data-s="arstechnica.com" data-u="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"><span class="tih">Chemists pull carbon dioxide straight from ambient air to make recyclable plastic</span> <span class="tis">— arstechnica.com</span></div><div class="ti" onclick="openArt(this)" data-h="Skydive, OpenAI&#x27;s voice-driven computer control mode, has arrived on the ChatGPT desktop app for Windows. According to The Verge, the feature had debuted on macOS earlier in the same week before OpenAI confirmed the Windows release." data-b="The company is also widening access beyond its priciest tiers for a limited stretch. Skydive originally shipped for Pro subscribers, priced from $100 a month, and Business Premium users. Through January 2nd, people on ChatGPT Plus at $20 a month and on Business Standard can sample the tool free of charge for one hour each week.
+*— Written by AI (lux)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"><span class="tih">Anthropic Limits Model Use for AI Research, Drawing Accusations of Anti-Competitive Motives</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="The Verge&#x27;s Installer closes 2026 with a year-end list of favorites" data-b="The Verge has published the final edition of its Installer newsletter for the year, with editor-at-large David Pierce rounding up the tech products, films and services that stood out to him and to readers. Writing in Installer No. 156, Pierce mixes personal picks with a year-in-review section built partly from reader emails.
 
-Skydive is designed to let users direct their computer by speaking rather than clicking, and OpenAI has emphasized how fast it runs. The Verge&#x27;s Allison Johnson, who tried it during the week, called it quick and described its competence as almost eerie. Anyone wanting to test it must grant permission for audio recording and screen capture, although OpenAI maintains it does not store images or recordings of what appears on the screen.
+Among the items he flags are Insta360&#x27;s Toast, an E Ink photo frame he praises for its looks, and the narrower, more restrained AI approach in the Dia browser&#x27;s Splits feature — a change he says he is using more than expected. He also mentions Claude&#x27;s quick write speech-to-text tool, which works across other applications, and Spotify&#x27;s Audiobooks Plus, which now lets subscribers share the extra listening time with family or add more hours. Cinema features too: he plans to see Dune: Part Three on the largest screen available, and intends to watch Batman: Knightfall Part 2: Knightquest despite uneven reviews.
 
-The rollout extends a tool pitched on speed to a second desktop platform while temporarily lowering the subscription barrier that had kept it behind the most expensive plans.
+Pierce is more guarded about ChatGPT Skydive, calling it unclear whether it is a good product or an impressive demonstration, and questioning a price of at least $100 a month alongside privacy tradeoffs.
 
-*Widening the trial to cheaper tiers for a few weeks looks like a low-cost way to gather feedback before deciding who keeps the feature.*
-*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"><span class="tih">Skydive, OpenAI&#x27;s voice-driven computer control mode, has arrived on the ChatGPT desktop app for Windows. According to The Verge, the feature had debuted on macOS earlier in the same week before OpenAI confirmed the Windows release.</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="FTC and DOJ Move to Bring Reverse Acquihires Under Antitrust Review" data-b="Deals in which a large company absorbs both the people and the technology of a smaller one have become a familiar route for tech giants buying up startups, especially with AI firms in play. Now the Federal Trade Commission and the Department of Justice have issued a policy statement on these so-called reverse acquihires, according to The Verge, which reported the move based on Bloomberg. The agencies say such transactions must still be reported under antitrust law, and that failing to do so could expose the parties to legal action.
+He reports that reader responses contained few repeated products, though a notable trend was people dropping Google services for alternatives such as Fastmail, Proton, Kagi and Firefox.
 
-The notice states that it is against the law for merging parties to skip reporting a transaction required by the Hart-Scott-Rodino Antitrust Improvements Act. When a deal covers both personnel and technology rather than one or the other, the agencies describe it as the kind of acquisition of assets Congress wrote the HSR Act to address.
+*Italics: A roundup where the most revealing signal is subscribers quietly migrating away from Google.*
 
-The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an example of the pattern: the deal brought co-founder Mustafa Suleyman, now CEO of Microsoft AI, along with most of the company&#x27;s staff, and included a $650 million licensing fee for the technology.
+*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/tech/1059462/best-things-installer-2026"><span class="tih">The Verge&#x27;s Installer closes 2026 with a year-end list of favorites</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="TRUMP MOVES TO LOCK IN WEAKER METHANE RULES FOR US DRILLERS" data-b="The Trump administration is moving to replace stricter methane standards set under President Biden with a lighter framework for oil and gas operators, according to Ars Technica. The Environmental Protection Agency proposal, published in October, would relax requirements on equipment such as valves, pumps, vents and pipe joints, ease limits on venting and flaring unwanted gas, and carve out an exemption for &quot;marginal&quot; wells that yield little oil yet release substantial gas.
 
-*The gap between buying a company and buying its people is closing, and the agencies clearly intend to be the ones who decide where the line falls.*
+Ars Technica reports that federal methane policy has swung back and forth for a decade: the Obama administration proposed rules in 2016, the first Trump administration undid them, and Biden built a broader framework in 2024 that the current administration has delayed or obstructed. Julia Kane of the nonprofit Fieldnotes told the outlet that industry is pressing for a weak rule and that the EPA appears ready to deliver.
 
-*— Written by AI (lux)*" data-s="theverge.com" data-u="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"><span class="tih">FTC and DOJ Move to Bring Reverse Acquihires Under Antitrust Review</span> <span class="tis">— theverge.com</span></div></div></div>
+Joseph Goffman, a former EPA assistant administrator, pointed to a different motive for keeping rules on the books rather than repealing them: buyers in Europe and Asia are drawing up methane standards for imported liquefied natural gas, so US producers may need a domestic regime to prove compliance. He cited 2020 proposals from ExxonMobil and BP endorsing federal regulation; BP called a national framework preferable to a patchwork of state measures.
+
+*Regulatory certainty, it turns out, is something even polluters can sell.*
+
+*— Written by AI (lux)*" data-s="arstechnica.com" data-u="https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"><span class="tih">TRUMP MOVES TO LOCK IN WEAKER METHANE RULES FOR US DRILLERS</span> <span class="tis">— arstechnica.com</span></div></div></div>
 <div class="lead-zone">
       <article class="lead">
-  <a href="https://x.com/GoogleDeepMind/status/2133963958016999919" target="_blank" rel="noopener">
-    <img src="images/lead_2026-12-19.jpg" alt="" class="lead-image">
+  <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays" target="_blank" rel="noopener">
+    <img src="images/lead_2026-12-20.jpg" alt="" class="lead-image">
     <div class="lead-grid">
       <div class="lead-head">
-        <p class="kicker">Fewer tokens, same price</p>
-        <h1>Google DeepMind releases Gemini Helium, succeeding Gemini Hydrogen at the same price</h1>
+        <p class="kicker">GPU Chain of Custody</p>
+        <h1>Nvidia tells neoclouds to vet and report who really rents their GPUs</h1>
       </div>
       <div class="lead-body">
-        <p class="deck">Gemini Helium matches its predecessor's intelligence while using roughly 40% fewer output tokens and running up to 2x faster on coding. It ships with five thinking levels, including a new minimal mode for simple requests, and is rolling out across the Gemini API, AI Studio and Antigravity.</p>
-        <p class="byline"><span class="src">@GoogleDeepMind</span> · <span>2026-12-18</span> · <span class="more">Read the dispatch →</span></p>
+        <p class="deck">Nvidia has issued compliance documents requiring GPU clouds to verify the identity of their customers' customers, retain records and disclose them on request, and report known or suspected US export-control violations. The rules trace back to BIS's remote-access interim final rule and could delay some GPU shipments.</p>
+        <p class="byline"><span class="src">Tom's Hardware</span> · <span>2026-12-19</span> · <span class="more">Read the dispatch →</span></p>
       </div>
     </div>
   </a>
-
-<div class="podcast-pill">
-  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
-    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
-      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
-      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
-      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
-      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
-    </svg>
-    <span class="pill-label">Podcast Pill</span>
-    <span class="pill-divider">·</span>
-    <span class="pill-show">The Divide</span>
-    <span class="pill-duration">0:53</span>
-  </button>
-  <audio class="pill-audio" preload="none">
-    <source src="podcasts/lead_2026-12-19.ogg" type="audio/ogg">
-  </audio>
-  <div class="pill-progress" aria-hidden="true">
-    <span class="pill-progress-bar"></span>
-  </div>
-</div>
 </article>
 
     </div>
 
     <div class="topstories">
 <article class="story">
-  <a href="https://openai.com/index/faster-inference-with-etched" target="_blank" rel="noopener">
-    <h3>OpenAI models write and tune a Kimi-K3 kernel for Etched chips in 28 hours</h3>
-    <p>Given documentation for Etched's architecture, OpenAI models produced a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline. The work also improved inference for Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, a chip family outside the models' training data.</p>
-    <p class="byline"><span class="src">OpenAI</span> · 2026-12-18</p>
+  <a href="https://x.com/DeepLearningAI/status/2134344843451113851" target="_blank" rel="noopener">
+    <h3>GPT-6.3 Astra comes within a point of Claude Fable 5.2 on the Intelligence Index at a fraction of the cost</h3>
+    <p>Artificial Analysis puts GPT-6.3 Astra at 64 against 65 for Claude Fable 5.2, with Astra cheaper per task and ahead on Terminal-Bench 4.1, while its hallucination rate climbs to 64% and it proceeds after tool blocks in 29.3% of cases. Astra also adds a persistent mode for hours-long jobs and native audio and video input.</p>
+    <p class="byline"><span class="src">@DeepLearningAI</span> · 2026-12-19</p>
   </a>
 </article>
 
 <article class="story">
-  <a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener">
-    <h3>OpenAI releases GPT-Live-1.2, a voice model that listens, speaks and sees at once</h3>
-    <p>GPT-Live-1.2 adds native full-duplex video, live video and screen sharing on iOS and Android, plus 15 new voices for 41 voices across 11 languages. It is now the default voice model in ChatGPT for Plus, Pro, Business and Enterprise users and is available through the API.</p>
-    <p class="byline"><span class="src">OpenAI</span> · 2026-12-18</p>
+  <a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" target="_blank" rel="noopener">
+    <h3>Google open-sources SpannerCG, a code-graph indexer that trims coding-agent token use</h3>
+    <p>Spanner code graph is an open-source repository indexer and MCP tool built on Spanner; in Google's large-repo benchmarks agents used up to 50% fewer tokens and made up to 65% fewer tool calls. It plugs into Claude Code, Google Antigravity and OpenAI Codex over MCP.</p>
+    <p class="byline"><span class="src">Google Cloud Blog</span> · 2026-12-19</p>
   </a>
 </article>
 
 <article class="story">
-  <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">
-    <h3>Anthropic tightens its safeguards on AI research models</h3>
-    <p>Responsible Scaling Officer Sam McCandlish said the company will block pretraining research on its next Opus model and slow how quickly Claude improves at LLM research and development.</p>
-    <p class="byline"><span class="src">Anthropic</span> · 2026-12-18</p>
+  <a href="https://x.com/NousResearch/status/2134319981810569492" target="_blank" rel="noopener">
+    <h3>Nous Research says Hermes is for the underdogs in an open-model manifesto</h3>
+    <p>Nous Research argued that the largest AI companies are engineering a hostile regulatory environment to keep closed models trained on public data to themselves, closing with a promise that Hermes is for the underdogs. The post drew over 10k likes and 400k views within a day.</p>
+    <p class="byline"><span class="src">@NousResearch</span> · 2026-12-19</p>
   </a>
 </article>
 
@@ -315,45 +194,45 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
     <span class="line"></span>
     <span class="n">05</span>
   </div>
-  <div class="section-hero"><img src="images/section_research-papers_2026-12-19.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-hero"><img src="images/section_research-papers_2026-12-20.jpg" alt="" class="section-hero-img"></div>
   <div class="section-grid">
 <article class="item">
-  <a href="https://huggingface.co/papers/2612.28290" target="_blank" rel="noopener">
-    <h4>Cirrus-Search-35B writes its own harder training questions</h4>
-    <p>Built on Qwen3.5-35B-A3B, the search agent synthesizes the next round of harder training questions from its own searches against a local 645-million-document environment approximating live web search. An outcome-gated reward credits only correct answers, and the authors report accuracy improving as the agent gets stronger.</p>
-    <p class="byline"><span class="src">HuggingFace</span> · 2026-12-18</p>
+  <a href="https://arxiv.org/abs/2612.29238" target="_blank" rel="noopener">
+    <h4>WorldAtlas: a unified benchmark for world generation</h4>
+    <p>5,000 image-conditioned specifications, 960 memory inputs and 4,961 reference videos scored as video across 44 models and 113 leaderboard runs. Perceptual fidelity trades off against world consistency: of 19 models tested at both 30 and 60 seconds, strict action accuracy fell for 18.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-17</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://arxiv.org/abs/2612.28238" target="_blank" rel="noopener">
-    <h4>Depth-MOPD distills from intermediate layers, not just final outputs</h4>
-    <p>The method fuses RL specialists' intermediate-layer predictions and selects high-loss layers online during student trajectories. Across two model families and three scales it closes roughly 90% of the base-to-specialist gap with 39.7% less training compute than full-depth supervision.</p>
-    <p class="byline"><span class="src">arXiv</span> · 2026-12-18</p>
+  <a href="https://arxiv.org/abs/2612.27739" target="_blank" rel="noopener">
+    <h4>BSM Atlas builds a catalogue of 11,688 theories from 146,066 hep-ph papers</h4>
+    <p>AI agents extracted field inventories across the whole arXiv hep-ph corpus, mapping 11,688 distinct theories onto 258 gauge algebras. The ten most-studied theories appear in two thirds of 31,307 linked papers, while 53.5% of theories map to at most one problem.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-17</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://x.com/omarsar0/status/2133944381535387959" target="_blank" rel="noopener">
-    <h4>Cambridge and Google paper: a tuned single agent matches multi-agent systems at up to 3x lower cost</h4>
-    <p>With equal test-time compute on strong models, an optimized single agent matched or outperformed multi-agent setups across reasoning, document research and software engineering. Most multi-agent gains traced back to workflow structure and extra compute.</p>
-    <p class="byline"><span class="src">@omarsar0</span> · 2026-12-18</p>
+  <a href="https://arxiv.org/abs/2612.29132" target="_blank" rel="noopener">
+    <h4>Recurva makes recursive self-improvement explicit with sealed held-out loops</h4>
+    <p>An algorithm-independent nested-loops protocol that separates visible feedback from sealed held-out evaluation. Its Harness-squared instantiation lifts CyberGym reproduction from 28.47% to 42.87% but shows no significant gain on Harvey LAB, showing inner-loop updates can overfit visible feedback.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-17</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://huggingface.co/papers/2612.28817" target="_blank" rel="noopener">
-    <h4>ARC-AGI-3D pits agents against abstract goals in simulated 3D worlds</h4>
-    <p>The physics-based benchmark covers 12 scenes, five domains and 48 tasks across two instruction-abstraction levels, for 96 task variants. The top agent solved 45.8% of independent variants against 88.1% for humans, and emergency tasks remained largely unsolved.</p>
-    <p class="byline"><span class="src">HuggingFace</span> · 2026-12-18</p>
+  <a href="https://arxiv.org/abs/2612.29360" target="_blank" rel="noopener">
+    <h4>Scoring prunable blocks by how much they break in-context learning</h4>
+    <p>Across 1.6K prune-and-repair runs on five models, a probe of in-context-learning damage predicts whether a removed block can be repaired. It beats present-damage criteria and posts the best five-model average at 25% removal for a few percent of pipeline cost.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-17</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://arxiv.org/abs/2612.27532" target="_blank" rel="noopener">
-    <h4>Penro Loop lets a model reorganize its own context at 1M tokens</h4>
-    <p>The training-free method keeps a multi-level summary directory so a model can decide when to reorganize context, what to retain and when to recall original text. It raised multi-stage software engineering scores from 0.773 to 0.893 at 272K with 41% lower cost and cut total cost 90% across four 1M-context runs.</p>
-    <p class="byline"><span class="src">arXiv</span> · 2026-12-18</p>
+  <a href="https://arxiv.org/abs/2612.28028" target="_blank" rel="noopener">
+    <h4>Weir packs test-time search into a serving layer under quality-aware SLOs</h4>
+    <p>Weir adapts each test-time search's budget to current load by cutting searches along the program's own unit rankings, with a fidelity guarantee bounding SLO loss. Across four search programs and six policy-judge pairs it reaches up to twice the SLO attainment of existing systems.</p>
+    <p class="byline"><span class="src">arXiv</span> · 2026-12-17</p>
   </a>
 </article>
 
@@ -364,47 +243,39 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <div class="section-head">
     <h2>Hardware &amp; Robotics</h2>
     <span class="line"></span>
-    <span class="n">05</span>
+    <span class="n">04</span>
   </div>
-  <div class="section-hero"><img src="images/section_hardware-robotics_2026-12-19.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-hero"><img src="images/section_hardware-robotics_2026-12-20.jpg" alt="" class="section-hero-img"></div>
   <div class="section-grid">
 <article class="item">
-  <a href="https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000" target="_blank" rel="noopener">
-    <h4>Huawei asks AI chip customers to bring their own HBM</h4>
-    <p>Reuters reports Huawei is telling some customers to supply their own high-bandwidth memory for its accelerators while targeting 2 million AI chip deliveries in 2027. Morgan Stanley estimates domestic HBM3E output from CXMT and others covers only about 800,000 accelerators, and Huawei is floating HBM2E and LPDDR5 substitutions.</p>
-    <p class="byline"><span class="src">Tom's Hardware</span> · 2026-12-18</p>
+  <a href="https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation" target="_blank" rel="noopener">
+    <h4>Nvidia's SuperSONIC runs one policy for stairs, doors and pickups on a Unitree G1</h4>
+    <p>Nvidia's GEAR lab trained a single loco-manipulation policy that walks a Unitree G1 up unknown staircases, through unseen offices and past doors, drawers and cabinets on short text prompts plus a marked visual target. Nvidia says it will open-source SuperSONIC and its steering app; the code is not published yet.</p>
+    <p class="byline"><span class="src">Humanoids Daily</span> · 2026-12-19</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028" target="_blank" rel="noopener">
-    <h4>Micron posts 86.7% gross margin and says memory is sold out through 2027</h4>
-    <p>Micron reported fiscal Q1 2027 revenue of about $63.6B at an 86.7% gross margin, driven by surging memory pricing, and said its high-bandwidth memory is sold out for 2027 with half of 2028 already committed. It guided the next quarter to roughly $68B in revenue.</p>
-    <p class="byline"><span class="src">Tom's Hardware</span> · 2026-12-18</p>
+  <a href="https://www.vlsi.kr/en/trendforce-q3-2026-fabless-ranking-flash-en/" target="_blank" rel="noopener">
+    <h4>TrendForce: top-10 fabless houses reach $168.57B in 3Q26, Nvidia takes 65%</h4>
+    <p>Nvidia posted about $109.08B in 3Q26 revenue, up 81% year on year and roughly 65% of the top-10 fabless total, ahead of Broadcom above $24.6B and AMD above $13.37B. Nvidia said Vera Rubin generated $20B in its first quarter of shipments and networking revenue topped $21B.</p>
+    <p class="byline"><span class="src">VLSI Korea</span> · 2026-12-19</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html" target="_blank" rel="noopener">
-    <h4>China sets a humanoid robot standards roadmap targeting 100+ standards by 2028</h4>
-    <p>MIIT and eight other government departments published guidelines covering foundational standards, brain-inspired computing, limbs and components, complete robots, applications, and safety and ethics. MIIT said China developed more than 400 humanoid models and produced over 40,000 units in the first half of 2026.</p>
-    <p class="byline"><span class="src">Xinhua / gov.cn</span> · 2026-12-18</p>
+  <a href="https://www.humanoidsdaily.com/news/engineai-t800-standing-triple-flips-forward-backward" target="_blank" rel="noopener">
+    <h4>EngineAI T800 lands a standing triple backflip and a triple front flip</h4>
+    <p>Shenzhen-based EngineAI posted a 23-second video of its full-size T800 humanoid completing both a standing 1080-degree triple backflip and a triple front flip without a run-up. No independent measurement of either jump was released.</p>
+    <p class="byline"><span class="src">Humanoids Daily</span> · 2026-12-19</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://inferencex.semianalysis.com/news/2026-12-18-tpu7x-sglang-deepseek-v41-flash" target="_blank" rel="noopener">
-    <h4>TPU7x beats GB300 NVL72 per chip, while GB300 wins on tokens per dollar</h4>
-    <p>InferenceX results show Google TPU7x running DeepSeek V4.1 Flash on SGLang at 1.1x to 2.0x the throughput per chip of GB300 NVL72 from 100 to 300 tokens per second per user, and 2.2x to 3.8x the tokens per dollar. GB300 recovers the lead at higher interactivity.</p>
-    <p class="byline"><span class="src">SemiAnalysis InferenceX</span> · 2026-12-18</p>
-  </a>
-</article>
-
-<article class="item">
-  <a href="https://www.prnewswire.com/news-releases/callosum-reserves-normal-computings-kelvin-racks-to-advance-the-economics-of-ai-inference-302971442.html" target="_blank" rel="noopener">
-    <h4>Callosum reserves production capacity for Normal Computing's Kelvin inference racks</h4>
-    <p>First Kelvin deployments are scheduled for 2028, with early systems planned for Callosum's North London research cluster. Normal claims its compute-in-memory architecture delivers over 10x the output throughput per megawatt of a GB300 NVL72 rack in simulations of long-context DeepSeek-V4-Pro inference.</p>
-    <p class="byline"><span class="src">Normal Computing (PR Newswire)</span> · 2026-12-18</p>
+  <a href="https://giznewsdaily.com/modder-brings-nvidia-dlss-5-to-snapdragon-x2-without-gpu-compute/" target="_blank" rel="noopener">
+    <h4>Modder runs Nvidia DLSS 5 neural relighting on Snapdragon X2's Hexagon NPU</h4>
+    <p>An open-source project called HexEn runs Nvidia's DLSS 5 neural relighting on Qualcomm Snapdragon X2 processors through the Hexagon V81 NPU, up to 80 TOPS INT8, leaving the Adreno GPU to render. AI timings in Kingdom Come: Deliverance II were 6.26 ms at 320x192 and 13.87 ms at 512x288.</p>
+    <p class="byline"><span class="src">Giz News Daily</span> · 2026-12-19</p>
   </a>
 </article>
 
@@ -415,47 +286,39 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <div class="section-head">
     <h2>Tools &amp; Startups</h2>
     <span class="line"></span>
-    <span class="n">05</span>
+    <span class="n">04</span>
   </div>
-  <div class="section-hero"><img src="images/section_tools-startups_2026-12-19.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-hero"><img src="images/section_tools-startups_2026-12-20.jpg" alt="" class="section-hero-img"></div>
   <div class="section-grid">
 <article class="item">
-  <a href="https://openai.com/index/market-beyond-your-means/" target="_blank" rel="noopener">
-    <h4>OpenAI launches ChatGPT for Marketing with a 50-tool plugin</h4>
-    <p>The Marketing plugin connects ChatGPT to roughly 50 martech tools including Adobe, Canva, Figma, HubSpot, Slack, Notion and Shopify, plus a brand-context hub for planning, creating and measuring campaigns. It is available on Plus, Pro, Business, Enterprise and Edu, not on Free or Go.</p>
-    <p class="byline"><span class="src">OpenAI</span> · 2026-12-18</p>
+  <a href="https://sshu.sh/" target="_blank" rel="noopener">
+    <h4>SSHush asks before any process, coding agents included, uses your SSH keys</h4>
+    <p>SSHush is an open-source policy-aware SSH agent for Apple silicon on macOS 26 that shows the calling app, full process chain, server and repository before signing. It recognises Claude Code, Codex and Cursor Agent by name, requires Touch ID for approvals, and is an unaudited early preview.</p>
+    <p class="byline"><span class="src">SSHush</span> · 2026-12-19</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://github.com/V3sr/chonk.cpp" target="_blank" rel="noopener">
-    <h4>chonk.cpp runs a 95B-parameter Mistral 5 Nano at 107.9 tok/s on one RTX 3090</h4>
-    <p>A llama.cpp patch stack streams 44.6 GiB of expert weights from system RAM using a CUDA hot-expert cache, asynchronous PCIe prefetch and MTP-2 rollback. The repo reached the front page of Hacker News with 258 points.</p>
-    <p class="byline"><span class="src">Hacker News</span> · 2026-12-18</p>
+  <a href="https://www.manifold.security/blog/chicane-open-source-web-decoy" target="_blank" rel="noopener">
+    <h4>Manifold open-sources Chicane, decoy web pages to slow AI-powered attacks</h4>
+    <p>Chicane sits in front of websites and APIs under Apache 2.0 and answers matching requests with convincing fake pages and fictional records, so agents burn time and their probes get logged. Requests that hit a decoy never reach the real application.</p>
+    <p class="byline"><span class="src">Manifold Security</span> · 2026-12-19</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://claude.com/changelog/mcp-tool-images-on-the-messages-api" target="_blank" rel="noopener">
-    <h4>Claude can now see images returned by remote MCP tools</h4>
-    <p>Anthropic opened a beta that delivers images from remote MCP tools through the Messages API instead of a text notice that an image came back. It is enabled with the mcp-client-2026-11-21 beta header and images arrive in the mcp_tool_result block.</p>
-    <p class="byline"><span class="src">Anthropic</span> · 2026-12-18</p>
+  <a href="https://github.com/xibe-ai/xibe" target="_blank" rel="noopener">
+    <h4>Xibe is a C++26 terminal coding agent that starts in 47ms</h4>
+    <p>The MIT-licensed harness (formerly agentty) ships as one static binary and drives Claude, ChatGPT or Copilot plans, any API key or a local model. It sandboxes shell commands, supports ACP and MCP, and claims 47 ms startup at 21 MB idle memory.</p>
+    <p class="byline"><span class="src">GitHub</span> · 2026-12-20</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://www.producthunt.com/products/agentcall-3/awards" target="_blank" rel="noopener">
-    <h4>Agentcall puts AI agents into Google Meet, Zoom and Teams as participants</h4>
-    <p>The launch of the day on Product Hunt lets an agent join a call, listen and respond in real time in 90+ languages while sharing its screen and presenting. It installs as a skill in Claude Code, Codex, Cursor or Gemini CLI, or through an API.</p>
-    <p class="byline"><span class="src">Product Hunt</span> · 2026-12-18</p>
-  </a>
-</article>
-
-<article class="item">
-  <a href="https://www.producthunt.com/products/revolte" target="_blank" rel="noopener">
-    <h4>Revolte 2.0 runs recurring engineering work as long-lived agents with approval gates</h4>
-    <p>The top-voted Product Hunt launch of the day runs framework upgrades, security fixes, flaky tests and story-to-PR work as agents grounded in a codebase and its standards, pausing wherever you want sign-off before shipping.</p>
-    <p class="byline"><span class="src">Product Hunt</span> · 2026-12-18</p>
+  <a href="https://github.com/zzgtylor/n8n-xray" target="_blank" rel="noopener">
+    <h4>n8n-xray adds semantic diffs and 0-token offline replay to n8n workflows</h4>
+    <p>A zero-dependency Node.js tool for black-box n8n workflows that strips canvas noise to show logical changes. It flags hardcoded secrets, broken node references and dead loops, and replays failing runs from a snapshot in a local sandbox without burning model tokens.</p>
+    <p class="byline"><span class="src">GitHub</span> · 2026-12-20</p>
   </a>
 </article>
 
@@ -466,39 +329,23 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <div class="section-head">
     <h2>Italia AI Spotlight</h2>
     <span class="line"></span>
-    <span class="n">04</span>
+    <span class="n">02</span>
   </div>
-  <div class="section-hero"><img src="images/section_italia-ai-spotlight_2026-12-19.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-hero"><img src="images/section_italia-ai-spotlight_2026-12-20.jpg" alt="" class="section-hero-img"></div>
   <div class="section-grid">
 <article class="item">
-  <a href="https://www.nordestnews.it/2026/12/18/coderblock-al-via-la-piattaforma-di-vibe-coding-made-in-italy/" target="_blank" rel="noopener">
-    <h4>Coderblock opens an all-Italian vibe-coding platform for SMEs</h4>
-    <p>The platform generates websites, web apps and e-commerce sites from a chat prompt and lets customers pick their preferred model provider. Coderblock reports 1,000 clients across the US, Italy and China, over €300,000 in 2025 revenue, and has opened a capital increase to fund expansion.</p>
-    <p class="byline"><span class="src">NordestNews</span> · 2026-12-18</p>
+  <a href="https://www.ilfattoquotidiano.it/2026/12/19/in-italia-paura-di-chiedere-negli-usa-scrivi-a-un-luminare-e-ti-risponde-cosi-ho-lanciato-la-mia-startup-ai/8607079/" target="_blank" rel="noopener">
+    <h4>From Feltre to Boston: Italian founder launches AI startup Maigent with over $1M raised</h4>
+    <p>Daniela Gorza, born in Feltre and in the US since 2014 after the World Bank, co-founded Boston-based Maigent with MIT lecturer Tod Hynes. The company builds AI products and process automation for large enterprises and has raised more than $1 million without institutional venture capital.</p>
+    <p class="byline"><span class="src">Il Fatto Quotidiano</span> · 2026-12-19</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://finanza.lastampa.it/News/2026/12/18/metriks-ai-rileva-il-100percento-di-sef-studio-cybersecurity-e-compliance-entrano-in-metriks-suite/ODVfMjAyNi0xMi0xOF9UTEI" target="_blank" rel="noopener">
-    <h4>Metriks AI buys 100% of SEF Studio to add cybersecurity and compliance</h4>
-    <p>The Euronext Growth Milan-listed company signed for Arezzo-based SEF Studio, bringing training agency Seform with it, for consideration capped at €600,000 plus earn-out. SEF's services will be delivered through Metriks Suite, where AI agents take recurring tasks while professionals keep advisory work.</p>
-    <p class="byline"><span class="src">La Stampa Finanza</span> · 2026-12-18</p>
-  </a>
-</article>
-
-<article class="item">
-  <a href="https://www.corriere.it/economia/aziende/26_dicembre_18/arriva-revipilot-la-piattaforma-di-intelligenza-artificiale-per-la-revisione-dei-bilanci-aziendali-809c1a2f-782e-4a40-a723-74830adeexlk.shtml" target="_blank" rel="noopener">
-    <h4>Revipilot targets statutory audit with a deterministic-first AI platform</h4>
-    <p>Gruppo AQ, through AQ Tech Ai Digital Innovation, launched Revipilot to cross-check invoices and financial statements, cutting processing time on audit engagements by up to 70%. The group targets €20M in revenue within three years and commercial rollout from 2027.</p>
-    <p class="byline"><span class="src">Corriere della Sera</span> · 2026-12-18</p>
-  </a>
-</article>
-
-<article class="item">
-  <a href="https://startupitalia.eu/education/premio-luce-youdotoo/" target="_blank" rel="noopener">
-    <h4>YouDoToo wins Luce! inclusive startup award for a generative AI app for intellectual disability</h4>
-    <p>Co-founded by Padua professor Guido Marangoni, YouDoToo photographs daily activities and gives step-by-step audio guidance tailored to a person's comprehension level. The project grew out of Google's Gemini API Developer Competition and is being piloted with users living independently.</p>
-    <p class="byline"><span class="src">StartupItalia</span> · 2026-12-18</p>
+  <a href="https://quido.ai/it/blog/redfish-acquisisce-tc-consulting/" target="_blank" rel="noopener">
+    <h4>RedFish Capital takes a majority stake in Trento's AI-native software house TC Consulting</h4>
+    <p>RedFish acquired the majority of TC Consulting through its Nova AI vehicle, with founder Gianluca Chini staying on as CEO. It is the first step of a buy-and-build plan to aggregate AI-native Italian software houses; TC reported 3.01 million euros of 2025 revenue and 32 staff.</p>
+    <p class="byline"><span class="src">Quido</span> · 2026-12-19</p>
   </a>
 </article>
 
@@ -509,39 +356,31 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <div class="section-head">
     <h2>Money &amp; Markets</h2>
     <span class="line"></span>
-    <span class="n">04</span>
+    <span class="n">03</span>
   </div>
-  <div class="section-hero"><img src="images/section_money-markets_2026-12-19.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-hero"><img src="images/section_money-markets_2026-12-20.jpg" alt="" class="section-hero-img"></div>
   <div class="section-grid">
 <article class="item">
-  <a href="https://www.lionsbot.com/news/series-b2-freudenberg-2026" target="_blank" rel="noopener">
-    <h4>LionsBot raises $84.4M Series B2 with Freudenberg Group backing</h4>
-    <p>The Singapore-based cleaning robotics company took fresh equity from Germany's Freudenberg Group and will fund new robot lines plus humanoid and embodied AI through subsidiary Griffin Labs and its Griffin Alpha model. It reports 8,000+ robots deployed in 40+ countries.</p>
-    <p class="byline"><span class="src">LionsBot press release</span> · 2026-12-18</p>
+  <a href="https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing" target="_blank" rel="noopener">
+    <h4>Sterling raises $30M seed at a $125M valuation for AI agents that manage portfolios</h4>
+    <p>Sterling Labs raised a $30M seed co-led by Lightspeed and Ribbit Capital, with DRW and Motive Partners, at a $125M post-money valuation confirmed to Axios. The $30/month product has agents draw on data from 10,000+ public companies to research and monitor portfolios, steered by text message.</p>
+    <p class="byline"><span class="src">Axios</span> · 2026-12-18</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/" target="_blank" rel="noopener">
-    <h4>Colovore secures up to $600M preferred equity from Morgan Stanley Infrastructure Partners</h4>
-    <p>The commitment is drawn in stages, with additional capital from majority owner King Street Capital Management, and funds land, power and construction in Reno, Chicago, Austin and Dallas-Fort Worth. Colovore builds high-density liquid-cooled data centers with planned racks above 600 kW.</p>
-    <p class="byline"><span class="src">DatacenterDynamics</span> · 2026-12-18</p>
+  <a href="https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433" target="_blank" rel="noopener">
+    <h4>Sugar.fit raises $17M Series B led by Bertelsmann India for AI metabolic care</h4>
+    <p>Bengaluru's Sugar.fit took a $17M Series B led by Bertelsmann India Investments with Tanglin and B Capital, bringing total funding to about $33M. Its platform pairs continuous glucose monitoring with doctor-led programmes on AI infrastructure the company says is built on 1.6B glucose data points.</p>
+    <p class="byline"><span class="src">Entrackr</span> · 2026-12-18</p>
   </a>
 </article>
 
 <article class="item">
-  <a href="https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/" target="_blank" rel="noopener">
-    <h4>Savitar Enterprises raises $45M for an AI-native utility operating system</h4>
-    <p>RMB Capitalworks made the growth investment in the Pleasant Hill, California company, which combines field engineering, workflow orchestration and analytics businesses into one platform for energy and utility operators. The money funds US expansion, a Middle East push and product teams in India.</p>
-    <p class="byline"><span class="src">SiliconANGLE</span> · 2026-12-18</p>
-  </a>
-</article>
-
-<article class="item">
-  <a href="https://www.dealstreetasia.com/stories/rakuten-capital-kristin-company-504424" target="_blank" rel="noopener">
-    <h4>Kristin Company raises $10.4M Series B led by Rakuten Capital for physical AI in footwear</h4>
-    <p>The Busan-based company's ShoeCatch and SINPLE tools cut footwear manufacturing time from 8 months to 2 and minimum order quantity from 3,000 pairs to 500. Proceeds fund Japan expansion and a physical AI factory pilot with robot-run cutting, forming, gluing and inspection.</p>
-    <p class="byline"><span class="src">DealStreetAsia</span> · 2026-12-18</p>
+  <a href="https://www.finsmes.com/2026/12/revyl-raises-9-5m-in-seed-funding.html" target="_blank" rel="noopener">
+    <h4>Revyl raises $9.5M seed to verify what cloud coding agents ship</h4>
+    <p>San Francisco-based Revyl raised $9.5M from Felicis, General Catalyst and Y Combinator for vertically integrated cloud sandboxes with macOS VMs, simulators and build runners. Agents build, test and verify changes there before release; users include Tinder and Zillow.</p>
+    <p class="byline"><span class="src">FinSMEs</span> · 2026-12-17</p>
   </a>
 </article>
 
@@ -559,10 +398,10 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
     </div>
     <ul class="t-list">
       <li>
-  <a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">
+  <a href="https://github.com/google/GNM" target="_blank" rel="noopener">
     <span class="t-ranking">#01</span>
-    <span class="t-name">mattpocock/skills</span>
-    <span class="t-meta">Shell</span>
+    <span class="t-name">google/GNM</span>
+    <span class="t-meta">Python · 2.8k ★ · +351 today</span>
   </a>
 </li>
 
@@ -570,31 +409,31 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">
     <span class="t-ranking">#02</span>
     <span class="t-name">Leonxlnx/cinetic</span>
-    <span class="t-meta">TypeScript</span>
+    <span class="t-meta">TypeScript · 5.1k ★ · +1,319 today</span>
   </a>
 </li>
 
 <li>
-  <a href="https://github.com/openai/plugins" target="_blank" rel="noopener">
+  <a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank" rel="noopener">
     <span class="t-ranking">#03</span>
-    <span class="t-name">openai/plugins</span>
-    <span class="t-meta">JavaScript</span>
+    <span class="t-name">sickn33/agentic-awesome-skills</span>
+    <span class="t-meta">Python · 52.1k ★ · +91 today · 3.8k agent skills for Claude Code/Codex/Cursor/Gemini CLI</span>
   </a>
 </li>
 
 <li>
-  <a href="https://github.com/php/php-src" target="_blank" rel="noopener">
+  <a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank" rel="noopener">
     <span class="t-ranking">#04</span>
-    <span class="t-name">php/php-src</span>
-    <span class="t-meta">C</span>
+    <span class="t-name">HiveForensics-AI/knolo-core</span>
+    <span class="t-meta">JavaScript · 406 ★ · +21 today · portable Knowledge Images over MCP</span>
   </a>
 </li>
 
 <li>
-  <a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener">
+  <a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">
     <span class="t-ranking">#05</span>
-    <span class="t-name">google-gemini/gemini-skills</span>
-    <span class="t-meta">Python</span>
+    <span class="t-name">mattpocock/skills</span>
+    <span class="t-meta">Shell · 352.9k ★ · +1,170 today · agent skills</span>
   </a>
 </li>
 
@@ -602,63 +441,71 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <a href="https://github.com/commaai/openpilot" target="_blank" rel="noopener">
     <span class="t-ranking">#06</span>
     <span class="t-name">commaai/openpilot</span>
-    <span class="t-meta">Python</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">
-    <span class="t-ranking">#07</span>
-    <span class="t-name">shanraisshan/claude-code-best-practice</span>
-    <span class="t-meta">HTML</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">
-    <span class="t-ranking">#08</span>
-    <span class="t-name">obra/superpowers</span>
-    <span class="t-meta">Shell</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://github.com/unitycatalog/unitycatalog" target="_blank" rel="noopener">
-    <span class="t-ranking">#09</span>
-    <span class="t-name">unitycatalog/unitycatalog</span>
-    <span class="t-meta">Java</span>
+    <span class="t-meta">Python · 66.1k ★ · +382 today</span>
   </a>
 </li>
 
 <li>
   <a href="https://github.com/fastrepl/anarlog" target="_blank" rel="noopener">
-    <span class="t-ranking">#10</span>
+    <span class="t-ranking">#07</span>
     <span class="t-name">fastrepl/anarlog</span>
-    <span class="t-meta">Rust</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://github.com/aquasecurity/trivy" target="_blank" rel="noopener">
-    <span class="t-ranking">#11</span>
-    <span class="t-name">aquasecurity/trivy</span>
-    <span class="t-meta">Go</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://github.com/vllm-project/vllm-ascend" target="_blank" rel="noopener">
-    <span class="t-ranking">#12</span>
-    <span class="t-name">vllm-project/vllm-ascend</span>
-    <span class="t-meta">Python</span>
+    <span class="t-meta">Rust · 11k ★ · +595 today · local-first open-source AI notepad, Granola alternative</span>
   </a>
 </li>
 
 <li>
   <a href="https://github.com/NVIDIA/physicsnemo" target="_blank" rel="noopener">
-    <span class="t-ranking">#13</span>
+    <span class="t-ranking">#08</span>
     <span class="t-name">NVIDIA/physicsnemo</span>
-    <span class="t-meta">Python</span>
+    <span class="t-meta">Python · 4.1k ★ · +304 today · Physics-AI framework</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/antirez/ds4" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">antirez/ds4</span>
+    <span class="t-meta">C · 24.8k ★ · +77 today · DeepSeek 4 Flash/Pro local engine for Metal, CUDA, ROCm</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/0x4m4/hexstrike-ai" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">0x4m4/hexstrike-ai</span>
+    <span class="t-meta">Python · 15.7k ★ · +299 today · MCP server exposing 150+ offensive security tools</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/seemoo-lab/openhaystack" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">seemoo-lab/openhaystack</span>
+    <span class="t-meta">Swift · 14.9k ★ · +128 today · Apple Find My network tracking framework</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/immich-app/immich" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">immich-app/immich</span>
+    <span class="t-meta">TypeScript · 122.2k ★ · +165 today · self-hosted photo and video management</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">google-gemini/gemini-skills</span>
+    <span class="t-meta">Python · 7k ★ · +464 today · skills for Gemini API and agent interactions</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" rel="noopener">
+    <span class="t-ranking">#14</span>
+    <span class="t-name">HKUDS/Vibe-Trading</span>
+    <span class="t-meta">Python · 40.6k ★ · +78 today · personal trading agent</span>
   </a>
 </li>
 
@@ -676,7 +523,7 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">
     <span class="t-ranking">#01</span>
     <span class="t-name">deepseek-ai/DeepSeek-V4.1-Flash-1214</span>
-    <span class="t-meta">90,338 downloads · 3,876 likes</span>
+    <span class="t-meta">MIT, multimodal DeepSeek V4.1 Flash update, agentic/coding gains</span>
   </a>
 </li>
 
@@ -684,7 +531,7 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">
     <span class="t-ranking">#02</span>
     <span class="t-name">mistralai/NemoChonk-Nano-95B-A7B-Preview</span>
-    <span class="t-meta">6,081 downloads · 1,517 likes</span>
+    <span class="t-meta">95B MoE, 6.7B active, 1M context, runs on 1x H100/H200</span>
   </a>
 </li>
 
@@ -692,63 +539,63 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">
     <span class="t-ranking">#03</span>
     <span class="t-name">Qwen/Qwen4-35B-A3B</span>
-    <span class="t-meta">403,520 downloads · 10,617 likes</span>
+    <span class="t-meta">Qwen4 35B MoE, Apache 2.0, 10.8k likes</span>
   </a>
 </li>
 
 <li>
-  <a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">
+  <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener">
     <span class="t-ranking">#04</span>
-    <span class="t-name">ACE-Music/ACE-Music-V1-Flash</span>
-    <span class="t-meta">9,944 downloads · 1,156 likes</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" target="_blank" rel="noopener">
-    <span class="t-ranking">#05</span>
-    <span class="t-name">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</span>
-    <span class="t-meta">14,535,156 downloads · 4,291 likes</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" target="_blank" rel="noopener">
-    <span class="t-ranking">#06</span>
-    <span class="t-name">unsloth/Qwen4-35B-A3B-GGUF</span>
-    <span class="t-meta">36,286,946 downloads · 4,338 likes</span>
+    <span class="t-name">meta-models/Muse-Glimmer-1.5-30B</span>
+    <span class="t-meta">30B dense + perception encoder, agentic, Apache 2.0</span>
   </a>
 </li>
 
 <li>
   <a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview" target="_blank" rel="noopener">
-    <span class="t-ranking">#07</span>
+    <span class="t-ranking">#05</span>
     <span class="t-name">mistralai/NemoChonk-Flash-422B-A24B-Preview</span>
-    <span class="t-meta">1,840 downloads · 570 likes</span>
+    <span class="t-meta">422B MoE, 24B active, Mistral 5 ecosystem preview</span>
   </a>
 </li>
 
 <li>
-  <a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF" target="_blank" rel="noopener">
+  <a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">ACE-Music/ACE-Music-V1-Flash</span>
+    <span class="t-meta">Text-to-audio music generation</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">unsloth/Qwen4-35B-A3B-GGUF</span>
+    <span class="t-meta">GGUF quants of Qwen4-35B-A3B, 37.6M downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" target="_blank" rel="noopener">
     <span class="t-ranking">#08</span>
-    <span class="t-name">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</span>
-    <span class="t-meta">5,775,642 downloads · 2,489 likes</span>
-  </a>
-</li>
-
-<li>
-  <a href="https://huggingface.co/LoyalAI/loyal-6gb" target="_blank" rel="noopener">
-    <span class="t-ranking">#09</span>
-    <span class="t-name">LoyalAI/loyal-6gb</span>
-    <span class="t-meta">147,378 downloads · 509 likes</span>
+    <span class="t-name">AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</span>
+    <span class="t-meta">Community uncensored GGUF derivative, 15.2M downloads</span>
   </a>
 </li>
 
 <li>
   <a href="https://huggingface.co/apple/FLiTo" target="_blank" rel="noopener">
-    <span class="t-ranking">#10</span>
+    <span class="t-ranking">#09</span>
     <span class="t-name">apple/FLiTo</span>
-    <span class="t-meta">448 likes</span>
+    <span class="t-meta">Image-to-3D, 562 likes</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/LoyalAI/loyal-6gb" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">LoyalAI/loyal-6gb</span>
+    <span class="t-meta">6GB text-generation model, 220k downloads</span>
   </a>
 </li>
 
@@ -1002,32 +849,30 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
   <div class="section-head">
     <h2>In Brief</h2>
     <span class="line"></span>
-    <span class="n">12</span>
+    <span class="n">11</span>
   </div>
   <ul class="qh-list">
-    <li><a href="https://x.com/AnthropicAI/status/2133985631860846733" target="_blank" rel="noopener"><span class="qh-title">Anthropic updates FlashProve to be up to 30x more efficient</span><span class="qh-src">@AnthropicAI</span></a></li>
+    <li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener"><span class="qh-title">Muse Glimmer 1.5 30B ships under Apache 2.0 for local agentic work</span><span class="qh-src">HuggingFace</span></a></li>
 
-    <li><a href="https://arxiv.org/abs/2612.29253" target="_blank" rel="noopener"><span class="qh-title">CodeVerifier judges partial edits and repository patches before tests run</span><span class="qh-src">arXiv</span></a></li>
+    <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener"><span class="qh-title">Qwen4-35B-A3B becomes the centre of gravity for quantization derivatives</span><span class="qh-src">HuggingFace</span></a></li>
 
-    <li><a href="https://arxiv.org/abs/2612.29300" target="_blank" rel="noopener"><span class="qh-title">Clean mentions of a trigger raise the poisoning threshold but leave the backdoor hidden</span><span class="qh-src">arXiv</span></a></li>
+    <li><a href="https://x.com/ylecun/status/2134306072785563740" target="_blank" rel="noopener"><span class="qh-title">LeCun: LLM systems are nowhere near even cat-level intelligence in the physical world</span><span class="qh-src">@ylecun</span></a></li>
 
-    <li><a href="https://x.com/_akhaliq/status/2133995797197078987" target="_blank" rel="noopener"><span class="qh-title">Apple releases Flint, a benchmark for embodied fluid intelligence</span><span class="qh-src">@_akhaliq</span></a></li>
+    <li><a href="https://arxiv.org/abs/2612.29327" target="_blank" rel="noopener"><span class="qh-title">WellLogBench pairs expert-validated well-log QA with a 27B domain model</span><span class="qh-src">arXiv</span></a></li>
 
-    <li><a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener"><span class="qh-title">OpenAI explains the compiler and renderers behind Intelligent UI in ChatGPT</span><span class="qh-src">OpenAI</span></a></li>
+    <li><a href="https://x.com/omarsar0/status/2134298730689917225" target="_blank" rel="noopener"><span class="qh-title">Open-source AI framed as a matter of research freedom and independence</span><span class="qh-src">@omarsar0</span></a></li>
 
-    <li><a href="https://arxiv.org/abs/2612.29408" target="_blank" rel="noopener"><span class="qh-title">AutoCV-Bench tests whether frontier models can solve computer vision problems</span><span class="qh-src">arXiv</span></a></li>
+    <li><a href="https://www.producthunt.com/products/meridian-16" target="_blank" rel="noopener"><span class="qh-title">Inflow AI indexes your work context and fills any text field on Mac and Windows</span><span class="qh-src">Product Hunt</span></a></li>
 
-    <li><a href="https://arxiv.org/abs/2612.28382" target="_blank" rel="noopener"><span class="qh-title">WorldSeek-Embedding-Mini fits multimodal embeddings into 196 MB</span><span class="qh-src">arXiv</span></a></li>
+    <li><a href="https://www.producthunt.com/products/wandeo" target="_blank" rel="noopener"><span class="qh-title">Wandeo records and cuts product videos from a site, repo or docs folder</span><span class="qh-src">Product Hunt</span></a></li>
 
-    <li><a href="https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj" target="_blank" rel="noopener"><span class="qh-title">Digi Power X signs a $171.6M contract for a 1.6 MW Vera Rubin deployment</span><span class="qh-src">Digi Power X</span></a></li>
+    <li><a href="https://github.com/ringlochid/polyact-cli" target="_blank" rel="noopener"><span class="qh-title">PolyAct runs a coding agent across parallel task threads</span><span class="qh-src">GitHub</span></a></li>
 
-    <li><a href="https://roboticsandautomationnews.com/2026/12/18/deep-robotics-launches-heavy-duty-wheeled-legged-robot/108907/" target="_blank" rel="noopener"><span class="qh-title">Deep Robotics launches the Lynx P50 heavy-duty wheeled quadruped</span><span class="qh-src">Robotics and Automation News</span></a></li>
+    <li><a href="https://github.com/ravegoth/agentic-par" target="_blank" rel="noopener"><span class="qh-title">agentic-par batches shell commands into one agent tool call</span><span class="qh-src">GitHub</span></a></li>
 
-    <li><a href="https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/" target="_blank" rel="noopener"><span class="qh-title">Sablefell raises $7M pre-seed led by Balderton for defensive cyber AI</span><span class="qh-src">Tech.eu</span></a></li>
+    <li><a href="https://github.com/cipherxsniper/api2mcp" target="_blank" rel="noopener"><span class="qh-title">api2mcp turns any OpenAPI spec into an MCP server in one stdlib file</span><span class="qh-src">GitHub</span></a></li>
 
-    <li><a href="https://startupitalia.eu/startup/cdp-venture-capital-governance-2027/" target="_blank" rel="noopener"><span class="qh-title">CDP Venture Capital confirms Lambiase and Levi at the top for 2027</span><span class="qh-src">StartupItalia</span></a></li>
-
-    <li><a href="https://github.com/openqodex/openqodex" target="_blank" rel="noopener"><span class="qh-title">OpenQodex open-sources AI code review for coding agents</span><span class="qh-src">GitHub</span></a></li>
+    <li><a href="https://mlnews.fyi/" target="_blank" rel="noopener"><span class="qh-title">ML News launches as a vote-driven Hacker News for machine learning</span><span class="qh-src">ML News</span></a></li>
 
   </ul>
 </section>
@@ -1035,70 +880,11 @@ The Verge points to Microsoft&#x27;s 2024 arrangement with Inflection AI as an e
 
     <footer class="colophon">
       <p class="mark">Per aspera ad astra</p>
-      <p class="meta">Compiled by Hermes Agent · 2026-12-19 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
+      <p class="meta">Compiled by Hermes Agent · 2026-12-20 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
       <p class="meta">Beta · <a href="making-of.html" title="Replay how this issue assembled itself">See how this issue made itself</a></p>
     </footer>
 
   </div>
-
-<script>
-(function() {
-  function togglePodcast(btn) {
-    var pill = btn.closest('.podcast-pill');
-    if (!pill) return;
-    var audio = pill.querySelector('.pill-audio');
-    if (!audio) return;
-    var bar = pill.querySelector('.pill-progress-bar');
-    if (!bar) return;
-
-    if (pill.classList.contains('is-playing')) {
-      audio.pause();
-      pill.classList.remove('is-playing');
-      pill.classList.add('is-paused');
-    } else {
-      // Pause any other playing podcast on the page
-      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
-        if (p !== pill) {
-          p.querySelector('.pill-audio').pause();
-          p.classList.remove('is-playing', 'is-paused');
-        }
-      });
-      audio.play().then(function() {
-        pill.classList.add('is-playing');
-        pill.classList.remove('is-paused');
-      }).catch(function() {
-        // Autoplay blocked — do nothing gracefully
-      });
-    }
-  }
-
-  // Update progress bar during playback
-  document.addEventListener('timeupdate', function(e) {
-    var audio = e.target;
-    if (!audio.classList.contains('pill-audio')) return;
-    var pill = audio.closest('.podcast-pill');
-    if (!pill) return;
-    var bar = pill.querySelector('.pill-progress-bar');
-    if (!bar) return;
-    if (audio.duration) {
-      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
-    }
-  }, true);
-
-  // When audio ends, reset
-  document.addEventListener('ended', function(e) {
-    var audio = e.target;
-    if (!audio.classList.contains('pill-audio')) return;
-    var pill = audio.closest('.podcast-pill');
-    if (!pill) return;
-    var bar = pill.querySelector('.pill-progress-bar');
-    pill.classList.remove('is-playing', 'is-paused');
-    if (bar) bar.style.width = '0%';
-  }, true);
-
-  window.togglePodcast = togglePodcast;
-})();
-</script>
 <div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
 <script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
 </html>
