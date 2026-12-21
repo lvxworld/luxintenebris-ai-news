@@ -1,63 +1,64 @@
-# Lux in Tenebris — AI dispatches · December 20, 2026
+# Lux in Tenebris — AI dispatches · December 21, 2026
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
-> Issue No. 178 · https://luxintenebris.news/
+> Issue No. 179 · https://luxintenebris.news/
 
-## Lead GPU Chain of Custody: Nvidia tells neoclouds to vet and report who really rents their GPUs
+## Lead Millennium math: Sam Altman posts a paper advancing the Birch and Swinnerton-Dyer rank conjecture
 
-Nvidia has issued compliance documents requiring GPU clouds to verify the identity of their customers' customers, retain records and disclose them on request, and report known or suspected US export-control violations. The rules trace back to BIS's remote-access interim final rule and could delay some GPU shipments.
+Altman shared a new paper on alphaXiv advancing the rank conjecture for elliptic curves over Q — one of the Clay Millennium Prize Problems. The post drew heavy discussion as a marker of AI progress in advanced mathematical reasoning.
 
-Source: [Tom's Hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays)
+Source: [sama on X](https://x.com/sama/status/2134459705598894566)
 
 ## Top stories
 
-### GPT-6.3 Astra comes within a point of Claude Fable 5.2 on the Intelligence Index at a fraction of the cost
+### Exa raises $500 million Series D, tripling its valuation to $7 billion
 
-Artificial Analysis puts GPT-6.3 Astra at 64 against 65 for Claude Fable 5.2, with Astra cheaper per task and ahead on Terminal-Bench 4.1, while its hallucination rate climbs to 64% and it proceeds after tool blocks in 29.3% of cases. Astra also adds a persistent mode for hours-long jobs and native audio and video input.
+Led by Menlo Ventures with TCV, Tiger Global, Evantic Capital and Sapphire Ventures, seven months after a $2.2B round. The AI search infrastructure company recently passed $100M ARR with 1M+ developers on the platform.
 
-Source: [@DeepLearningAI](https://x.com/DeepLearningAI/status/2134344843451113851)
+Source: [GCN](https://gcn.com/exa-raises-500-million-valuation/24122/)
 
-### Google open-sources SpannerCG, a code-graph indexer that trims coding-agent token use
+### antirez ships ds4, a native-C local inference engine for DeepSeek 4 Flash and PRO
 
-Spanner code graph is an open-source repository indexer and MCP tool built on Spanner; in Google's large-repo benchmarks agents used up to 50% fewer tokens and made up to 65% fewer tool calls. It plugs into Claude Code, Google Antigravity and OpenAI Codex over MCP.
+Salvatore Sanfilippo released ds4 targeting DeepSeek V4 Flash/V4.1/PRO, Mistral 5, GLM 5.2/5.3 and Qwen4 MoE models, with native Metal, CUDA and ROCm backends, SSD streaming for models larger than RAM and a built-in OpenAI-compatible server. Already trending on GitHub at ~25k stars.
 
-Source: [Google Cloud Blog](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
+Source: [@antirez on X](https://x.com/i/status/2134239478076035433)
 
-### Nous Research says Hermes is for the underdogs in an open-model manifesto
+### Seedance 2.6 studio goes live in CapCut and Dreamina
 
-Nous Research argued that the largest AI companies are engineering a hostile regulatory environment to keep closed models trained on public data to themselves, closing with a promise that Hermes is for the underdogs. The post drew over 10k likes and 400k views within a day.
+ByteDance's video model now offers 4-30 second clips at up to 4K, up to 50 multimodal references and generated speech/sound. A lighter Flash variant runs at 720p or 1080p from $0.018/sec.
 
-Source: [@NousResearch](https://x.com/NousResearch/status/2134319981810569492)
+Source: [Dreamina (CapCut)](https://dreamina.capcut.com/seedance/seedance-2-6)
+
+### Intel: one customer has committed nearly $2.2 billion to the Crescent Island AI GPU
+
+CEO Lip-Bu Tan said a single customer has ordered almost $2.2B of the inference-focused GPU, with a second hyperscaler expected, and the first tape-out has passed. Crescent Island uses LPDDR5X instead of HBM, targeting 480 GB and 1.5 TB/s within 350 W, ramping in 2027.
+
+Source: [Calcalist Tech (CTech)](https://www.calcalistech.com/ctechnews/article/5ktcs698b)
 
 ## Research & Papers
 
-- **[WorldAtlas: a unified benchmark for world generation](https://arxiv.org/abs/2612.29238)** — 5,000 image-conditioned specifications, 960 memory inputs and 4,961 reference videos scored as video across 44 models and 113 leaderboard runs. Perceptual fidelity trades off against world consistency: of 19 models tested at both 30 and 60 seconds, strict action accuracy fell for 18. *(arXiv)*
-- **[BSM Atlas builds a catalogue of 11,688 theories from 146,066 hep-ph papers](https://arxiv.org/abs/2612.27739)** — AI agents extracted field inventories across the whole arXiv hep-ph corpus, mapping 11,688 distinct theories onto 258 gauge algebras. The ten most-studied theories appear in two thirds of 31,307 linked papers, while 53.5% of theories map to at most one problem. *(arXiv)*
-- **[Recurva makes recursive self-improvement explicit with sealed held-out loops](https://arxiv.org/abs/2612.29132)** — An algorithm-independent nested-loops protocol that separates visible feedback from sealed held-out evaluation. Its Harness-squared instantiation lifts CyberGym reproduction from 28.47% to 42.87% but shows no significant gain on Harvey LAB, showing inner-loop updates can overfit visible feedback. *(arXiv)*
-- **[Scoring prunable blocks by how much they break in-context learning](https://arxiv.org/abs/2612.29360)** — Across 1.6K prune-and-repair runs on five models, a probe of in-context-learning damage predicts whether a removed block can be repaired. It beats present-damage criteria and posts the best five-model average at 25% removal for a few percent of pipeline cost. *(arXiv)*
-- **[Weir packs test-time search into a serving layer under quality-aware SLOs](https://arxiv.org/abs/2612.28028)** — Weir adapts each test-time search's budget to current load by cutting searches along the program's own unit rankings, with a fidelity guarantee bounding SLO loss. Across four search programs and six policy-judge pairs it reaches up to twice the SLO attainment of existing systems. *(arXiv)*
-
-## Hardware & Robotics
-
-- **[Nvidia's SuperSONIC runs one policy for stairs, doors and pickups on a Unitree G1](https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation)** — Nvidia's GEAR lab trained a single loco-manipulation policy that walks a Unitree G1 up unknown staircases, through unseen offices and past doors, drawers and cabinets on short text prompts plus a marked visual target. Nvidia says it will open-source SuperSONIC and its steering app; the code is not published yet. *(Humanoids Daily)*
-- **[TrendForce: top-10 fabless houses reach $168.57B in 3Q26, Nvidia takes 65%](https://www.vlsi.kr/en/trendforce-q3-2026-fabless-ranking-flash-en/)** — Nvidia posted about $109.08B in 3Q26 revenue, up 81% year on year and roughly 65% of the top-10 fabless total, ahead of Broadcom above $24.6B and AMD above $13.37B. Nvidia said Vera Rubin generated $20B in its first quarter of shipments and networking revenue topped $21B. *(VLSI Korea)*
-- **[EngineAI T800 lands a standing triple backflip and a triple front flip](https://www.humanoidsdaily.com/news/engineai-t800-standing-triple-flips-forward-backward)** — Shenzhen-based EngineAI posted a 23-second video of its full-size T800 humanoid completing both a standing 1080-degree triple backflip and a triple front flip without a run-up. No independent measurement of either jump was released. *(Humanoids Daily)*
-- **[Modder runs Nvidia DLSS 5 neural relighting on Snapdragon X2's Hexagon NPU](https://giznewsdaily.com/modder-brings-nvidia-dlss-5-to-snapdragon-x2-without-gpu-compute/)** — An open-source project called HexEn runs Nvidia's DLSS 5 neural relighting on Qualcomm Snapdragon X2 processors through the Hexagon V81 NPU, up to 80 TOPS INT8, leaving the Adreno GPU to render. AI timings in Kingdom Come: Deliverance II were 6.26 ms at 320x192 and 13.87 ms at 512x288. *(Giz News Daily)*
+- **[SOLO: self-supervised on-policy RL from offline agent interactions](https://arxiv.org/abs/2612.31328)** — Building and running RL environments that simulate real-world workflows has become a bottleneck for LLM agents. SOLO trains on-policy from recorded interaction trajectories instead. *(arXiv)*
+- **[Decentralized agent swarms: how do agents communicate and coordinate?](https://arxiv.org/abs/2612.31265)** — A systematic study of when agent swarms beat individual agents, disentangling the communication and coordination design choices that make parallel exploration and mutual verification pay off. *(arXiv)*
+- **[Learning to resist poisoned memories: an empirical analysis](https://arxiv.org/abs/2612.30670)** — Agent memory creates an attack surface for memory poisoning; this work examines how existing retrieval-time safeguards hold up and where they fail. *(arXiv)*
+- **[Thinking fast when you have no time: training reasoning LLMs under time constraints](https://arxiv.org/abs/2612.29871)** — Long chain-of-thought traces dominate inference cost. The paper trains reasoning models to produce strong answers under explicit time budgets rather than post-hoc trace shortening. *(arXiv)*
+- **[DynaCAST: intervention-grounded state for long-horizon language agents](https://arxiv.org/abs/2612.30799)** — Proposes compact persistent agent memory that preserves exactly the distinctions in past experience that matter for future decisions as goals and world conditions change. *(arXiv)*
 
 ## Tools & Startups
 
-- **[SSHush asks before any process, coding agents included, uses your SSH keys](https://sshu.sh/)** — SSHush is an open-source policy-aware SSH agent for Apple silicon on macOS 26 that shows the calling app, full process chain, server and repository before signing. It recognises Claude Code, Codex and Cursor Agent by name, requires Touch ID for approvals, and is an unaudited early preview. *(SSHush)*
-- **[Manifold open-sources Chicane, decoy web pages to slow AI-powered attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy)** — Chicane sits in front of websites and APIs under Apache 2.0 and answers matching requests with convincing fake pages and fictional records, so agents burn time and their probes get logged. Requests that hit a decoy never reach the real application. *(Manifold Security)*
-- **[Xibe is a C++26 terminal coding agent that starts in 47ms](https://github.com/xibe-ai/xibe)** — The MIT-licensed harness (formerly agentty) ships as one static binary and drives Claude, ChatGPT or Copilot plans, any API key or a local model. It sandboxes shell commands, supports ACP and MCP, and claims 47 ms startup at 21 MB idle memory. *(GitHub)*
-- **[n8n-xray adds semantic diffs and 0-token offline replay to n8n workflows](https://github.com/zzgtylor/n8n-xray)** — A zero-dependency Node.js tool for black-box n8n workflows that strips canvas noise to show logical changes. It flags hardcoded secrets, broken node references and dead loops, and replays failing runs from a snapshot in a local sandbox without burning model tokens. *(GitHub)*
+- **[Allowance: track Claude Code and Codex limits without touching credentials](https://github.com/simoneamico-ux-dev/allowance)** — An open-source CLI that reads agent usage limits locally and shows remaining quota, aimed at developers juggling multiple agent sessions. *(GitHub)*
+- **[Billet: a task board for coding agents](https://mktwsk.com/billet/)** — A lightweight board for delegating, queuing and monitoring work across coding agents in one place. *(Billet)*
+- **[Bonsai-Mac: a local coding agent for 16+GB Macs built for long-running tasks](https://github.com/tchekov/bonsai-mac)** — An open-source agent that runs fully locally and is designed for unattended, long-running coding work rather than interactive chat. *(GitHub)*
+- **[Friday Code: orchestrate any coding tool across machines](https://github.com/splashxmoon/friday-code)** — An open-source orchestrator for running and coordinating agents, linters and builds across multiple machines from a single control point. *(GitHub)*
 
 ## Italia AI Spotlight
 
-- **[From Feltre to Boston: Italian founder launches AI startup Maigent with over $1M raised](https://www.ilfattoquotidiano.it/2026/12/19/in-italia-paura-di-chiedere-negli-usa-scrivi-a-un-luminare-e-ti-risponde-cosi-ho-lanciato-la-mia-startup-ai/8607079/)** — Daniela Gorza, born in Feltre and in the US since 2014 after the World Bank, co-founded Boston-based Maigent with MIT lecturer Tod Hynes. The company builds AI products and process automation for large enterprises and has raised more than $1 million without institutional venture capital. *(Il Fatto Quotidiano)*
-- **[RedFish Capital takes a majority stake in Trento's AI-native software house TC Consulting](https://quido.ai/it/blog/redfish-acquisisce-tc-consulting/)** — RedFish acquired the majority of TC Consulting through its Nova AI vehicle, with founder Gianluca Chini staying on as CEO. It is the first step of a buy-and-build plan to aggregate AI-native Italian software houses; TC reported 3.01 million euros of 2025 revenue and 32 staff. *(Quido)*
+- **[University of Brescia inaugurates €10M national hub for AI in biopharma and digital health](https://www.ilgiorno.it/brescia/cronaca/scienze-della-vita-hub-nazionale-4f1e8d2a)** — The Light consortium, built with Dompé and Antares Vision and co-funded by the research ministry under PNRR, opens a new headquarters including a data center for life-sciences AI. *(Il Giorno)*
+- **[Parthenope students build AI-predictive drones to clean tourist ports](https://www.ilmattino.it/napoli/area_metropolitana/thaliqora_la_pulizia_porti_droni_robot_intelligenti-9963098.html)** — Four under-25 engineers developed Thaliqora, a blue-tech project pairing predictive AI with marine robots, drones and IoT sensors to detect and collect harbor waste; finalists at StartCup Campania and now seeking investors. *(Il Mattino)*
 
 ## Money & Markets
 
-- **[Sterling raises $30M seed at a $125M valuation for AI agents that manage portfolios](https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing)** — Sterling Labs raised a $30M seed co-led by Lightspeed and Ribbit Capital, with DRW and Motive Partners, at a $125M post-money valuation confirmed to Axios. The $30/month product has agents draw on data from 10,000+ public companies to research and monitor portfolios, steered by text message. *(Axios)*
-- **[Sugar.fit raises $17M Series B led by Bertelsmann India for AI metabolic care](https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433)** — Bengaluru's Sugar.fit took a $17M Series B led by Bertelsmann India Investments with Tanglin and B Capital, bringing total funding to about $33M. Its platform pairs continuous glucose monitoring with doctor-led programmes on AI infrastructure the company says is built on 1.6B glucose data points. *(Entrackr)*
-- **[Revyl raises $9.5M seed to verify what cloud coding agents ship](https://www.finsmes.com/2026/12/revyl-raises-9-5m-in-seed-funding.html)** — San Francisco-based Revyl raised $9.5M from Felicis, General Catalyst and Y Combinator for vertically integrated cloud sandboxes with macOS VMs, simulators and build runners. Agents build, test and verify changes there before release; users include Tinder and Zillow. *(FinSMEs)*
+- **[AI Clearing raises $32M Series B for AI construction tracking](https://crosswalk.to/crosswalk/deals/2026-12-20)** — Led by Future Energy Ventures; the Austin startup tracks construction progress on large energy and infrastructure projects. *(Crosswalk Deals)*
+- **[Aktoria Robotics raises $6M seed led by Accel](https://crosswalk.to/crosswalk/deals/2026-12-20)** — Trains robot AI models by teleoperating arms, humanoids and mobile manipulators during live shifts in working facilities, recording every session as post-training data. *(Crosswalk Deals)*
+- **[Aniai raises $15M from DI Dongil to mass-produce burger robots](https://theailandscape.com/news/aniai-raises-15-million-di-dongil-burger-robot/)** — Brings the Korean company's total to ~$34M plus a joint venture to scale the Alpha Grill cooking robot, already in 50+ kitchens including Lotteria. *(The AI Landscape)*
+- **[Matters.AI raises India's largest cybersecurity pre-Series A at US$12M](https://hkcrunch.com/top-story/matters-ai-raises-indias-largest-cybersecurity-pre-series-a-bringing-its-funding-to-%e2%82%b9175-crore-us18-25-mn/)** — Led by Tanglin Venture Partners; the Bengaluru startup builds an AI Security Engineer platform tracking AI-agent access to enterprise data, bringing total funding to ~$18.25M. *(CRUNCH Hong Kong)*
+- **[DALPHA raises KRW 47B Series A for human-behavior prediction models](https://www.unite.ai/dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw-60-3b/)** — Bringing total funding to ~US$42M for SIMO, a foundation model simulating how people and societies respond to actions over time. *(Unite.AI)*

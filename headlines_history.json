@@ -4,198 +4,6 @@
   },
   "headlines": [
     {
-      "text": "Apple refreshes the 14-inch MacBook Pro with M6 and 1TB base storage",
-      "source": "MacRumors",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Cargo thieves spoof GPS to steal $100M+ in data center hardware since June",
-      "source": "HW Busters",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Firefox Smart Window adds AI form filling and webpage monitoring",
-      "source": "The Verge",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Binary: an MCP-friendly applicant tracking system for startups",
-      "source": "Binary",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "SelfClaw: self-hosted multi-model AI chat with an OpenAI-compatible API",
-      "source": "GitHub",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "PVisor: VM-isolated containers for sandboxing AI agents",
-      "source": "GitHub",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "CleanCode: Claude Code and Codex collaborating on one canvas",
-      "source": "GitHub",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Alterna pivots from generic agents to vertical AI suites",
-      "source": "AI4Business",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "ChinaEU and UBTECH sign robotics deal, with Italy as possible humanoid testbed",
-      "source": "AI4Business",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "General Compute raises $100M Series A, countering the neocloud disaster narrative",
-      "source": "TechCrunch",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Disruptive raises $10B fund for big bets on at least 10 companies",
-      "source": "TechCrunch",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Re:Build, which spun out Slate Auto, raises $2.1B",
-      "source": "TechCrunch",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Nvidia backs Simplismart, the Indian startup running AI models with fewer GPUs",
-      "source": "TechCrunch",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "VideoLVR grounds video chain-of-thought in latent visual evidence tokens",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "TeamGym benchmarks team decision-making by agents with distributed information",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Follow the Gradient traces LLM safety degradation back to specific training data",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Skill^inf makes agent skill optimization recursively self-improving",
-      "source": "HuggingFace",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "S3AC stabilizes long-CoT critic training for LLM reasoning at scale",
-      "source": "HuggingFace",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "GEPA-Curator curates which experiences feed reflective prompt optimizers",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "PerceptRL makes fine-grained visual perception directly rewardable in MLLMs",
-      "source": "arXiv",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Talkhawk: local, Wispr Flow-style voice dictation for Windows",
-      "source": "Talkhawk",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Simulusion: open-source PyTorch library for training and running world models",
-      "source": "GitHub",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Nous Research updates Hermes Agent plans with a cloud agent by default",
-      "source": "@NousResearch",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Andrew Ng outlines a 4P framework for AI-native engineering teams",
-      "source": "@DeepLearningAI",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Anthropic details early progress on accelerating drug development with Claude",
-      "source": "Anthropic",
-      "date": "2026-10-28",
-      "issue": 125
-    },
-    {
-      "text": "Google DeepMind launches Gemini 4 Carbon, its new frontier flagship",
-      "source": "Google DeepMind",
-      "date": "2026-10-29",
-      "issue": 126
-    },
-    {
-      "text": "Upwind raises $400M after walking away from a Datadog acquisition offer",
-      "source": "TechCrunch",
-      "date": "2026-10-29",
-      "issue": 126
-    },
-    {
-      "text": "Study: roughly 24% of crawlable web pages now contain AI-generated text",
-      "source": "X \u2014 study authors",
-      "date": "2026-10-29",
-      "issue": 126
-    },
-    {
-      "text": "Tencent open-sources Hy-Nomas, a free-form interactive world generation model",
-      "source": "@_akhaliq",
-      "date": "2026-10-29",
-      "issue": 126
-    },
-    {
-      "text": "Amazon unveils EMMA, a self-improving multi-agent framework",
-      "source": "omarsar0",
-      "date": "2026-10-29",
-      "issue": 126
-    },
-    {
-      "text": "A scaling law for tool-use agents, from 849 models trained in synthetic environments",
-      "source": "arXiv",
-      "date": "2026-10-29",
-      "issue": 126
-    },
-    {
-      "text": "Timestral: four time-series foundation models sweep forecasting benchmarks",
-      "source": "HuggingFace",
-      "date": "2026-10-29",
-      "issue": 126
-    },
-    {
       "text": "Metacognitive decoding makes diffusion language agents cheaper to run",
       "source": "arXiv",
       "date": "2026-10-29",
@@ -12002,6 +11810,198 @@
       "source": "ML News",
       "date": "2026-12-20",
       "issue": 178
+    },
+    {
+      "text": "Sam Altman posts a paper advancing the Birch and Swinnerton-Dyer rank conjecture",
+      "source": "sama on X",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Exa raises $500 million Series D, tripling its valuation to $7 billion",
+      "source": "GCN",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "antirez ships ds4, a native-C local inference engine for DeepSeek 4 Flash and PRO",
+      "source": "@antirez on X",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Seedance 2.6 studio goes live in CapCut and Dreamina",
+      "source": "Dreamina (CapCut)",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Intel: one customer has committed nearly $2.2 billion to the Crescent Island AI GPU",
+      "source": "Calcalist Tech (CTech)",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "SOLO: self-supervised on-policy RL from offline agent interactions",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Decentralized agent swarms: how do agents communicate and coordinate?",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Learning to resist poisoned memories: an empirical analysis",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Thinking fast when you have no time: training reasoning LLMs under time constraints",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "DynaCAST: intervention-grounded state for long-horizon language agents",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Allowance: track Claude Code and Codex limits without touching credentials",
+      "source": "GitHub",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Billet: a task board for coding agents",
+      "source": "Billet",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Bonsai-Mac: a local coding agent for 16+GB Macs built for long-running tasks",
+      "source": "GitHub",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Friday Code: orchestrate any coding tool across machines",
+      "source": "GitHub",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "University of Brescia inaugurates \u20ac10M national hub for AI in biopharma and digital health",
+      "source": "Il Giorno",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Parthenope students build AI-predictive drones to clean tourist ports",
+      "source": "Il Mattino",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "AI Clearing raises $32M Series B for AI construction tracking",
+      "source": "Crosswalk Deals",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Aktoria Robotics raises $6M seed led by Accel",
+      "source": "Crosswalk Deals",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Aniai raises $15M from DI Dongil to mass-produce burger robots",
+      "source": "The AI Landscape",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Matters.AI raises India's largest cybersecurity pre-Series A at US$12M",
+      "source": "CRUNCH Hong Kong",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "DALPHA raises KRW 47B Series A for human-behavior prediction models",
+      "source": "Unite.AI",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Datasette Lite relaunched as a native <datasette-lite> web component",
+      "source": "simonw on X",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "ffmpeg.wasm v0.13.0 rebases browser FFmpeg on FFmpeg 9",
+      "source": "GitHub",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Hygon unveils DCU-4G AI accelerator with 288 GB HBM3E and supernode architecture",
+      "source": "Foro3D",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "X-Humanoid launches TianYi 3.0 wheeled humanoid for factory and inspection work",
+      "source": "Robotics and Automation News",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Sigmashake: open-source guardrails for AI coding agents",
+      "source": "GitHub",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Timeline for Claude: every Claude thread in one chronological list",
+      "source": "GitHub",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "MappedAttention groups similar keys into virtual pages for sparse attention",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "THIRD-ARC diagnoses perceptual bottlenecks of LLM agents in ARC-AGI-3 games",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "ManiCycle closes the loop on robot policy self-improvement with weight editing",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Drifting and merging: the dynamics of LLM degeneration",
+      "source": "arXiv",
+      "date": "2026-12-21",
+      "issue": 179
+    },
+    {
+      "text": "Lymph Labs raises Rs 38 crore from upGrad for a clinical AI evidence platform",
+      "source": "bharat.digital",
+      "date": "2026-12-21",
+      "issue": 179
     }
   ]
 }
