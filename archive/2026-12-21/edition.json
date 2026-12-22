@@ -1,0 +1,415 @@
+{
+  "issue_no": 179,
+  "date_iso": "2026-12-21",
+  "date_human": "December 21, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "Millennium math",
+    "title": "Sam Altman posts a paper advancing the Birch and Swinnerton-Dyer rank conjecture",
+    "summary": "Altman shared a new paper on alphaXiv advancing the rank conjecture for elliptic curves over Q — one of the Clay Millennium Prize Problems. The post drew heavy discussion as a marker of AI progress in advanced mathematical reasoning.",
+    "source": "sama on X",
+    "date": "2026-12-20",
+    "url": "https://x.com/sama/status/2134459705598894566",
+    "image": "images/lead_2026-12-21.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "Exa raises $500 million Series D, tripling its valuation to $7 billion",
+      "summary": "Led by Menlo Ventures with TCV, Tiger Global, Evantic Capital and Sapphire Ventures, seven months after a $2.2B round. The AI search infrastructure company recently passed $100M ARR with 1M+ developers on the platform.",
+      "source": "GCN",
+      "url": "https://gcn.com/exa-raises-500-million-valuation/24122/"
+    },
+    {
+      "title": "antirez ships ds4, a native-C local inference engine for DeepSeek 4 Flash and PRO",
+      "summary": "Salvatore Sanfilippo released ds4 targeting DeepSeek V4 Flash/V4.1/PRO, Mistral 5, GLM 5.2/5.3 and Qwen4 MoE models, with native Metal, CUDA and ROCm backends, SSD streaming for models larger than RAM and a built-in OpenAI-compatible server. Already trending on GitHub at ~25k stars.",
+      "source": "@antirez on X",
+      "url": "https://x.com/i/status/2134239478076035433"
+    },
+    {
+      "title": "Seedance 2.6 studio goes live in CapCut and Dreamina",
+      "summary": "ByteDance's video model now offers 4-30 second clips at up to 4K, up to 50 multimodal references and generated speech/sound. A lighter Flash variant runs at 720p or 1080p from $0.018/sec.",
+      "source": "Dreamina (CapCut)",
+      "url": "https://dreamina.capcut.com/seedance/seedance-2-6"
+    },
+    {
+      "title": "Intel: one customer has committed nearly $2.2 billion to the Crescent Island AI GPU",
+      "summary": "CEO Lip-Bu Tan said a single customer has ordered almost $2.2B of the inference-focused GPU, with a second hyperscaler expected, and the first tape-out has passed. Crescent Island uses LPDDR5X instead of HBM, targeting 480 GB and 1.5 TB/s within 350 W, ramping in 2027.",
+      "source": "Calcalist Tech (CTech)",
+      "url": "https://www.calcalistech.com/ctechnews/article/5ktcs698b"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "image": "images/section_research-papers_2026-12-21.jpg",
+      "items": [
+        {
+          "title": "SOLO: self-supervised on-policy RL from offline agent interactions",
+          "summary": "Building and running RL environments that simulate real-world workflows has become a bottleneck for LLM agents. SOLO trains on-policy from recorded interaction trajectories instead.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31328"
+        },
+        {
+          "title": "Decentralized agent swarms: how do agents communicate and coordinate?",
+          "summary": "A systematic study of when agent swarms beat individual agents, disentangling the communication and coordination design choices that make parallel exploration and mutual verification pay off.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31265"
+        },
+        {
+          "title": "Learning to resist poisoned memories: an empirical analysis",
+          "summary": "Agent memory creates an attack surface for memory poisoning; this work examines how existing retrieval-time safeguards hold up and where they fail.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.30670"
+        },
+        {
+          "title": "Thinking fast when you have no time: training reasoning LLMs under time constraints",
+          "summary": "Long chain-of-thought traces dominate inference cost. The paper trains reasoning models to produce strong answers under explicit time budgets rather than post-hoc trace shortening.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29871"
+        },
+        {
+          "title": "DynaCAST: intervention-grounded state for long-horizon language agents",
+          "summary": "Proposes compact persistent agent memory that preserves exactly the distinctions in past experience that matter for future decisions as goals and world conditions change.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.30799"
+        }
+      ]
+    },
+    {
+      "title": "Tools & Startups",
+      "image": "images/section_tools-startups_2026-12-21.jpg",
+      "items": [
+        {
+          "title": "Allowance: track Claude Code and Codex limits without touching credentials",
+          "summary": "An open-source CLI that reads agent usage limits locally and shows remaining quota, aimed at developers juggling multiple agent sessions.",
+          "source": "GitHub",
+          "url": "https://github.com/simoneamico-ux-dev/allowance"
+        },
+        {
+          "title": "Billet: a task board for coding agents",
+          "summary": "A lightweight board for delegating, queuing and monitoring work across coding agents in one place.",
+          "source": "Billet",
+          "url": "https://mktwsk.com/billet/"
+        },
+        {
+          "title": "Bonsai-Mac: a local coding agent for 16+GB Macs built for long-running tasks",
+          "summary": "An open-source agent that runs fully locally and is designed for unattended, long-running coding work rather than interactive chat.",
+          "source": "GitHub",
+          "url": "https://github.com/tchekov/bonsai-mac"
+        },
+        {
+          "title": "Friday Code: orchestrate any coding tool across machines",
+          "summary": "An open-source orchestrator for running and coordinating agents, linters and builds across multiple machines from a single control point.",
+          "source": "GitHub",
+          "url": "https://github.com/splashxmoon/friday-code"
+        }
+      ]
+    },
+    {
+      "title": "Italia AI Spotlight",
+      "image": "images/section_italia-ai-spotlight_2026-12-21.jpg",
+      "items": [
+        {
+          "title": "University of Brescia inaugurates €10M national hub for AI in biopharma and digital health",
+          "summary": "The Light consortium, built with Dompé and Antares Vision and co-funded by the research ministry under PNRR, opens a new headquarters including a data center for life-sciences AI.",
+          "source": "Il Giorno",
+          "url": "https://www.ilgiorno.it/brescia/cronaca/scienze-della-vita-hub-nazionale-4f1e8d2a"
+        },
+        {
+          "title": "Parthenope students build AI-predictive drones to clean tourist ports",
+          "summary": "Four under-25 engineers developed Thaliqora, a blue-tech project pairing predictive AI with marine robots, drones and IoT sensors to detect and collect harbor waste; finalists at StartCup Campania and now seeking investors.",
+          "source": "Il Mattino",
+          "url": "https://www.ilmattino.it/napoli/area_metropolitana/thaliqora_la_pulizia_porti_droni_robot_intelligenti-9963098.html"
+        }
+      ]
+    },
+    {
+      "title": "Money & Markets",
+      "image": "images/section_money-markets_2026-12-21.jpg",
+      "items": [
+        {
+          "title": "AI Clearing raises $32M Series B for AI construction tracking",
+          "summary": "Led by Future Energy Ventures; the Austin startup tracks construction progress on large energy and infrastructure projects.",
+          "source": "Crosswalk Deals",
+          "url": "https://crosswalk.to/crosswalk/deals/2026-12-20"
+        },
+        {
+          "title": "Aktoria Robotics raises $6M seed led by Accel",
+          "summary": "Trains robot AI models by teleoperating arms, humanoids and mobile manipulators during live shifts in working facilities, recording every session as post-training data.",
+          "source": "Crosswalk Deals",
+          "url": "https://crosswalk.to/crosswalk/deals/2026-12-20"
+        },
+        {
+          "title": "Aniai raises $15M from DI Dongil to mass-produce burger robots",
+          "summary": "Brings the Korean company's total to ~$34M plus a joint venture to scale the Alpha Grill cooking robot, already in 50+ kitchens including Lotteria.",
+          "source": "The AI Landscape",
+          "url": "https://theailandscape.com/news/aniai-raises-15-million-di-dongil-burger-robot/"
+        },
+        {
+          "title": "Matters.AI raises India's largest cybersecurity pre-Series A at US$12M",
+          "summary": "Led by Tanglin Venture Partners; the Bengaluru startup builds an AI Security Engineer platform tracking AI-agent access to enterprise data, bringing total funding to ~$18.25M.",
+          "source": "CRUNCH Hong Kong",
+          "url": "https://hkcrunch.com/top-story/matters-ai-raises-indias-largest-cybersecurity-pre-series-a-bringing-its-funding-to-%e2%82%b9175-crore-us18-25-mn/"
+        },
+        {
+          "title": "DALPHA raises KRW 47B Series A for human-behavior prediction models",
+          "summary": "Bringing total funding to ~US$42M for SIMO, a foundation model simulating how people and societies respond to actions over time.",
+          "source": "Unite.AI",
+          "url": "https://www.unite.ai/dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw-60-3b/"
+        }
+      ]
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-12-21",
+      "items": [
+        {"name": "google/GNM", "url": "https://github.com/google/GNM", "meta": "Python · 2,782 ★ · +329 today"},
+        {"name": "Leonxlnx/cinetic", "url": "https://github.com/Leonxlnx/cinetic", "meta": "TypeScript · 5.1k ★ · +1,319 today"},
+        {"name": "sickn33/agentic-awesome-skills", "url": "https://github.com/sickn33/agentic-awesome-skills", "meta": "Python · 52.1k ★ · +83 today"},
+        {"name": "HiveForensics-AI/knolo-core", "url": "https://github.com/HiveForensics-AI/knolo-core", "meta": "JavaScript · 406 ★ · +12 today"},
+        {"name": "mattpocock/skills", "url": "https://github.com/mattpocock/skills", "meta": "Shell · 352.9k ★ · +1,170 today"},
+        {"name": "commaai/openpilot", "url": "https://github.com/commaai/openpilot", "meta": "Python · 66.1k ★ · +383 today"},
+        {"name": "fastrepl/anarlog", "url": "https://github.com/fastrepl/anarlog", "meta": "Rust · 11k ★ · +598 today"},
+        {"name": "NVIDIA/physicsnemo", "url": "https://github.com/NVIDIA/physicsnemo", "meta": "Python · 4.1k ★ · +305 today"},
+        {"name": "antirez/ds4", "url": "https://github.com/antirez/ds4", "meta": "C · 24.8k ★ · +95 today"},
+        {"name": "0x4m4/hexstrike-ai", "url": "https://github.com/0x4m4/hexstrike-ai", "meta": "Python · 15.7k ★ · +334 today"},
+        {"name": "seemoo-lab/openhaystack", "url": "https://github.com/seemoo-lab/openhaystack", "meta": "Swift · 14.9k ★ · +189 today"},
+        {"name": "immich-app/immich", "url": "https://github.com/immich-app/immich", "meta": "TypeScript · 122.2k ★ · +197 today"},
+        {"name": "google-gemini/gemini-skills", "url": "https://github.com/google-gemini/gemini-skills", "meta": "Python · 7k ★ · +464 today"},
+        {"name": "HKUDS/Vibe-Trading", "url": "https://github.com/HKUDS/Vibe-Trading", "meta": "Python · 40.6k ★ · +241 today"}
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-12-21",
+      "items": [
+        {"name": "Qwen/Qwen4-35B-A3B", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "meta": "Image-text-to-text MoE, 8.2k likes in 30 days"},
+        {"name": "deepseek-ai/DeepSeek-V4.1-Flash-1214", "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214", "meta": "DeepSeek V4.1 Flash image-text-to-text model"},
+        {"name": "thinkingmachines/Inkling-2-Mini", "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini", "meta": "Mini model, 572k downloads"},
+        {"name": "unsloth/Qwen4-35B-A3B-GGUF", "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF", "meta": "GGUF quant of Qwen4-35B-A3B"},
+        {"name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF", "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF", "meta": "Community GGUF variant"},
+        {"name": "Amazon-FMR/Ergo", "url": "https://huggingface.co/Amazon-FMR/Ergo", "meta": "Text generation, 2.3k likes in 30 days"},
+        {"name": "baidu/Unlimited-SVG", "url": "https://huggingface.co/baidu/Unlimited-SVG", "meta": "SVG generation model"},
+        {"name": "mistralai/NemoChonk-Nano-95B-A7B-Preview", "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview", "meta": "95B MoE preview"},
+        {"name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF", "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF", "meta": "Research quant variant"},
+        {"name": "Lightricks/LTX-2.5", "url": "https://huggingface.co/Lightricks/LTX-2.5", "meta": "Image-to-video model"}
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint 1.1 (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Recursive: Flint Latest (free)",
+          "url": "https://openrouter.ai/~recursive/flint-latest:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall Fast (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+          "meta": "100K ctx"
+        },
+        {
+          "name": "Z.ai: GLM 5.3 (free)",
+          "url": "https://openrouter.ai/z-ai/glm-5.3:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Z.ai: GLM Latest (free)",
+          "url": "https://openrouter.ai/~z-ai/glm-latest:free",
+          "meta": "1.04858M ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-12-21",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Muse Ember 1.1 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "muse-ember-1.1-free"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Flint 1.1 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-v1.1-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "SubQ Savant 1.4 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "subq-savant-1.4-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "Datasette Lite relaunched as a native <datasette-lite> web component",
+      "source": "simonw on X",
+      "url": "https://x.com/simonw/status/2134789843771420990"
+    },
+    {
+      "title": "ffmpeg.wasm v0.13.0 rebases browser FFmpeg on FFmpeg 9",
+      "source": "GitHub",
+      "url": "https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0"
+    },
+    {
+      "title": "Hygon unveils DCU-4G AI accelerator with 288 GB HBM3E and supernode architecture",
+      "source": "Foro3D",
+      "url": "https://foro3d.com/en/2026/diciembre/hygon-anuncia-dcu-4g-y-una-arquitectura-supernode-para-ia.html"
+    },
+    {
+      "title": "X-Humanoid launches TianYi 3.0 wheeled humanoid for factory and inspection work",
+      "source": "Robotics and Automation News",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/"
+    },
+    {
+      "title": "Sigmashake: open-source guardrails for AI coding agents",
+      "source": "GitHub",
+      "url": "https://github.com/sigmashakeinc/sigmashake"
+    },
+    {
+      "title": "Timeline for Claude: every Claude thread in one chronological list",
+      "source": "GitHub",
+      "url": "https://github.com/SviFi/timeline-for-claude"
+    },
+    {
+      "title": "MappedAttention groups similar keys into virtual pages for sparse attention",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30315"
+    },
+    {
+      "title": "THIRD-ARC diagnoses perceptual bottlenecks of LLM agents in ARC-AGI-3 games",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30616"
+    },
+    {
+      "title": "ManiCycle closes the loop on robot policy self-improvement with weight editing",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30834"
+    },
+    {
+      "title": "Drifting and merging: the dynamics of LLM degeneration",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.30866"
+    },
+    {
+      "title": "Lymph Labs raises Rs 38 crore from upGrad for a clinical AI evidence platform",
+      "source": "bharat.digital",
+      "url": "https://bharat.digital/originals/lymph-labs-rs-38-crore-upgrad-medical-ai-evidence-platform-dec-2026/"
+    }
+  ],
+  "spiked": {
+    "low signal": 1,
+    "out of window": 2,
+    "already ran": 2
+  }
+}
