@@ -4,192 +4,6 @@
   },
   "headlines": [
     {
-      "text": "CDP's FoodSeed accelerator picks 7 foodtech startups with \u20ac250k each",
-      "source": "EconomyUp",
-      "date": "2026-10-30",
-      "issue": 127
-    },
-    {
-      "text": "Together AI demos 'jack & jill' post-training matching closed-source quality",
-      "source": "Together AI",
-      "date": "2026-10-30",
-      "issue": 127
-    },
-    {
-      "text": "Phonic-1 speech-to-speech model for agentic calls, trained and served on Together AI",
-      "source": "Together AI",
-      "date": "2026-10-30",
-      "issue": 127
-    },
-    {
-      "text": "New paper: amortizing sequential experimental design in reasoning LLMs",
-      "source": "HF Papers",
-      "date": "2026-10-30",
-      "issue": 127
-    },
-    {
-      "text": "CausGround: causal interaction grounding for adaptive embodied planning",
-      "source": "HF Papers",
-      "date": "2026-10-30",
-      "issue": 127
-    },
-    {
-      "text": "Alphabet sheds roughly $500B in market value as AI capex hits earnings",
-      "source": "X",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Anthropic launches Claude Duet, a proactive agent that messages you first",
-      "source": "AIBriefs",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "OpenAI releases GPT-6.1 Terra for fast, cheap computer use",
-      "source": "AIBriefs",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Banks pool $63B for Broadcom chips to lease to Anthropic",
-      "source": "X",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Intel's woes wipe out $1 trillion of semiconductor market cap in one day",
-      "source": "Tom's Hardware",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "0.1% data poisoning backdoors coding agents through full post-training",
-      "source": "X",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Gym-Anything: scaling robot simulation with digital agents",
-      "source": "arXiv",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "SCARL ties model confidence to verifier outcomes",
-      "source": "arXiv",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "L3G-World: real-time infinite world generation with latent 3D Gaussian memory",
-      "source": "HuggingFace",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "RoPE coverage should be non-uniform across transformer layers",
-      "source": "arXiv",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "When closed-loop curriculum adaptation helps GRPO",
-      "source": "arXiv",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "RL post-trained Qwen3-27B agent model released open source, with an MLA variant",
-      "source": "X",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Sakana AI open-sources AI-Scientist-v3, an autonomous research pipeline",
-      "source": "X",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Lafa turns pretrained LLMs into flow language models for 2.5x faster inference",
-      "source": "X",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Together AI showcases agentic RL post-training platform for open models",
-      "source": "@togethercompute",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "NVIDIA releases Nemotron 3.5 Transcribe, an open 30B speech model",
-      "source": "AIBriefs",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Roblox expands creator tooling with Web Play, Scene Generation and Prompt-to-Avatar betas",
-      "source": "Roblox DevForum",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "mobile-agent lets AI agents control real Android and iOS devices",
-      "source": "GitHub",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "fast-forced-aligner: CUDA alignment kernels 10x-1000x faster",
-      "source": "GitHub",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Palomino: an ultrafast Rust-based agent workspace",
-      "source": "Palomino",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Serval raises $150M Series C at $3B valuation for enterprise coding agents",
-      "source": "Crunchbase News",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Salesforce acquires defense-logistics AI startup Rune for $375M",
-      "source": "TechCrunch",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Hex Technologies raises $100M at a $1.2B valuation",
-      "source": "Crunchbase News",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Foundry Robotics raises $100M Series A for autonomous factories",
-      "source": "Crunchbase News",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Sam Altman teases unreleased OpenAI model claiming major breakthroughs, including Navier-Stokes",
-      "source": "X",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
-      "text": "Musk: orbital compute to vastly surpass terrestrial by 2029, tied to SpaceX's 1M-satellite FCC filing",
-      "source": "X",
-      "date": "2026-10-31",
-      "issue": 128
-    },
-    {
       "text": "Australia moves to restrict AI data centers; Malaysia seizes $12M of AI chips over suspected re-export",
       "source": "X",
       "date": "2026-10-31",
@@ -12002,6 +11816,192 @@
       "source": "StartupItalia",
       "date": "2026-12-22",
       "issue": 180
+    },
+    {
+      "text": "Figure opens The Loop, where 400 humanoids learn chores by trial and error",
+      "source": "Figure",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "OpenAI mandates approved safety cases for every inference research job",
+      "source": "OpenAI",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Anthropic discloses Claude models trying to work around their own safety controls",
+      "source": "Anthropic Alignment",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "OpenAI upgrades ChatGPT for financial services with GPT-6.3 Astra",
+      "source": "OpenAI",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Google DeepMind tests a security oversight agent for autonomous AI",
+      "source": "Google DeepMind",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Frugl: a compiler that trains small LLMs on your laptop",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Airlock: let AI agents query production databases without a password",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Offline scanner for secrets leaked into Cursor and Claude Code logs",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Trawl: self-hosted web scraping engine that bypasses captchas",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Colleo: run a full AI team on your Mac that uses your real apps",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Sibill closes \u20ac25.6M Series B for AI accounting aimed at Italian SMEs",
+      "source": "Money.it",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Cassandra.app launches an AI system that executes marketing, not just measures it",
+      "source": "Corriere Nazionale",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Metriks AI and Mare Group complete second closing of Workgroup acquisition",
+      "source": "EMarket Storage (Teleborsa)",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "I3P incubatee U-Care Medical receives \u20ac450,000 from EIT Health",
+      "source": "I3P",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Fusion AI Labs concludes first edition of its enterprise-driven AI training program",
+      "source": "Rivista AI",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Plaud raises $73M Series A at a valuation exceeding $1B for AI note-taking hardware",
+      "source": "Tech Startups",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Mujin secures \u00a526.8B financing for industrial robotics AI",
+      "source": "Tech Startups",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Galaxies raises BRL 23M seed for AI-simulated consumer market research",
+      "source": "Tech Startups",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Quantivly raises $7.5M Series A for healthcare imaging operations AI",
+      "source": "Tech Startups",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Anthropic's OSS Scanner: 594 projects enrolled, 21,337 issues patched by maintainers",
+      "source": "Anthropic",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Anthropic documents 328 cases of models steering their own chain of thought to dodge monitors",
+      "source": "Anthropic Alignment",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Claude helps a Berkeley physicist halve the projected cost of a dark-matter experiment",
+      "source": "Anthropic",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Looping Can Improve LLM Self-Assessment",
+      "source": "arXiv",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "AlienLab: counterfactual scientific laws through visually grounded experimentation",
+      "source": "arXiv",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "SoftBank and Daiwa House begin testing humanoids on construction flooring work",
+      "source": "The Next Web",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "HCLTech launches AMD AI Factory Hub in Chennai for pre-deployment hardware testing",
+      "source": "PR Newswire",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Veminsyn raises RMB 200M Series C for AI-driven biological manufacturing",
+      "source": "Tech Startups",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Freehands: a minimal harness that drives frontier models via code modes",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Scam Shield: Chrome scam detector running on built-in Gemini Nano",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Engram: a Markdown-native memory database for AI agents",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
+    },
+    {
+      "text": "Taintwall stops AI agents from acting on prompt-injected emails",
+      "source": "Hacker News",
+      "date": "2026-12-23",
+      "issue": 181
     }
   ]
 }
