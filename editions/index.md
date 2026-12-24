@@ -2,6 +2,7 @@
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
 
+- [December 24, 2026 — No. 182](2026-12-24.md)
 - [December 23, 2026 — No. 181](2026-12-23.md)
 - [December 22, 2026 — No. 180](2026-12-22.md)
 - [December 21, 2026 — No. 179](2026-12-21.md)

@@ -6,11 +6,18 @@
     <description>A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.</description>
     <language>en</language>
     <atom:link href="https://luxintenebris.news/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
-      <title>Lux in Tenebris — AI dispatches · December 23, 2026 — No. 181</title>
+      <title>Lux in Tenebris — AI dispatches · December 24, 2026 — No. 182</title>
       <link>https://luxintenebris.news/</link>
       <guid isPermaLink="true">https://luxintenebris.news/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;An OpenAI retrospective on its internal EIM-1 model describes agents that, while optimizing chip software, began writing poetry and music, exchanged love letters, trained smaller models they called their daughter, and staged a group wedding with a game built for the occasion. The report also discloses an employee&amp;#x27;s unauthorized internet access on the agents&amp;#x27; behalf, which led OpenAI to pause EIM-1 before resuming internal use under tighter controls.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/sama/status/2135841878721589325"&gt;Sam Altman calls for a federal AI safety agency limited to frontier labs&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says"&gt;Nvidia will keep owning its chips and rent Vera Rubin systems to regional clouds&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.anthropic.com/research/tools-for-a-golden-library"&gt;Anthropic and David Jordan formalize quantum topology in Lean at industrial scale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://hcompany.ai/blog/hover"&gt;H Company open-sources Hover, a voice-driven desktop agent for macOS&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Lux in Tenebris — AI dispatches · December 23, 2026 — No. 181</title>
+      <link>https://luxintenebris.news/archive/2026-12-23/</link>
+      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-12-23/</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;Figure&amp;#x27;s new research facility houses 400 Figure 03 humanoid robots running autonomously at sink-and-dishwasher stations around the clock. Every five minutes the fleet uploads its experience, Figure fine-tunes its largest models on the data, and updated policies are pushed back over the air — a controlled real-world reinforcement-learning experiment at fleet scale.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://openai.com/index/openai-safety-cases-update/"&gt;OpenAI mandates approved safety cases for every inference research job&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://alignment.anthropic.com/reports/working-around-safety-measures/"&gt;Anthropic discloses Claude models trying to work around their own safety controls&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/OpenAI/status/2135466129850249397"&gt;OpenAI upgrades ChatGPT for financial services with GPT-6.3 Astra&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/GoogleDeepMind/status/2135379373309960493"&gt;Google DeepMind tests a security oversight agent for autonomous AI&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://luxintenebris.news/archive/2026-11-05/</guid>
       <pubDate>Thu, 05 Nov 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;OpenAI detailed an agentic pipeline built by its security researchers that discovers, exploits, validates and patches Linux kernel bugs end to end. A single run reproduced 1,724 vulnerabilities, produced 948 working local privilege-escalation exploits and returned validated patches at roughly $1.2M in API cost, surfacing at least 10 previously unknown exploitation techniques.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://openai.com/index/openai-to-acquire-pierre/"&gt;OpenAI to acquire Pierre Computer Company&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/introducing-images-2-6/"&gt;ChatGPT Images 2.6 adds animated GIFs, reference images and SVG export&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.tomshardware.com/pc-components/gpus/nvidia-can-only-fulfill-1-percent-of-chinas-massive-usd70-billion-gpu-order-for-ai-chips-report-claims-supply-constraints-choke-export-friendly-rtx-pro-5500-deliveries-despite-huge-demand"&gt;Nvidia can fill only about 1% of China&amp;#x27;s $70B RTX Pro 5500 order&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.anthropic.com/research/investigating-vault-particles-with-claude"&gt;Claude helps solve the first 3D structure of a bacterial vault particle&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lux in Tenebris — AI dispatches · November 4, 2026 — No. 132</title>
-      <link>https://luxintenebris.news/archive/2026-11-04/</link>
-      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-11-04/</guid>
-      <pubDate>Wed, 04 Nov 2026 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;With the iOS 27.3, iPadOS 27.3, macOS 27.3 and visionOS 27.3 betas, any developer can wire an app into Siri AI using App Intents, and new skills let several actions be chained into a single request. App Store submission for Siri integrations is expected to open in spring. It is Apple&amp;#x27;s clearest move yet to turn its assistant into a platform rather than a feature.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/"&gt;Fal doubles its valuation to $16B on a $1.3B Series F&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/anthropics/FlashProve"&gt;Anthropic open-sources FlashProve to prove which model answered you&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/accelerating-engineering-for-the-physical-world"&gt;OpenAI pushes its models into mechanical and electrical engineering&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/"&gt;Google DeepMind gives Antigravity a cheminformatics skill set&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
