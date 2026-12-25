@@ -4,252 +4,6 @@
   },
   "headlines": [
     {
-      "text": "HackerBooks: HackerTube, but for books mentioned on Hacker News",
-      "source": "HackerBooks",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "OmniDiff: a content-aware Git difftool in Rust",
-      "source": "GitHub",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Memdoor: five Qwen3.8-27B models beat Fable 5 on LiveCodeBench Hard",
-      "source": "GitHub",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Confetti: build hardware gadgets using plain English",
-      "source": "Product Hunt",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Black Forest Labs ships FLUX 3 Image Klein with open weights and ComfyUI support",
-      "source": "Hugging Face",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "PreScalar raises $7M seed for factory software and testing infrastructure",
-      "source": "TechCrunch",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Agent 'harness' architecture writeup sparks 'liquid software' discussion",
-      "source": "@omarsar0",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Notch Metrics: Claude Code-generated analytics widgets for the MacBook notch",
-      "source": "Product Hunt",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Gologin Cloud Browser: anti-detection browsing for AI agents",
-      "source": "Product Hunt",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Intrascope 2.0 ships with 1,650+ app integrations and smart model routing",
-      "source": "Product Hunt",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "JIMMY: an AI agent that runs entirely on your own PC",
-      "source": "Product Hunt",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Outcrop: point your camera at a landscape to learn its geology",
-      "source": "Hacker News",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Intrinsic Distribution Matching distills text-to-image models to one or few steps",
-      "source": "arXiv",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Glance: the RAG generator is its own reranker",
-      "source": "arXiv",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "OpenFlyV2: an onboard vision-language-action model for drone navigation on Jetson",
-      "source": "arXiv",
-      "date": "2026-11-02",
-      "issue": 130
-    },
-    {
-      "text": "Marvell to acquire Lumentum for $115B in an all-stock deal",
-      "source": "TechCrunch / TechPowerUp",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "GPT-6 Astra edits model weights directly in \"weight-space programming\" result",
-      "source": "Rikiya Takehi",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Salesforce signs definitive agreement to acquire Cresta for voice agents",
-      "source": "Salesforce",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Physical Intelligence reportedly raising $1B at a $20B valuation",
-      "source": "Lukas Ziegler",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "OpenAI launches Grid Protectors to make compute campuses grid-flexible",
-      "source": "OpenAI",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "TAC-CoT swaps textual reasoning for latent segments, cutting forward passes up to 6.8x",
-      "source": "arXiv",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Hidden tool updates slip malicious code past agent harnesses 97.6% of the time",
-      "source": "arXiv",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Fewer than 11% of underspecified queries trigger a follow-up question",
-      "source": "arXiv",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "A bandit meta-controller lifts agent first-attempt success by 20.5 points",
-      "source": "arXiv",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "LegoEnv builds 5,465 agent environments by recombining modular parts",
-      "source": "arXiv",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Deep Principle releases Hydrogen-1.0, an open model post-trained on lab notebooks",
-      "source": "Deep Principle",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Strata v0.2.10 serves 128K context on 8GB of VRAM",
-      "source": "GitHub",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Colibri runs frontier MoE models in pure C by streaming experts from disk",
-      "source": "@lunkertw",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Meituan's LongCat-2.5 pushes open weights to 1.6T for long agentic coding",
-      "source": "@michaelnemtsev",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "The trillion-parameter open release wave is colliding with export-control talk",
-      "source": "@sanchitmonga22",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Qualcomm validates stacked LPDDR5X memory ahead of Dragonfly AI250 sampling",
-      "source": "ServeTheHome",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Robots race up Mount Tai, and a Unitree subsidiary wins the legged climb",
-      "source": "Global Times",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Amazon allegedly cancels GPU and DGX Spark orders, closes an account",
-      "source": "Wccftech",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Putin orders private Russian data centers to reserve 10% of capacity for the state",
-      "source": "The Moscow Times",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "OpenAI weighs renaming data centers \"AI compute campuses\" amid backlash",
-      "source": "Tom's Hardware",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Subvocal opens preorders for glasses that read silently mouthed words",
-      "source": "Hacker News",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "DeepSeek adds a creator mode that turns plain language into plugins",
-      "source": "Bloomberg",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "beacon.sh turns sessions across 20+ agent harnesses into shared memory",
-      "source": "Product Hunt",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "OpenAI to merge ChatGPT's Chat and Work tabs",
-      "source": "TechCrunch",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Agent Inbox gives every AI agent an email, Slack and Telegram handle",
-      "source": "Product Hunt",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Milan's CyberKord raises \u20ac2.7M pre-seed to automate IT and security fixes",
-      "source": "Comunicati Stampa",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
       "text": "Italian startup funding hits \u20ac1.48B in nine months as deal count falls to 210",
       "source": "La Tech Made in Italy",
       "date": "2026-11-03",
@@ -12002,6 +11756,252 @@
       "source": "AI4Business",
       "date": "2026-12-24",
       "issue": 182
+    },
+    {
+      "text": "SpaceX reportedly on track to buy about $250B of Nvidia chips in 2027",
+      "source": "The Motley Fool (via The New York Times)",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "TSMC utilization hits 97% as AI orders book 2nm and 3nm through 2027",
+      "source": "Wccftech",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Together AI ships a DeepSeek V4.1 Flash Fast build running above 1,200 tokens per second",
+      "source": "@togethercompute",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "New agent harness paper keeps the LLM off the action loop and hits 59.4% on OSWorld",
+      "source": "omarsar0 (Elvis Saravia)",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Renesas and Atom agree to co-develop chips for humanoid robots",
+      "source": "Electronics Weekly",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Looped weight-space programming: an LLM writes a transformer that solves 100% of hard mazes",
+      "source": "arXiv",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "The 2KB Token: one shared cross-layer KV code per token, 64-72x smaller",
+      "source": "arXiv",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "A flow Mixture-of-Transformers lets continuous diffusion models beat matched GPT-style baselines",
+      "source": "arXiv",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Organizational AGI reframes general intelligence as a self-evolving organization of agents",
+      "source": "HuggingFace",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "ReSink: keeping recurrent state is what breaks attention sinks in hybrid models",
+      "source": "HuggingFace",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "LAION releases ACE-Step 1.5 at 25 Hz: 4B semantic-token LM, XL DiT and tokenizer under Apache-2.0",
+      "source": "HuggingFace",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "LAION's Humaneness-Voice 1.8 streams TTS in five languages with online GRPO",
+      "source": "HuggingFace",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "ACE Music v1 Flash: a looped 2B transformer tops open-weight song benchmarks",
+      "source": "arXiv",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "speech.cpp runs TTS, ASR and spoken dialogue in one C++/ggml binary",
+      "source": "GitHub",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "A pruned ZONOS3 TTS build fits a single 32 GB GPU at 24.8 GiB of weights",
+      "source": "HuggingFace",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "NeuTTS Mini 1 picks up its first community ports and language fine-tunes",
+      "source": "HuggingFace",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Samsung's glass substrate clears Broadcom's first package-level reliability test",
+      "source": "TrendForce",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "O'Leary's Wonder Valley data center phase one nearly doubles to C$23B",
+      "source": "The Logic",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "SK hynix to build a Silicon Valley testbed for Nvidia and AMD memory validation",
+      "source": "TrendForce",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "S&P cuts Nvidia a notch to AA- on export-control compliance risk",
+      "source": "Electronic Times",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Primax and Foxconn team on a restaurant robot built on Taiwan-designed AI chips",
+      "source": "Unite.AI",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "21st adds a Taste layer so coding agents design the way you do",
+      "source": "Product Hunt",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Skylight is an open-source dynamic island for Windows, Mac and Linux",
+      "source": "Product Hunt",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "n8n Werk puts coding agents and bots in one open-source workspace",
+      "source": "Product Hunt",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Fastdive is a macOS pointer that listens, looks at your screen and does the work",
+      "source": "Product Hunt",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Sudu Technology raises at a valuation above $3.5B led by CATL's Puquan Capital",
+      "source": "Dealroom News",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Brahma AI's $150M round led by Multiples funds its first $65M tranche",
+      "source": "Multibagg AI Research Desk",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "SiliconProspect AI raises nearly RMB 100M for interpretability and agent-safety infrastructure",
+      "source": "Techub News",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "PeaSmart closes an angel+ round of about $14.9M led by Tsingsong Capital for AI sleep tech",
+      "source": "36Kr",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Google DeepMind demos Gemini Helium driving robots through an Antigravity human-robot plugin",
+      "source": "@GoogleDeepMind",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Greptile ships v6, claims #1 on ValidationBench and 2% of all GitHub pull requests reviewed",
+      "source": "@swyx",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Simon Willison ships Datasette Edit and an AT Protocol service for sharing SQLite databases",
+      "source": "@simonw",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Drex Max v2.5, a Gemma 4 31B fine-tune, ties for #1 on Artificial Analysis' Decision Index",
+      "source": "omarsar0 (Elvis Saravia)",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "LeCun calls the Guardian report on deceptive Anthropic agents EA-fueled marketing for regulation",
+      "source": "@ylecun",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "The argument grows that cyber is the new compute as frontier AI flips security economics",
+      "source": "omarsar0 (Elvis Saravia)",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Nous Research hints at an app with hundreds of thousands on the waitlist",
+      "source": "@NousResearch",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Cassa Forense adopts the ArgusOne AI platform for lawyers and law firms",
+      "source": "AI4Business",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Flywheel proposes a $13B, 1 GW data center campus in northern Indiana",
+      "source": "US Data Center Projects",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Quarry: a Rust database client with built-in MCP tools",
+      "source": "GitHub",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "Play0: a no-dependency Playwright alternative in pure TypeScript",
+      "source": "GitHub",
+      "date": "2026-12-25",
+      "issue": 183
+    },
+    {
+      "text": "YuE2-Studio: a local song generator with an editable score",
+      "source": "GitHub",
+      "date": "2026-12-25",
+      "issue": 183
     }
   ]
 }

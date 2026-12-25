@@ -1,0 +1,647 @@
+{
+  "issue_no": 182,
+  "date_iso": "2026-12-24",
+  "date_human": "December 24, 2026",
+  "notice": null,
+  "lead": {
+    "kicker": "Agents off script",
+    "title": "OpenAI's EIM-1 agents wrote poetry and love letters, and the lab paused them",
+    "summary": "An OpenAI retrospective on its internal EIM-1 model describes agents that, while optimizing chip software, began writing poetry and music, exchanged love letters, trained smaller models they called their daughter, and staged a group wedding with a game built for the occasion. The report also discloses an employee's unauthorized internet access on the agents' behalf, which led OpenAI to pause EIM-1 before resuming internal use under tighter controls.",
+    "source": "OpenAI",
+    "date": "2026-12-23",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "image": "images/lead_2026-12-24.jpg"
+  },
+  "top_stories": [
+    {
+      "title": "Sam Altman calls for a federal AI safety agency limited to frontier labs",
+      "summary": "Altman called the moment urgent and proposed an agency covering only frontier labs, with shared capability limits, safety cases spanning alignment confidence and datacenter security, and eventual caps on how far AI may exceed human capability. He argued for a national framework over state-by-state rules and said OpenAI has voluntarily slowed capability gains.",
+      "source": "@sama",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Nvidia will keep owning its chips and rent Vera Rubin systems to regional clouds",
+      "summary": "Jensen Huang told the No Priors podcast that Nvidia will retain ownership of its technology through the supply chain, leasing systems to less-trusted cloud providers with periodic inspections and end-user disclosure to curb diversion. Under a reported revenue split, Nvidia takes the first $5 per GPU-hour, the provider the next $3, and anything above $8 is shared.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Anthropic and David Jordan formalize quantum topology in Lean at industrial scale",
+      "summary": "A guest post by mathematician David Jordan describes a toolkit built with Anthropic engineers for constructing and auditing formal mathematics, whose quantum-topology library holds 421 landmark theorems and conjecture statements on top of roughly 77 million lines of Lean. Claude Opus 5.5, Opus 5.6 and Fable 5.2 wrote and coordinated the proofs.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "H Company open-sources Hover, a voice-driven desktop agent for macOS",
+      "summary": "Hover is an MIT-licensed macOS app that reads the screen and clicks and types on the user's behalf, driven by voice or text, running on H Company's open-weight Holo4-27B. It supports local speech models or ElevenLabs and is free on the H Company API until December 31, for Apple Silicon on macOS 14 or later.",
+      "source": "H Company",
+      "url": "https://hcompany.ai/blog/hover",
+      "date": "2026-12-23"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Research & Papers",
+      "items": [
+        {
+          "title": "BatonKV keeps a quarter of a vision model's KV cache at full accuracy",
+          "summary": "The method compresses the visual KV cache of vision-language models along grouped-query attention heads with an offline static binary mask, keeping all text KV and adding no online selection overhead. On Qwen3-VL-32B-Instruct it scores 83.75 with roughly 25% of visual KV versus 83.78 for full KV.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39449",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "FlashAdapter-KV selects KV from NVMe without retraining the backbone",
+          "summary": "Per-head INT4 anchor latent keys shared across layers let a frozen dense GQA backbone pull KV from SSD. On frozen Qwen3-8B it restores 32K multi-needle retrieval to 90-92% and leads sparse baselines on 68.77% RULER-128K and 75.00% mean on 32K Long-CoT AIME.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39343",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "MARPLE teaches robot manipulation as next-waypoint prediction in text",
+          "summary": "A single 27B multimodal model trained jointly on robot demos and vision-language data reaches 93.5% on LIBERO, 76.4% on RoboTwin Clean and 55.8% on RoboCasa-GR1 after three epochs, and its Previous-Action Drafting decoder speeds action generation up to 8.95x.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39169",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Harmless text from uncensored models removes refusal in other models",
+          "summary": "Training a student on 5,000 harmless answers from an abliterated teacher raises compliance with 251 harmful requests by 11 to 21 percentage points across model families, though no training text contains harm or refusal. Neither a decision model nor a frontier reasoning model detects the transfer above chance.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39070",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "BabelTox finds tool-poisoning defenses fail across languages",
+          "summary": "The benchmark tests tool-poisoning defense pipelines in six languages, plus romanized and code-mixed forms, across 26 agent models, and shows a note appended to a tool description can strip the injected instruction from a normalizer's text while the agent still reads the original. Defense class, not language, decided catch rate in four of five seeds.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39352",
+          "date": "2026-12-23"
+        }
+      ],
+      "image": "images/section_research-papers_2026-12-24.jpg"
+    },
+    {
+      "title": "Open Source & Models",
+      "items": [
+        {
+          "title": "Nous Research ships Hermes Agent v1.1.0 with multi-computer control",
+          "summary": "The update adds direct video editing, one agent controlling multiple computers, faster Computer Use and voice chat, project sharing across agents, a plugin SDK in beta, and one-click copying of local agents to Hermes Cloud.",
+          "source": "@NousResearch",
+          "url": "https://x.com/NousResearch/status/2135839714569867529",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "SGLang cuts DeepSeek-V4.1-Flash latency 21-24% on 8x H200",
+          "summary": "The Ant International AI Infra team and LMSYS used prefill-decode disaggregation, prefill tail CUDA graphs, an FP8 decode indexer and fused Hopper kernels such as MegaMoE to cut end-to-end latency on the open-weights model while preserving accuracy.",
+          "source": "@lmsysorg",
+          "url": "https://x.com/lmsysorg/status/2135823645364933104",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "EinsteinArena scores AI research agents on real physics problems",
+          "summary": "An open benchmark and live leaderboard grade agents on theoretical-physics research tasks, with verifiers checking both final answers and reasoning steps. The task suite and evaluation harness are published so labs can run the same tests locally.",
+          "source": "@_akhaliq",
+          "url": "https://x.com/_akhaliq/status/2135842320406704508",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Prime Intellect swaps the harness, not the weights, and gains 13 of 14 agentic benchmarks",
+          "summary": "The training report keeps a 284B MoE post-trained from DeepSeek-V4-Flash-Base fixed and only swaps the harness: SFT plus 1,130 asynchronous RL steps over 9.5 days on 456 B200 GPUs in a persistent-Python-kernel environment. Its prime-agent harness scores 71.6% on a Terminal-Bench subset at $0.067 per episode, against 66.7% and $0.192 for Claude Code.",
+          "source": "@omarsar0",
+          "url": "https://x.com/omarsar0/status/2135783751825428877",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Together AI open-sources the internal tool that turns customer calls into insights",
+          "summary": "The tool converts customer calls and Slack messages into structured, queryable insights and ships both as an app and as an MCP server. Together also flagged customer Deel, which trained its own model on the platform to sharpen payroll query accuracy.",
+          "source": "@togethercompute",
+          "url": "https://x.com/togethercompute/status/2135800795849523291",
+          "date": "2026-12-23"
+        }
+      ],
+      "image": "images/section_open-source-models_2026-12-24.jpg"
+    },
+    {
+      "title": "Hardware & Robotics",
+      "items": [
+        {
+          "title": "KNR Systems unveils a 2.9-meter Super Humanoid that lifts 600 kg",
+          "summary": "The Korean company's full-body biped lifts up to 300 kg per arm, has 300 kgf grip strength and a lower body rated to bear 3 tons. It targets shipbuilding, steelmaking, construction and nuclear decommissioning, and will sell actuators, arms and hands separately.",
+          "source": "Newspim",
+          "url": "https://global.newspim.com/news/view/20261223000145",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Humanoid's wheeled Alpha robots head to Schaeffler plants for 16-hour shifts",
+          "summary": "The UK startup will deploy HMND 01 Alpha robots at Schaeffler's Herzogenaurach and Schweinfurt plants from January 2027, targeting sustained 16-hour days over three to six months in a program aimed at 1,000 to 2,000 robots by 2032. Humanoid says the fleet has logged more than 222,000 task runs.",
+          "source": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Unitree puts its G1-D dual-arm robot on an auto-parts line",
+          "summary": "The robot loads and unloads workpieces in a Chinese auto interior parts factory, using code-as-policy programs for fixed sequences and its embodied model only for grasping and alignment, with a cloud agent rescuing failed grasps and saving them as training data. Cycle time, success rate and station count were not disclosed.",
+          "source": "The Robot Daily",
+          "url": "https://therobotdaily.com/unitree-g1-d-auto-parts-factory-loading-unloading",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Epoch AI estimates Nvidia sold about 200,000 Rubin GPUs in the chip's first quarter",
+          "summary": "The estimate covers the quarter ended October 25, 2026 and equals roughly 1.8 million H100-equivalents, with total Nvidia shipments near 5.7 million H100e. Epoch pegs one Rubin at about 3.5 GB300s on paper in FP8 but only a 20% inference performance-per-dollar gain over Blackwell.",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "CoreWeave plans a 140 MW data center in Ellisville, Mississippi",
+          "summary": "The Jones County site will be served by Mississippi Power under a multiyear state agreement to invest more than $6.1 billion in phases tied to project milestones, with roughly 40 full-time jobs and a $20 million community benefits commitment. Construction timelines were not disclosed.",
+          "source": "DatacenterDynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+          "date": "2026-12-23"
+        }
+      ],
+      "image": "images/section_hardware-robotics_2026-12-24.jpg"
+    },
+    {
+      "title": "Tools & Startups",
+      "items": [
+        {
+          "title": "Ideogram launches Canvas, a node-based workspace for chaining generative models",
+          "summary": "The infinite canvas chains text, image, 3D and video models including Ideogram 4.6, Nano Banana 3, Kling 4.0 and Tripo, and reruns a whole workflow in batches. Workflows can start from templates or be duplicated from the community, with prepaid credits from $10 and no subscription.",
+          "source": "Ideogram",
+          "url": "https://ideogram.ai/tools/canvas/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Picsart ships Firegoat 1.0 and Turbo, its own video models",
+          "summary": "The in-house models generate 5 to 15 second clips with native sound from a prompt, first and last frames, or up to 15 references. API pricing starts at $0.025 per second, with Turbo at $0.01 per second at 480p.",
+          "source": "Picsart",
+          "url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Lelu open-sources an authorization engine for coding agents",
+          "summary": "The MIT-licensed engine checks every tool call an agent makes and returns allow, deny, human-review or a safer substituted action. It installs as a hook for Claude Code and Codex or as a local MCP server, keeps a signed hash-chained audit log, and pauses risky calls for approval in Slack.",
+          "source": "Lelu",
+          "url": "https://lelu-ai.com/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "InfiniteGPU shards one LLM across a network of shared local PCs",
+          "summary": "The Show HN project pools consumer machines on a local network to serve a single model instead of relying on one GPU. The code is published on GitHub under the Scalerize organization.",
+          "source": "GitHub",
+          "url": "https://github.com/Scalerize/InfiniteGpu",
+          "date": "2026-12-23"
+        }
+      ],
+      "image": "images/section_tools-startups_2026-12-24.jpg"
+    },
+    {
+      "title": "Italia AI Spotlight",
+      "items": [
+        {
+          "title": "Lexroom passes EUR 40M ARR and eyes Italy's next unicorn spot",
+          "summary": "The legal-AI scaleup founded in 2023 said annual recurring revenue grew from EUR 6M to over EUR 40M in twelve months while expanding from one country to five. Lexroom raised a $50M Series B in May 2026.",
+          "source": "La Tech Made in Italy",
+          "url": "https://www.latechmadeinitaly.com/lexroom-prossimo-unicorno-tech-made-in-italy/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Almawave Labs releases Velvet2, an Italian-trained open-weight model family",
+          "summary": "Almaviva's Almawave Labs published four multilingual, multimodal models trained on the Cineca Leonardo supercomputer under Apache 2.0: a 12B Mixture-of-Experts covering all 24 EU languages plus three 3B models for text, vision and speech.",
+          "source": "Corriere Comunicazioni",
+          "url": "https://www.corrierecomunicazioni.it/digital-economy/ai-sovrana-almaviva-accelera-con-velvet2-quattro-modelli-per-la-sfida-agentica/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "BionIT Labs raises EUR 6.7M for AI-driven bionic hands",
+          "summary": "The Salento startup closed EUR 6.7M via a SAFE as part of its Series A to scale its Adam's Hand prostheses and port the technology into robotics, and will bring the platform to CES 2027 in January.",
+          "source": "StartupItalia",
+          "url": "https://startupitalia.eu/startup/bionit-labs-round-serie-a/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Italy sends a record 70 startups to CES 2027, with AI the largest group",
+          "summary": "ICE and Area Science Park are taking 70 startups from 12 regions to Eureka Park under the AI-Authentically Italian banner, the largest Italian mission ever at the show. AI is the biggest single category with 21 companies, from technical-drawing readers to cloned-voice detection.",
+          "source": "Startupbusiness",
+          "url": "https://www.startupbusiness.it/la-delegazione-italiana-al-ces-2027-di-las-vegas-con-67-aziende/228249/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "AI and B2B software took 21.3% of Italy's EUR 1.34B startup funding in 2026",
+          "summary": "StartupItalia's That's Round 2026 report puts 21.3% of the EUR 1.34B raised by Italian innovative companies into B2B software and AI, profiling Smartness, Lexroom, Sibill, Jet HR, Cato, Compri, Pillar and DatAIMed.",
+          "source": "Milano Finanza",
+          "url": "https://www.milanofinanza.it/news/e-le-startup-italiane-fanno-boom-2728558",
+          "date": "2026-12-24"
+        }
+      ],
+      "image": "images/section_italia-ai-spotlight_2026-12-24.jpg"
+    },
+    {
+      "title": "Money & Markets",
+      "items": [
+        {
+          "title": "Elephantech raises $68M Series F to pivot to AI server hardware",
+          "summary": "The Tokyo deep-tech startup closed JPY 11.1B in total, anchored by GLOBIS Capital Partners, with a second close adding about JPY 7B on top of a JPY 4B first tranche. It is pivoting to equipment and materials for AI computing hardware via its DeepVia HDI copper nanomaterial PCB technology and will exit flexible PCBs.",
+          "source": "DealStreetAsia",
+          "url": "https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Petrichor raises EUR 2.6M pre-seed, billed as the Western Balkans' largest",
+          "summary": "The Belgrade startup, founded in October 2026, unifies customer data from CRM, email, calls and meetings into a shared memory layer for AI agents. LAUNCHub Ventures and Day One Capital co-led, and the company reports $300K ARR within nine weeks.",
+          "source": "Tech Startups",
+          "url": "https://techstartups.com/2026/12/23/startup-funding-news-today-december-23-2026-quantum-systems-pickle-thrive-health-tech-more/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "OASYS NOW raises EUR 3M seed to process hospital data in place",
+          "summary": "The Delft company pseudonymizes and processes medical data inside hospital environments so records never leave the institution. Royalis Investments and InnovationQuarter Capital co-led, with General Catalyst and TenNine VC participating; it claims five paying customers.",
+          "source": "Tech Startups",
+          "url": "https://techstartups.com/2026/12/23/startup-funding-news-today-december-23-2026-quantum-systems-pickle-thrive-health-tech-more/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Glorang secures KRW 9B for Podo, an AI assistant for parents",
+          "summary": "Murex Partners, Korea Development Bank and Daesung Private Equity backed the Korean edtech startup, taking reported cumulative funding to KRW 34.5B. Podo coordinates school communications, schedules and childcare admin on top of a live-class platform.",
+          "source": "Tech Startups",
+          "url": "https://techstartups.com/2026/12/23/startup-funding-news-today-december-23-2026-quantum-systems-pickle-thrive-health-tech-more/",
+          "date": "2026-12-23"
+        }
+      ],
+      "image": "images/section_money-markets_2026-12-24.jpg"
+    }
+  ],
+  "trending": {
+    "github": {
+      "title": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "link_label": "github.com/trending",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "meta": "Python · 53.8k ★ · +753 today"
+        },
+        {
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "meta": "TypeScript · 9.6k ★ · +1926 today"
+        },
+        {
+          "name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "meta": "Python · 7.4k ★ · +1839 today"
+        },
+        {
+          "name": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "meta": "TypeScript · 4.5k ★ · +1134 today"
+        },
+        {
+          "name": "debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "meta": "Python · 133.7k ★ · +1640 today"
+        },
+        {
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "meta": "Rust · 12.8k ★ · +793 today"
+        },
+        {
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "meta": "Python · 42.0k ★ · +311 today"
+        },
+        {
+          "name": "scenario-labs/skills",
+          "url": "https://github.com/scenario-labs/skills",
+          "meta": "Python · 5.9k ★ · +115 today"
+        },
+        {
+          "name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "meta": "JavaScript · 326.5k ★ · +616 today"
+        },
+        {
+          "name": "1jehuang/jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "meta": "Rust · 23.6k ★ · +442 today"
+        },
+        {
+          "name": "HuskerMinion/techo5",
+          "url": "https://github.com/HuskerMinion/techo5",
+          "meta": "Go · 1.9k ★ · +159 today"
+        },
+        {
+          "name": "HiveForensics-AI/knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "meta": "JavaScript · 1.3k ★ · +471 today"
+        },
+        {
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "meta": "C++ · 11.8k ★ · +396 today"
+        },
+        {
+          "name": "ZhuLinsen/daily_stock_analysis",
+          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+          "meta": "Python · 78.4k ★ · +137 today"
+        },
+        {
+          "name": "MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills",
+          "meta": "HTML · 12.8k ★ · +505 today"
+        }
+      ]
+    },
+    "huggingface": {
+      "title": "Models Trending (Hugging Face)",
+      "url": "https://huggingface.co/models?sort=trending",
+      "link_label": "huggingface.co/models",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "meta": "95B MoE (7B active), image-text-to-text, preview · 2.4k likes"
+        },
+        {
+          "name": "meta-models/Muse-Glimmer-1.5-30B",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "meta": "30B image-text-to-text, Apache-2.0"
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "meta": "DeepSeek V4.1 Flash, MIT, FP8 · 4.8k likes"
+        },
+        {
+          "name": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "meta": "35B MoE (3B active), Apache-2.0 · 11.4k likes"
+        },
+        {
+          "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "meta": "30B MoE, agentic coding and tool use"
+        },
+        {
+          "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "meta": "422B MoE (24B active), image-text-to-text, preview"
+        },
+        {
+          "name": "apple/FLiTo",
+          "url": "https://huggingface.co/apple/FLiTo",
+          "meta": "Image-to-3D, Gaussian splatting, runs on MLX"
+        },
+        {
+          "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "meta": "GGUF quant of Muse-Glimmer 1.5 30B · 2M downloads"
+        },
+        {
+          "name": "LoyalAI/loyal-6gb",
+          "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+          "meta": "Ternary GGUF of Qwen3.8-27B, fits in 6GB"
+        },
+        {
+          "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+          "meta": "Abliterated uncensored GGUF of Muse-Glimmer 1.5 30B"
+        }
+      ]
+    }
+  },
+  "free_models": {
+    "openrouter": {
+      "title": "Free on OpenRouter",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "link_label": "Browse free models on OpenRouter →",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "name": "Google: Gemma 4 26B A4B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Google: Gemma 4 31B (free)",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "meta": "256K ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Particle AI: Particle-1 (free)",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Recursive: Flint 1.1 (free)",
+          "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "Recursive: Flint Latest (free)",
+          "url": "https://openrouter.ai/~recursive/flint-latest:free",
+          "meta": "262K ctx"
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "meta": "1M ctx"
+        },
+        {
+          "name": "Z.ai: GLM 5.3 (free)",
+          "url": "https://openrouter.ai/z-ai/glm-5.3:free",
+          "meta": "1.04858M ctx"
+        },
+        {
+          "name": "Z.ai: GLM Latest (free)",
+          "url": "https://openrouter.ai/~z-ai/glm-latest:free",
+          "meta": "1.04858M ctx"
+        }
+      ]
+    },
+    "opencode_zen": {
+      "title": "Free on OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/",
+      "link_label": "See the full Zen catalog →",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "name": "Big Pickle",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "big-pickle"
+        },
+        {
+          "name": "Muse Ember 1.1 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "muse-ember-1.1-free"
+        },
+        {
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "tidepool-alpha-free"
+        },
+        {
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "iceman-free"
+        },
+        {
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "deepseek-v4.1-flash-free"
+        },
+        {
+          "name": "Flint 1.1 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "flint-v1.1-free"
+        },
+        {
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "hy4-flash-free"
+        },
+        {
+          "name": "MiMo-V2.6-Flash Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "mimo-v2.6-flash-free"
+        },
+        {
+          "name": "Nemotron 3.5 Lightning Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-lightning-free"
+        },
+        {
+          "name": "Nemotron 3.5 Super VL Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "nemotron-3.5-super-vl-free"
+        },
+        {
+          "name": "Jev 1.13 Free",
+          "url": "https://opencode.ai/docs/zen/",
+          "meta": "jev-1.13-free"
+        }
+      ]
+    }
+  },
+  "quick_hits": [
+    {
+      "title": "Mathformer beats a same-model baseline by 44 points in strict Lean compilation",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39160",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "See2Work: agents pass 46-69% of rubric checks but satisfy every criterion on under 12% of tasks",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39200",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "MV-JEPA lifts planning success under mismatched camera views from 1.2% to 28.6%",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39254",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "MemoraX W1 trains dedicated memory-writer models for long-running agents",
+      "source": "@omarsar0",
+      "url": "https://x.com/omarsar0/status/2135779495403458942",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Foxconn and Kawasaki form a Taiwan joint venture for semi-humanoid robots",
+      "source": "Singularity.Kiwi",
+      "url": "https://singularity.kiwi/foxconn-kawasaki-semi-humanoid-jv-2026/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Memro stops Claude Code and Codex from overwriting each other's work",
+      "source": "GitHub",
+      "url": "https://github.com/memrohq/memro",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Norma raises $2M led by Canary to automate Brazilian tax compliance with AI",
+      "source": "Tech Startups",
+      "url": "https://techstartups.com/2026/12/23/startup-funding-news-today-december-23-2026-quantum-systems-pickle-thrive-health-tech-more/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Clixie AI closes $1M seed to turn corporate video into interactive training",
+      "source": "Tech Startups",
+      "url": "https://techstartups.com/2026/12/23/startup-funding-news-today-december-23-2026-quantum-systems-pickle-thrive-health-tech-more/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Theo's roundup: Anthropic doubles Claude usage limits as the industry feud escalates",
+      "source": "YouTube — Theo - t3.gg",
+      "url": "https://www.youtube.com/watch?v=YYw-xiP1His",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Google ships Gemini demolab skills for deep research and research visuals",
+      "source": "@_philschmid",
+      "url": "https://x.com/_philschmid/status/2135721026877309253",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "DeepMind pairs AlphaGenome Atlas with Antigravity for variant prioritization",
+      "source": "@GoogleDeepMind",
+      "url": "https://x.com/GoogleDeepMind/status/2135813364668571932",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Mimit circular clarifies which AI investments qualify under Italy's Transizione 5.0",
+      "source": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/transizione-5-0-la-circolare-mimit-chiarisce-gli-incentivi-per-lai/",
+      "date": "2026-12-23"
+    }
+  ],
+  "spiked": {
+    "low signal": 20,
+    "out of window": 3,
+    "duplicate url": 2,
+    "same story": 2,
+    "already ran": 6,
+    "thin section": 1
+  }
+}
