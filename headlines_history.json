@@ -4,240 +4,6 @@
   },
   "headlines": [
     {
-      "text": "Italian startup funding hits \u20ac1.48B in nine months as deal count falls to 210",
-      "source": "La Tech Made in Italy",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Italy's venture studios have co-founded startups that raised \u20ac82M",
-      "source": "StartupItalia",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Underdogs absorbs Turin's Nextatlas trend-forecasting platform",
-      "source": "StartupItalia",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Trajectory raises $45M Series A to put model training in domain experts' hands",
-      "source": "TechCrunch",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Tutor Intelligence raises $75M Series B for robot foundation models",
-      "source": "Yahoo Finance",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "42AI comes out of stealth with $62.5M for behavioural world models",
-      "source": "TechCrunch",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "RoboScience raises several hundred million yuan in Series A2",
-      "source": "Tech Startups",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Omen AI adds liquid know-how in $16M Aquatic Labs acquisition",
-      "source": "TechCrunch",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "OpenAI introduces LifeVal, a benchmark built from real ChatGPT user requests",
-      "source": "OpenAI",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "LMSYS HiCache lifts KV cache hit rates from ~30% to 95% on agentic serving",
-      "source": "LMSYS Org",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Google commits $6M+ in AI research grants to NUS and NTU with a Singapore hub",
-      "source": "Google",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "OpenBMB's MiniCPM-OCR leads an open wave of document-parsing models",
-      "source": "Hugging Face",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Hume AI ships an audio-native decision model for emotion-aware voice agents",
-      "source": "elvis",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Sieve-31B-v3 ships under Apache 2.0 for air-gapped decision-making",
-      "source": "Sthanika AI",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "HyperQwen serves Qwen3.8-27B at 127 tok/s on a single 24GB card",
-      "source": "@Oluwaphilemon1",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "GPU makers push RTX 3060 and RTX 3050 as RTX 50-series stock dries up",
-      "source": "TechPowerUp",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Silencio 2: an 18M-parameter TTS with emotion tags that runs on a laptop",
-      "source": "Hugging Face",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "MCPgraphy learns which MCP tools actually work for your agent",
-      "source": "GitHub",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Anthropic opens applications for a paid residency with no ML background required",
-      "source": "Anthropic",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Simon Willison: a \"Super Intelligence\" executive order broke the Census AI adoption series",
-      "source": "Simon Willison",
-      "date": "2026-11-03",
-      "issue": 131
-    },
-    {
-      "text": "Apple opens Siri AI to every developer through App Intents",
-      "source": "Apple Developer Newsroom",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Fal doubles its valuation to $16B on a $1.3B Series F",
-      "source": "TechCrunch",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Anthropic open-sources FlashProve to prove which model answered you",
-      "source": "GitHub",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "OpenAI pushes its models into mechanical and electrical engineering",
-      "source": "OpenAI",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Google DeepMind gives Antigravity a cheminformatics skill set",
-      "source": "Google DeepMind",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Training models against their own beliefs induces broad misalignment",
-      "source": "arXiv",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Weaponized safety warnings steer agents past their own guardrails",
-      "source": "arXiv",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "LoopVQ pushes KV cache quantization below one bit for looped transformers",
-      "source": "arXiv",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Near-zero token embeddings silently stall training in 52.6% of gated checkpoints",
-      "source": "HuggingFace",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "PrimeSim trains one robot world model across 22 embodiments",
-      "source": "HuggingFace",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Kimi K3.1 Pro weights are due today, and they need a data center",
-      "source": "@togethercompute",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Nanbeige open-sources Depth Hybrid Attention with a 33B teacher model",
-      "source": "@teortaxesTex",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Revolut standardizes on open models for coding across 2,000 engineers",
-      "source": "@togethercompute",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Envision runs the first commercial 800V DC power system at a 3GW AI campus",
-      "source": "Interesting Engineering",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "AMD posts record data center revenue on MI450 and guides Q4 to $17B",
-      "source": "AMD Investor Relations",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "DRAM contract prices roughly double as supply shifts to AI customers",
-      "source": "Nikkei Asia",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "AGIBOT previews GO-3, a world-reasoning-action model for manipulation",
-      "source": "AGIBOT",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Intel ships 14A PDK 0.9 with silicon-backed yield data",
-      "source": "Tom's Hardware",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
-      "text": "Canva launches Brush, a vision-language model for design editing",
-      "source": "Canva Newsroom",
-      "date": "2026-11-04",
-      "issue": 132
-    },
-    {
       "text": "CrowdStrike ships an AI kill switch for rogue agents",
       "source": "CrowdStrike",
       "date": "2026-11-04",
@@ -12002,6 +11768,240 @@
       "source": "GitHub",
       "date": "2026-12-25",
       "issue": 183
+    },
+    {
+      "text": "Japan backs Sakana AI with up to \u00a522B for physical AI and world models",
+      "source": "The Japan News (Yomiuri)",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "LeCun: Sora was cancelled, its group disbanded, and a robotics revival was also shut down",
+      "source": "@ylecun",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Cerebras sued over wafer-scale chip lifespan as CS-3 idles at 80% of rated power",
+      "source": "Tom's Hardware",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Neutrino-2 squeezes a 26.4B reasoning model into 4.8 GB for local use",
+      "source": "Fermion Research",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "RSIBench: can AI agents improve their own harnesses?",
+      "source": "HuggingFace",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "QuickGameBench tests AI systems that see, think and act in real time",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "CDLM-Solver gets 1,000 tokens out of continuous diffusion LMs in 16 steps",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "NumericBridge tracks down numerical drift when models move from GPU to NPU",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Audit starvation: fixed human-audit budgets miss whole classes of agent violations",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Ant Group's inclusionAI drops Ling-3.3-flash: 560B MoE, native multimodal, MIT licence",
+      "source": "Hugging Face",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Japan's NII releases llm-jp-4.2-8b-thinking under Apache 2.0",
+      "source": "Hugging Face",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "BAAI's BrainToken maps human, monkey and mouse neural recordings into one token vocabulary",
+      "source": "Hugging Face",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "ACE-Step 1.5 XL MIDI-Singing V2 sings any MIDI melody with zero-shot voice cloning in 51 languages",
+      "source": "HuggingFace",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "VOX: a 4B text LLM speaks raw 24 kHz waveforms with no codec or vocoder",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "ZONOS3-Mini ported to the Snapdragon 8 Elite Gen 5 NPU: first audio in 0.36 s",
+      "source": "HuggingFace",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Qwen3-ASR-Enhanced-0.6B cuts hallucination on non-speech audio from 43% to 1.45%",
+      "source": "HuggingFace",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "An 8,979-parameter neural voice that fits entirely inside one QR code",
+      "source": "ampixa.com",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "SpeechReader: frozen text LLMs read, edit and clone voices through a plain-text spectrogram",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Comilla is a free Mac app that types by reading your lips, microphone off",
+      "source": "Comilla",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Hey Mint: open-source Jarvis-style voice assistant for the Mac notch",
+      "source": "GitHub",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Rogue edits open-weight language models without a refusal vector",
+      "source": "Hacker News",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Diffkind reviews pull requests against each API provider's current docs",
+      "source": "Diffkind",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "AI4I in Turin plans 2027 growth: more companies, a robotics hub and a supercomputer upgrade",
+      "source": "la Repubblica Torino",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Reply's Sprint Reply built the MCP integration that lets easyJet book flights inside Meta's Muse agent",
+      "source": "Borsa Italiana (Radiocor)",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "TCS and TPG add \u20b9850 crore to their HyperVault AI data centre joint venture",
+      "source": "Elets CIO",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "China's Xilian raises about $15M for invasive brain-computer interfaces",
+      "source": "Dealroom News",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "H2Corporation raises \u00a52.3B Series A co-led by Brick & Mortar Ventures and NEA for construction AI",
+      "source": "Dealroom News",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Moke Robotics closes an angel-plus round reported at hundreds of millions of yuan",
+      "source": "AI Market Watch",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "China will require licences for humanoid robot core technologies from December 29",
+      "source": "Chosun Ilbo",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "No dated launch in sight for Nvidia Rubin CPX or Qualcomm AI200 as 2026 windows expire",
+      "source": "FlopSource",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Nesterov policy optimization targets the capability trade-off in verifiable-reward RL",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "CoLES: an evaluation suite for forgetting and plasticity in LLM post-training",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "LLaVA-OneVision-2.5 unifies offline and streaming video under codec-native encoding",
+      "source": "HuggingFace",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Choosing the cloud instance and serving stack swings LLM cost up to 4x, engine tuning only a few percent",
+      "source": "arXiv",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Multivac-RSI pairs a unified improvement loop with a gate to heterogeneous devices",
+      "source": "HuggingFace",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "LMSYS presents agentic KV-cache work and SGLang-Omni at ModelBest x OpenBMB TechDay",
+      "source": "@lmsysorg",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "AI Engineer Europe 2027 announces curated tracks on System One models, MCP and evals",
+      "source": "@swyx",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Microsprite: pixel art editor with Godot/Phaser export and an MCP server",
+      "source": "Hacker News",
+      "date": "2026-12-26",
+      "issue": 184
+    },
+    {
+      "text": "Angels4Women founder: training AI is a humanistic task, and speed alone is a business risk",
+      "source": "StartupItalia",
+      "date": "2026-12-26",
+      "issue": 184
     }
   ]
 }
