@@ -1,48 +1,62 @@
-# Lux in Tenebris — AI dispatches · December 27, 2026
+# Lux in Tenebris — AI dispatches · December 28, 2026
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
-> Issue No. 185 · https://luxintenebris.news/
+> Issue No. 186 · https://luxintenebris.news/
 
-## Lead HBM4E Mass Production: SK hynix begins mass production of 8-High 32GB HBM4E
+## Lead Cryptanalysis Safeguards: Google DeepMind adds dedicated cryptanalysis safeguards to Gemini
 
-SK hynix announced on December 27 that it has completed development of HBM4E and started early mass production of the 8-High 32GB variant. The product exceeds 16 Gbps per pin and improves power efficiency by more than 20% over previous-generation HBM4.
+Google DeepMind updated its Generative AI Prohibited Use Policy to explicitly prohibit using Gemini to reduce the security of widely used cryptography. Safeguards rolling out on Gemini Carbon and Neon block cryptanalytic attacks while keeping defensive security work and research allowed.
 
-Source: [SK hynix](https://news.skhynix.com/en/mass-production-hbm4e/)
+Source: [Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 
 ## Top stories
 
-### China accounted for over 90% of global humanoid robot shipments in 2026
+### Kawasaki Heavy CEO calls the humanoid factory race "almost meaningless"
 
-A CCID report says Chinese companies shipped more than 90% of the world's humanoid robots in 2026, with output projected above 100,000 units.
+In a Financial Times interview published December 27, Yasuhiko Hashimoto said he has not yet seen a humanoid doing real work in mass production and argued purpose-built machines win on repetitive manufacturing lines. He still sees a role for general-purpose humanoids in multi-task maintenance work.
 
-Source: [SinoPrism](https://sinoprism.com/tech/china-humanoid-robots-90-percent-shipments/)
+Source: [TMCnet](https://insight.tmcnet.com/insight/humanoid-robots-face-a-factory-reality-check-kawasaki-ceo-says-b8c1f7)
 
-### JPMorgan tracker: Nvidia takes 28% of 43.86GW of announced AI compute deals
+### Mizuho forecasts custom ASIC shipments overtaking GPUs in 2027
 
-JPMorgan's December 2026 AI Tracker tallied about 43.86GW of announced frontier-lab compute agreements, with Nvidia GPUs at 12.11GW (28%), Broadcom custom chips at 10GW (23%) and AMD GPUs at 8GW (18%).
+A Mizuho Securities note projects custom ASIC share of AI accelerator shipments rising from about 41% in 2026 to 54% in 2027, naming Broadcom as the main beneficiary and flagging OpenAI's Jalapeño as an inference-optimised driver.
 
-Source: [RootData](https://www.rootdata.com/news/879657)
+Source: [Open Market Notes](https://openmarketnotes.com/briefing/mizuho-forecast-custom-chips-could-account-more-than-half-global-ai-chip-shipments-2027-reaching/)
 
-### Google Flow Agent redesigned for multi-shot video production
+### Simon Willison tests Muse Glimmer 1.5 fully offline
 
-Google redesigned the Flow agent for longer multi-step production in a single chat, including shot lists, voiceovers, music sync and targeted edits for videos up to 60 seconds, in early access for eligible Google AI Ultra subscribers on desktop web.
+Willison downloaded the open-weight Muse Glimmer 1.5, cut the machine off the internet and used it to generate 3D models, as an argument for how far self-contained local models have come.
 
-Source: [NextHeadline](https://nextheadline.io/news/article/a-more-helpful-creative-agent-in-google-flow/)
+Source: [simonw](https://x.com/simonw/status/2137121683232461003)
 
 ## Research & Papers
 
-- **[What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](https://huggingface.co/papers/2612.40749)** — The paper identifies an Epistemic Contrast Law: the pre-training difference in teacher-student reflection level strongly predicts OPSD performance after training, rather than solution content. It proposes Epistemic Contrastive Self-Distillation (EpiC), which forms a static target without reference solutions or verifiers. *(HuggingFace)*
-- **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://huggingface.co/papers/2612.41368)** — RSI-Galaxy unifies harness evolution, scaling to a 10,000+ task RSI-Task Galaxy, and train-time harness distillation into a general agent. On DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench by 6.33 pp, MCPMark Verified by 5.51 pp, and SkillsBench by 4.79 pp. *(HuggingFace)*
-- **[Improving Attacks on Agents with Adversarial Decision Support](https://arxiv.org/abs/2612.40277)** — The Adversarial Decision Support Harness (ADSH) constrains prompt-injection attacks to decisions over fixed tool sets, giving LLM agents a reusable, learnable attack abstraction. ADSH-supported agents raise GPT-4o attack success rates against large models from under 30% to over 95% in AgentDojo and MCPTox environments. *(arXiv)*
-- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291)** — 3DGameAgentBench follows 65 browser-based 3D games through 529 user requests, testing only behaviors still in force for each saved build. Among 25 agent configurations, the top two swapped places when earlier in-force requirements were tested. *(HuggingFace)*
+- **[Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](https://arxiv.org/abs/2612.41435)** — Ramulus keeps each line of research in a program-maintained tree of claims so work persists across agent sessions and campaigns. It determined the worst-case stretch factor of planar Delaunay triangulations, a problem open for nearly four decades. *(arXiv)*
+- **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)** — A generalist robot-use agent trained from Qwen3.8-27B with online RL alone across 13,890 scenarios spanning seven simulators, five physics engines and ten robot embodiments, plus harnesses for cross-embodiment exploration and async rollout balancing. *(arXiv)*
+- **[HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283)** — HyLin pairs global context compression with exact token-level retrieval and exploits heterogeneity across modalities, heads and depth, arguing visual rows are compressible while text rows need exact retrieval. *(arXiv)*
+- **[Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397)** — A threat model in which two modified components from different carriers — skills, memory, MCP tools — each pass individual review yet violate a security boundary when combined. CrossCraft, a red-teaming framework, splits a violation into complementary parts across carriers. *(arXiv)*
+- **[WAM beats VLA on most tasks in a controlled comparison](https://arxiv.org/abs/2612.41454)** — Identically designed 638M-parameter flow-matching action experts trained on the same robot demonstrations, one on a Qwen3-VL-8B VLA backbone and one on a Wan2.2-TI2V-5B world action model. The world action model wins 62 of 114 tasks across LIBERO and Robo. *(arXiv)*
+
+## Hardware & Robotics
+
+- **[UBTECH builds its 5,000th industrial humanoid robot](https://theroboticsmedia.com/article/ubtech-5000th-industrial-humanoid-walker-s3-liuzhou)** — UBTECH rolled out its 5,000th industrial humanoid, a Walker S3, at its Liuzhou plant on December 26, roughly four times the cumulative total it reported a year earlier. The line is designed for more than 10,000 units a year, about one robot every 10 minutes. *(The Robotics Media)*
+- **[AGIBOT and Chimelong launch a daily 101-robot parade](https://www.dronenews.org/story/101-agibot-robots-now-parade-and-dance-every-day-at-a-theme-park-in-southern-china)** — AGIBOT and Chimelong Group began a daily parade on December 25 at the Chimelong Spaceship park in Zhuhai: 48 humanoids and quadruped robots on a 216-metre route, with 53 more joining the finale. The resort now uses AGIBOT robots at over 100 locations. *(DroneNews.org)*
+- **[New Unigroup powers on a 3D near-memory GPGPU in Tianjin](https://pandaily.com/new-unigroup-3d-near-memory-gpgpu-chip-powered-on-tianjin)** — A New Unigroup chip subsidiary powered on its 3D near-memory GPGPU in Tianjin on December 23 and passed its test items, stacking DRAM directly over logic dies without HBM3 or HBM4. The design claims up to 120 GB per chip, with system-level validation still ahead. *(Pandaily)*
+- **[Suzhou starts China's first 8-inch silicon photonics mass-production line](https://pandaily.com/suzhou-taihu-photonics-valley-8-inch-silicon-photonics-mass-production-line)** — An 8-inch, 90nm silicon photonics line in Suzhou's Taihu Photonics Valley went into operation on December 26 with its first production wafer unveiled, targeting 60,000 wafers a year and starting with 1.6T optical interconnects for AI data-centre links. *(Pandaily)*
 
 ## Tools & Startups
 
-- **[Second Brain for AI 4.2 launches on Product Hunt](https://www.producthunt.com/products/second-brain-cloudflare)** — Second Brain for AI 4.2 gives Claude, ChatGPT, Cursor and other MCP clients one shared, MIT-licensed memory running in the user's own Cloudflare account, with an in-chat Memory Explorer, undo with a 14-day trash and time-aware facts. *(Product Hunt)*
-- **[Alibaba releases HappyShrimp 2.0 AI music model](https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/)** — HappyShrimp 2.0 generates songs up to ten minutes long from up to three reference recordings, aiming to capture vocal technique, pronunciation and regional accents. It is free to try outside China with up to two reference recordings. *(The Decoder)*
-- **[Vercel opens AI Gateway Auto Routing public beta](https://aiweekly.co/alerts/vercel-opens-ai-gateway-auto-routing-public-beta-with-four-tiers)** — Vercel moved AI Gateway Auto Routing into public beta, classifying requests into Light, Standard, Advanced or Frontier tiers and routing to the top-ranked model in each tier by capability and estimated cost, with no routing surcharge. *(AI Weekly)*
+- **[OxMCP mounts MCP servers as a folder of shell commands](https://github.com/anatolykoptev/oxmcp)** — OxMCP exposes each MCP server as a read-only filesystem mount where tools are executables and resources are files, so agents read only what they need. The author reports about 60x fewer tokens than loading full tool schemas (22.5k versus 0.33k for two servers and 49 tools). *(GitHub)*
+- **[AgentRules & MCP Guard: a security linter for agent rule files and MCP configs](https://github.com/yannabadie/agentrules-mcp-guard)** — A local-only editor extension and CLI that scans AGENTS.md, CLAUDE.md, .cursorrules and mcp.json for hidden Unicode tag prompt smuggling, Trojan Source bidi characters, hardcoded keys and unpinned npx servers across 18 rules. *(GitHub)*
+- **[Dither: a programming language for creative coding](https://dither-lang.netlify.app/)** — Dither is a new C-like language aimed at creative coding, with Processing-style immediate-mode drawing, direct sound-card output, GPU-accelerated 3D graphics, a browser editor and a Scratch-like block editor. It drew 195 points on Hacker News. *(Dither)*
 
 ## Italia AI Spotlight
 
-- **[PiazzaTi Founder Says AI Recruiting Should Reveal Skills, Not Origins or Personal Life](https://www.vanityfair.it/article/ines-el-gataa-piazzati-vorrei-che-aziende-vedessero-quello-che-una-persona-sa-fare-non-da-dove-viene-in-cosa-crede-quanti-figli-ha-ai-puo-favorire-stereotipi)** — PiazzaTi, an Italian AI recruiting platform founded by Ines El Gataa and Fru Hazlitt, launched in autumn 2026 and already has about 400 candidates. It analyzes CVs for skills and compatibility before showing employers personal details. *(Vanity Fair Italia)*
-- **[21-Year-Old Italian Developer Launches JobReaper App Using AI to Flag Deceptive Job Ads](https://www.prealpina.it/news/saronno-tradate/597983/annunci-di-lavoro-ingannevoli-scoperti-con-la-app.html)** — Simone Basilico from Origgio launched the free JobReaper app, which uses AI to analyze job listings, text and images to highlight misleading ads that hide door-to-door sales roles, with a browser extension for job portals. *(Prealpina)*
+- **[Philosophers, historians and linguists: Milan's gig workers who train AI](https://milano.repubblica.it/cronaca/2026/12/28/news/addestratori_intelligenza_artificiale_chi_sono_precari_professionisti-425829397/)** — Italian professionals — professors and researchers among them — are paid up to 100 euros an hour to annotate and teach AI agents to handle human conversations, with interviews conducted by a chatbot. la Repubblica describes the work as largely precarious and concentrated in Milan. *(la Repubblica (Milano))*
+- **[Italian care company's AI avatar companion for the elderly now understands dialects](https://www.lastampa.it/torino/rubriche/un-mondo-di-salute/2026/12/28/news/avatar_anziani_comprende_dialetti_solitudine-15837203/)** — Agrate Brianza-based International Care Company promotes 'Un Amico per Te', a conversational avatar with voice and video for elderly users, built in-house on OpenAI models and HeyGen and able to follow colloquial speech and regional dialect variants. *(La Stampa)*
+
+## Money & Markets
+
+- **[NanoTrix raises funding for 3D-stacked AI inference chips](https://chinaaiwire.com/news/nanotrix-3d-dram-ai-inference-chips)** — The Chinese chip startup raised hundreds of millions of yuan across two early rounds to mass-produce its Fuguang inference chips, which stack custom DRAM onto logic. Investors include Vision Plus Capital and SenseTime's Guoxiang Capital; it is now raising at a 10bn yuan valuation. *(China AI Wire)*
+- **[Qijia Technology raises Pre-A for AI virtual organ models](https://dev.to/976905690/qijia-technology-raises-tens-of-millions-of-yuan-for-ai-virtual-organs-2ahp)** — The Shanghai/Suzhou startup closed a Pre-A round worth tens of millions of yuan to build multimodal, cross-scale AI virtual organ models on human organoid data, co-led by Huafang Capital and Shanghai Science and Technology Investment. *(DEV Community)*
+- **[LG Technology Ventures joins SiMa.ai's $150M Series C](https://shattered.io/lg-sima-ai-150m-series-c-amount-undisclosed-dec-28/)** — LG Technology Ventures participated in the $150 million Series C of edge-AI chip startup SiMa.ai, reported December 28. LG confirmed participation but disclosed neither the amount nor the date. *(Shattered)*
