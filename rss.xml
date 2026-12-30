@@ -6,11 +6,18 @@
     <description>A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.</description>
     <language>en</language>
     <atom:link href="https://luxintenebris.news/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
-      <title>Lux in Tenebris — AI dispatches · December 29, 2026 — No. 187</title>
+      <title>Lux in Tenebris — AI dispatches · December 30, 2026 — No. 188</title>
       <link>https://luxintenebris.news/</link>
       <guid isPermaLink="true">https://luxintenebris.news/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Reuters reports Nvidia customers are openly weighing alternatives: Google expects its TPU production volumes at TSMC to roughly match Nvidia&amp;#x27;s next year, and Meta has agreed to lease most of the 2027 TPU capacity held by Crux AI, the Google-Blackstone joint venture. The shift lands amid Jensen Huang&amp;#x27;s political troubles in Washington and tightening financing conditions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"&gt;XPeng CEO says humanoid robots could become more profitable than its cars&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"&gt;Ant Group-founded AI firm Robbyant raises $840 million Series A&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=KsI-CdePQ8w"&gt;Musk, Altman and Amodei set for unprecedented joint House AI hearing&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://seed.bytedance.com/en/blog/world-model-seedworld-launch"&gt;ByteDance Seed formally launches SeedWorld, a programmable world model&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Lux in Tenebris — AI dispatches · December 29, 2026 — No. 187</title>
+      <link>https://luxintenebris.news/archive/2026-12-29/</link>
+      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-12-29/</guid>
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;An AWS study tested verifier feedback styles on a Qwen writing agent fixing factual errors in emissions reports. Flagging an error with generic repair advice fixed 0 of 35 errors, supplying the correct value fixed 33, and adding a short diagnosis fixed all 35 — with reusable calculation programs generalizing to 94 of 96 correct values on new country pairs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://x.com/swyx/status/2137692204474978510"&gt;swyx flags a developer-sentiment &amp;#x27;vibe shift&amp;#x27; on Anthropic&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://luxintenebris.news/archive/2026-11-11/</guid>
       <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
       <description>&lt;p&gt;A multi-LLM agentic framework produced a machine-checked Lean proof of key security properties of the actual compiled code behind the Signal protocol, generating more than six million lines of Lean in about four weeks. Reintroducing two previously fixed bugs into an isolated copy produced proofs that the buggy versions were insecure. DeepMind says the same work would have taken expert teams years.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/"&gt;Anthropic sets IPO range of $70 to $78 a share, implying a $1.404 trillion valuation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://siliconangle.com/2026/11/10/mercor-raises-750m-at-20b-valuation-to-take-ai-agent-evaluation-to-enterprises/"&gt;Mercor raises $750M at a $20 billion valuation for AI agent evaluation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/introducing-businesses-chatgpt"&gt;OpenAI opens Businesses in ChatGPT with deployable business agents&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://x.com/GoogleDeepMind/status/2120169787896525104"&gt;Gemini Robotics 2.5 learns hundreds of everyday and industrial skills&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Lux in Tenebris — AI dispatches · November 10, 2026 — No. 138</title>
-      <link>https://luxintenebris.news/archive/2026-11-10/</link>
-      <guid isPermaLink="true">https://luxintenebris.news/archive/2026-11-10/</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
-      <description>&lt;p&gt;Anthropic shipped Fable 5.2 and Mythos 5.2 as two tiers of the same frontier model: Fable is broadly available under standard safeguards, while Mythos goes out with reduced safeguards for vetted cybersecurity and life-sciences organizations. Both are priced at $8/$40 per million input and output tokens, with an optional fast mode at $16/$80, and Anthropic says output is up to 30% faster than the 5.1 versions. The company claims Fable 5.2 at high effort roughly matches Opus 5.5 at max effort at about half the cost per task.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Top stories&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://openai.com/index/control-room"&gt;OpenAI&amp;#x27;s Control Room can halt model output within 35 seconds&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/"&gt;Google adds TPU 8tx and TPU 8i Max, its fourth TPU system this year&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.anthropic.com/research/claude-electronics-design"&gt;Claude Fable 5.2 designed three working electronic devices end to end&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
