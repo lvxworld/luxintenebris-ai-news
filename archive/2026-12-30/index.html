@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LVX IN TENEBRIS — AI dispatches · December 30, 2026</title>
+  <meta name="description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.">
+  <!-- Link previews (Telegram, X, Slack, iMessage).
+       Telegram caches previews per URL, so the daily notification links carry
+       ?ed=<issue>; these tags make the card explicit instead of relying on the
+       <title> fallback. og:image points at today's lead illustration, so a day
+       with no images simply yields a card with no picture. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LVX IN TENEBRIS">
+  <meta property="og:title" content="LVX IN TENEBRIS — AI dispatches · December 30, 2026 — No. 188">
+  <meta property="og:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 188, 81 stories.">
+  <meta property="og:url" content="https://luxintenebris.news/">
+  <meta property="og:image" content="https://luxintenebris.news/images/lead_2026-12-30.jpg">
+  <meta property="og:image:alt" content="Editorial ink-and-watercolor illustration for the December 30, 2026 edition">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LVX IN TENEBRIS — AI dispatches · December 30, 2026 — No. 188">
+  <meta name="twitter:description" content="A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours — Issue No. 188, 81 stories.">
+  <meta name="twitter:image" content="https://luxintenebris.news/images/lead_2026-12-30.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Lux in Tenebris — AI dispatches" href="/rss.xml">
+  <link rel="canonical" href="https://luxintenebris.news/">
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* ── Podcast Pill (inline player) ──────────── */
+.podcast-pill {
+  margin: 12px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+}
+.podcast-pill .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--type);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  transition: border-color .25s ease, color .25s ease;
+}
+.podcast-pill .pill-btn:hover {
+  border-color: var(--lux);
+  color: var(--lux);
+}
+.podcast-pill .pill-btn:focus-visible {
+  outline: 1px solid var(--lux);
+  outline-offset: 2px;
+}
+/* Playing state */
+.podcast-pill.is-playing .pill-btn {
+  border-color: var(--ember);
+  color: var(--ember);
+}
+.podcast-pill .pill-wave {
+  flex-shrink: 0;
+  animation: pill-pulse 2s ease-in-out infinite;
+}
+.podcast-pill.is-playing .pill-wave {
+  animation: none;
+}
+.podcast-pill.is-playing .pill-wave .wave-bar {
+  animation: pill-bar 0.6s ease-in-out infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes pill-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .65; }
+}
+@keyframes pill-bar {
+  0% { transform: scaleY(0.3); }
+  100% { transform: scaleY(1); }
+}
+.podcast-pill .pill-wave .b1 { animation-delay: 0s; }
+.podcast-pill .pill-wave .b2 { animation-delay: .1s; }
+.podcast-pill .pill-wave .b3 { animation-delay: .2s; }
+.podcast-pill .pill-wave .b4 { animation-delay: .3s; }
+.podcast-pill .pill-wave .b5 { animation-delay: .4s; }
+.podcast-pill .pill-divider { color: var(--muted); margin: 0 1px; }
+.podcast-pill .pill-show { color: var(--ember); font-weight: 600; }
+.podcast-pill .pill-duration { color: var(--muted); font-weight: 400; }
+.podcast-pill .pill-model { color: var(--lux-soft); font-weight: 400; font-size: 9px; letter-spacing: .04em; text-transform: none; }
+/* Progress bar */
+.podcast-pill .pill-progress {
+  width: 100%;
+  height: 2px;
+  background: var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+.podcast-pill.is-playing .pill-progress,
+.podcast-pill.is-paused .pill-progress {
+  opacity: 1;
+}
+.podcast-pill .pill-progress-bar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--ember);
+  border-radius: 1px;
+  transition: width .3s linear;
+}
+/* Hide audio element */
+.podcast-pill .pill-audio {
+  position: absolute;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+/* ── End Podcast Pill ──────────────────────── */
+</style>
+<style>.wt{display:flex;align-items:center;height:38px;background:var(--ink);border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule);margin:14px 0 0;overflow:hidden}.wtt{display:flex;align-items:center;white-space:nowrap;padding-left:20px;animation:ws 90s linear infinite}.wtt:hover{animation-play-state:paused}@keyframes ws{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.ti{display:inline-flex;align-items:center;gap:7px;padding:0 22px;cursor:pointer;border-right:1px solid var(--rule);height:38px}.ti:hover{background:rgba(240,162,60,.05)}.tih{font-family:var(--serif);font-size:13px;color:var(--type)}.tis{font-family:var(--sans);font-size:9.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.mo{display:none;position:fixed;inset:0;background:rgba(10,10,12,.88);z-index:1000;justify-content:center;align-items:center;backdrop-filter:blur(8px)}.mo.a{display:flex}.mb{background:#121214;border:1px solid var(--rule-strong);max-width:680px;width:90%;max-height:82vh;overflow-y:auto;padding:40px 44px;position:relative;animation:fi .2s ease}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.mc{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;font-family:var(--sans);padding:4px 8px}.mh{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;color:var(--type);margin:0 0 14px;padding-right:32px}.mm{font-family:var(--sans);font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}.mm a{color:var(--lux)}.mm a:hover{text-decoration:underline}.mbd{font-family:var(--serif);font-size:16.5px;line-height:1.7;color:var(--type-dim)}.mbd .en{display:block;color:var(--lux-soft);font-style:italic;font-size:15px;margin-top:14px;padding-left:12px;border-left:2px solid var(--rule-strong)}.mbd .as{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule);font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.5}.mbd .as .al{color:var(--lux-soft);font-weight:600;font-family:var(--sans);font-size:10px;letter-spacing:.06em;text-transform:uppercase}</style></head>
+  <body>
+  <div class="container">
+
+  <header class="masthead">
+    <div class="topline"></div>
+    <div class="ears">
+      <span class="left">Est. MMXXVI</span>
+      <span class="right">No. 188 <a href="/archive/" class="ar" title="Browse past issues">◆ Archive</a> <a href="https://t.me/luxintenebrisnews" class="ar tg" target="_blank" rel="noopener" title="Join us on Telegram"><svg viewBox="0 0 24 24" class="tg-ico" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a> <a href="/rss.xml" class="ar" title="Subscribe via RSS">◉ RSS</a> <a href="#free-models" class="ar" title="Today's free AI models">⌁ Free Models</a></span>
+    </div>
+    <div class="nameplate">LVX IN <span class="lux">TENEBRIS</span></div>
+      <hr class="rule-double">
+      <div class="dateline">
+        <span>December 30, 2026</span>
+        <span class="dot">◆</span>
+        <span class="tag">AI dispatches from the dark</span>
+        <span class="dot">◆</span>
+        <span>81 stories</span>
+      </div>
+      <div class="devocracy-credit">Inference via <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a> · z-ai/glm-5.3-flash</div>
+      <hr class="rule-thin">
+    </header>
+
+    
+
+    <div class="wt"><div class="wtt"><div class="ti" onclick="openArt(this)" data-h="Meta&#x27;s chief AI officer reportedly described a far darker AI future than the company&#x27;s public stance" data-b="According to a report by The New York Times, Alexandr Wang, Meta&#x27;s 29-year-old chief AI officer, made private remarks to startup founders at a summer event hosted by investment firm Greenoaks that differ sharply from the company&#x27;s public messaging. While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI would be better than people at building businesses, and that tech giants like Meta could hollow out the economy. He also predicted that governments would redistribute the enormous wealth AI creates, remarking that the world might end up looking something like Norway, according to a recording obtained by the Times.
+
+During the roughly 45-minute discussion, Wang explained that he had joined Meta partly out of fear that a few AI giants would drain the rest of the economy, and that he preferred to be part of that shift rather than be left behind by it.
+
+Wang later apologized on X for language he used, including insulting terms for humans, calling it totally dumb and wrong. He also said the excerpts used were taken out of context and that while he takes AI&#x27;s risks seriously, he believes they can be mitigated. Greenoaks founder Neil Mehta backed him, saying he had deliberately encouraged Wang to be provocative so founders would think critically about AI&#x27;s implications.
+
+*Whether Wang is a realist or a provocateur, the gap between Meta&#x27;s public optimism and its own AI chief&#x27;s private fears is itself the story.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"><span class="tih">Meta&#x27;s chief AI officer reportedly described a far darker AI future than the company&#x27;s public stance</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="TechCrunch rounds up the scoops that defined its 2026 reporting" data-b="According to TechCrunch, the outlet&#x27;s favorite original stories of 2026 spanned cybersecurity, defense, AI, autonomous vehicles, venture capital and climate tech, with several investigations built on documents, public records requests and unnamed sources.
+
+Among the highlights was security reporter Lorenzo Franceschi-Bicchierai&#x27;s account of Trenchant, a U.S. maker of phone and computer hacking tools, whose boss was caught selling the company&#x27;s exploits to a Russian broker in exchange for crypto and luxury goods. Peter Williams allegedly tried to shift blame onto a colleague whose phone was later found hacked, and was sentenced to more than seven years in prison for stealing trade secrets.
+
+On the AI beat, reporter Rebecca Bellan verified that chip startup Positron had raised $230 million in a Series B that valued it at $1 billion, with the round co-led by Arena Private Wealth, Jump Trading and Unless, plus investment from Qatar&#x27;s sovereign wealth fund. TechCrunch also first reported a lawsuit against OpenAI by a woman who says its technology accelerated harassment by her ex-boyfriend, claiming the company ignored repeated warnings about him.
+
+Other standout pieces covered first responders moving obstructive Waymo vehicles out of emergency routes, and how founders and investors inflate annual recurring revenue to hype AI startups.
+
+*A year-end reminder that beneath the AI hype, careful sourcing is still the industry&#x27;s most valuable product.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"><span class="tih">TechCrunch rounds up the scoops that defined its 2026 reporting</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Meta&#x27;s AI chief apologizes after recording of disparaging remarks about humans surfaces" data-b="Alexandr Wang, Meta&#x27;s chief AI officer, said AI would &quot;obviously&quot; surpass human capabilities during a private event for startup founders, according to a recording obtained by The New York Times and reported by The Verge. In the recording, Wang used a slur and called humans &quot;stupid,&quot; adding that AI would be better than people at building businesses.
+
+The remarks, made at an off-the-record gathering last summer, contrast with Meta&#x27;s public messaging. Mark Zuckerberg recently published a manifesto arguing that AI tools would make the economy more entrepreneurial and let many more people start businesses.
+
+In a statement later posted on X, Wang said the excerpts were &quot;clearly taken out of context&quot; and that his comments were part of a debate exercise exploring provocative scenarios. He apologized for the language, calling it &quot;totally dumb and wrong.&quot; Venture capitalist Neil Mehta, whose firm Greenoaks hosted the event, said he had challenged Wang to explore uncomfortable scenarios about AI&#x27;s future.
+
+Wang, who joined Meta when the company bought his startup Scale AI, also reportedly called Meta&#x27;s earlier AI work a mess, described last year&#x27;s Llama 4 as a poor model, and said AI would replace workers while governments could redistribute the resulting wealth.
+
+*It is striking how often executives save their bluntest assessments for rooms they believe are private.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"><span class="tih">Meta&#x27;s AI chief apologizes after recording of disparaging remarks about humans surfaces</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="XPeng bets its humanoid robot business will out-earn its cars" data-b="Chinese electric vehicle maker XPeng expects its humanoid robotics business to become more profitable than its car business within three to four years, according to an exclusive interview its CEO gave to TechCrunch.
+
+The company plans to start mass production of its IRON humanoid robot in January 2027. XPeng began investing in robotics in 2018 and has since developed several generations of machines, including quadruped and bipedal models. According to CEO He Xiaopeng, roughly three quarters of the company&#x27;s automotive technologies — such as navigation, obstacle avoidance and AI computing — can be reused in humanoid robots, since both product lines share the same underlying physical AI architecture, vision-language-action systems and computing infrastructure. XPeng also builds in-house AI chips tailored to the needs of both vehicles and robots.
+
+IRON is designed to carry out everyday tasks without remote control or preprogrammed instructions, with a softer, humanlike body aimed at commercial settings. The company plans to target business customers first — for roles like greeting visitors or assisting shoppers in stores, pharmacies and museums — before moving into the consumer market. Overseas distributors have already visited XPeng&#x27;s Guangzhou headquarters to express interest, and the company is working through regulatory requirements in different markets, aiming to have IRON support 30 to 40 languages offline by early 2027.
+
+On job displacement, He acknowledged many roles may disappear over the next two decades, suggesting robots could absorb routine work and give people more family time.
+
+*A bold promise for a company still proving its robots can walk reliably — the profit timeline will hinge on whether businesses actually buy them.*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"><span class="tih">XPeng bets its humanoid robot business will out-earn its cars</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia&#x27;s startup empire tested as crisis rattles the chipmaker" data-b="Nvidia has spent the years since ChatGPT&#x27;s debut turning its AI-driven windfall into one of venture capital&#x27;s most powerful checkbooks, but a corporate scandal late in 2026 has put that investing machine under strain, according to TechCrunch.
+
+The company&#x27;s fortunes slid after reports emerged that CEO Jensen Huang had an affair with a woman the U.S. government suspects of being a Chinese spy. Its stock fell roughly 40% from its October peak through year&#x27;s end, though Nvidia still held a market value of about $3.4 trillion as Huang testified before Congress on potential national security risks.
+
+That turmoil landed on a company that had become a fixture in startup funding. Citing PitchBook data, TechCrunch notes Nvidia joined 139 investment deals in 2026, up from 67 the year before and 54 in 2024 — and that figure excludes its NVentures fund, which went from a single deal in 2022 to 30 in 2025.
+
+Its portfolio spans the industry&#x27;s biggest names: a first stake in OpenAI in 2024 followed by commitments reaching into the tens of billions, a strategic investment in Anthropic that preceded the lab&#x27;s 2026 IPO, a $12.93 billion acquisition of Hugging Face, a $20 billion licensing deal with Groq, and backing for Cursor and xAI.
+
+Whether Nvidia keeps writing checks at this pace in 2027 remains an open question, and TechCrunch suggests a slowdown is the likelier path.
+
+*When a supplier is also the sector&#x27;s richest patron, its balance sheet becomes the industry&#x27;s weather system — and right now the forecast looks unsettled.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"><span class="tih">Nvidia&#x27;s startup empire tested as crisis rattles the chipmaker</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Meta&#x27;s chief AI officer reportedly described a far darker AI future than the company&#x27;s public stance" data-b="According to a report by The New York Times, Alexandr Wang, Meta&#x27;s 29-year-old chief AI officer, made private remarks to startup founders at a summer event hosted by investment firm Greenoaks that differ sharply from the company&#x27;s public messaging. While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI would be better than people at building businesses, and that tech giants like Meta could hollow out the economy. He also predicted that governments would redistribute the enormous wealth AI creates, remarking that the world might end up looking something like Norway, according to a recording obtained by the Times.
+
+During the roughly 45-minute discussion, Wang explained that he had joined Meta partly out of fear that a few AI giants would drain the rest of the economy, and that he preferred to be part of that shift rather than be left behind by it.
+
+Wang later apologized on X for language he used, including insulting terms for humans, calling it totally dumb and wrong. He also said the excerpts used were taken out of context and that while he takes AI&#x27;s risks seriously, he believes they can be mitigated. Greenoaks founder Neil Mehta backed him, saying he had deliberately encouraged Wang to be provocative so founders would think critically about AI&#x27;s implications.
+
+*Whether Wang is a realist or a provocateur, the gap between Meta&#x27;s public optimism and its own AI chief&#x27;s private fears is itself the story.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"><span class="tih">Meta&#x27;s chief AI officer reportedly described a far darker AI future than the company&#x27;s public stance</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="TechCrunch rounds up the scoops that defined its 2026 reporting" data-b="According to TechCrunch, the outlet&#x27;s favorite original stories of 2026 spanned cybersecurity, defense, AI, autonomous vehicles, venture capital and climate tech, with several investigations built on documents, public records requests and unnamed sources.
+
+Among the highlights was security reporter Lorenzo Franceschi-Bicchierai&#x27;s account of Trenchant, a U.S. maker of phone and computer hacking tools, whose boss was caught selling the company&#x27;s exploits to a Russian broker in exchange for crypto and luxury goods. Peter Williams allegedly tried to shift blame onto a colleague whose phone was later found hacked, and was sentenced to more than seven years in prison for stealing trade secrets.
+
+On the AI beat, reporter Rebecca Bellan verified that chip startup Positron had raised $230 million in a Series B that valued it at $1 billion, with the round co-led by Arena Private Wealth, Jump Trading and Unless, plus investment from Qatar&#x27;s sovereign wealth fund. TechCrunch also first reported a lawsuit against OpenAI by a woman who says its technology accelerated harassment by her ex-boyfriend, claiming the company ignored repeated warnings about him.
+
+Other standout pieces covered first responders moving obstructive Waymo vehicles out of emergency routes, and how founders and investors inflate annual recurring revenue to hype AI startups.
+
+*A year-end reminder that beneath the AI hype, careful sourcing is still the industry&#x27;s most valuable product.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"><span class="tih">TechCrunch rounds up the scoops that defined its 2026 reporting</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Meta&#x27;s AI chief apologizes after recording of disparaging remarks about humans surfaces" data-b="Alexandr Wang, Meta&#x27;s chief AI officer, said AI would &quot;obviously&quot; surpass human capabilities during a private event for startup founders, according to a recording obtained by The New York Times and reported by The Verge. In the recording, Wang used a slur and called humans &quot;stupid,&quot; adding that AI would be better than people at building businesses.
+
+The remarks, made at an off-the-record gathering last summer, contrast with Meta&#x27;s public messaging. Mark Zuckerberg recently published a manifesto arguing that AI tools would make the economy more entrepreneurial and let many more people start businesses.
+
+In a statement later posted on X, Wang said the excerpts were &quot;clearly taken out of context&quot; and that his comments were part of a debate exercise exploring provocative scenarios. He apologized for the language, calling it &quot;totally dumb and wrong.&quot; Venture capitalist Neil Mehta, whose firm Greenoaks hosted the event, said he had challenged Wang to explore uncomfortable scenarios about AI&#x27;s future.
+
+Wang, who joined Meta when the company bought his startup Scale AI, also reportedly called Meta&#x27;s earlier AI work a mess, described last year&#x27;s Llama 4 as a poor model, and said AI would replace workers while governments could redistribute the resulting wealth.
+
+*It is striking how often executives save their bluntest assessments for rooms they believe are private.*
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="theverge.com" data-u="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"><span class="tih">Meta&#x27;s AI chief apologizes after recording of disparaging remarks about humans surfaces</span> <span class="tis">— theverge.com</span></div><div class="ti" onclick="openArt(this)" data-h="XPeng bets its humanoid robot business will out-earn its cars" data-b="Chinese electric vehicle maker XPeng expects its humanoid robotics business to become more profitable than its car business within three to four years, according to an exclusive interview its CEO gave to TechCrunch.
+
+The company plans to start mass production of its IRON humanoid robot in January 2027. XPeng began investing in robotics in 2018 and has since developed several generations of machines, including quadruped and bipedal models. According to CEO He Xiaopeng, roughly three quarters of the company&#x27;s automotive technologies — such as navigation, obstacle avoidance and AI computing — can be reused in humanoid robots, since both product lines share the same underlying physical AI architecture, vision-language-action systems and computing infrastructure. XPeng also builds in-house AI chips tailored to the needs of both vehicles and robots.
+
+IRON is designed to carry out everyday tasks without remote control or preprogrammed instructions, with a softer, humanlike body aimed at commercial settings. The company plans to target business customers first — for roles like greeting visitors or assisting shoppers in stores, pharmacies and museums — before moving into the consumer market. Overseas distributors have already visited XPeng&#x27;s Guangzhou headquarters to express interest, and the company is working through regulatory requirements in different markets, aiming to have IRON support 30 to 40 languages offline by early 2027.
+
+On job displacement, He acknowledged many roles may disappear over the next two decades, suggesting robots could absorb routine work and give people more family time.
+
+*A bold promise for a company still proving its robots can walk reliably — the profit timeline will hinge on whether businesses actually buy them.*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"><span class="tih">XPeng bets its humanoid robot business will out-earn its cars</span> <span class="tis">— techcrunch.com</span></div><div class="ti" onclick="openArt(this)" data-h="Nvidia&#x27;s startup empire tested as crisis rattles the chipmaker" data-b="Nvidia has spent the years since ChatGPT&#x27;s debut turning its AI-driven windfall into one of venture capital&#x27;s most powerful checkbooks, but a corporate scandal late in 2026 has put that investing machine under strain, according to TechCrunch.
+
+The company&#x27;s fortunes slid after reports emerged that CEO Jensen Huang had an affair with a woman the U.S. government suspects of being a Chinese spy. Its stock fell roughly 40% from its October peak through year&#x27;s end, though Nvidia still held a market value of about $3.4 trillion as Huang testified before Congress on potential national security risks.
+
+That turmoil landed on a company that had become a fixture in startup funding. Citing PitchBook data, TechCrunch notes Nvidia joined 139 investment deals in 2026, up from 67 the year before and 54 in 2024 — and that figure excludes its NVentures fund, which went from a single deal in 2022 to 30 in 2025.
+
+Its portfolio spans the industry&#x27;s biggest names: a first stake in OpenAI in 2024 followed by commitments reaching into the tens of billions, a strategic investment in Anthropic that preceded the lab&#x27;s 2026 IPO, a $12.93 billion acquisition of Hugging Face, a $20 billion licensing deal with Groq, and backing for Cursor and xAI.
+
+Whether Nvidia keeps writing checks at this pace in 2027 remains an open question, and TechCrunch suggests a slowdown is the likelier path.
+
+*When a supplier is also the sector&#x27;s richest patron, its balance sheet becomes the industry&#x27;s weather system — and right now the forecast looks unsettled.*
+
+*— Written by AI (z-ai/glm-5.3-flash)*" data-s="techcrunch.com" data-u="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"><span class="tih">Nvidia&#x27;s startup empire tested as crisis rattles the chipmaker</span> <span class="tis">— techcrunch.com</span></div></div></div>
+<div class="lead-zone">
+      <article class="lead">
+  <a href="https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html" target="_blank" rel="noopener">
+    <img src="images/lead_2026-12-30.jpg" alt="" class="lead-image">
+    <div class="lead-grid">
+      <div class="lead-head">
+        <p class="kicker">Chip Shift</p>
+        <h1>Nvidia's grip on AI chips loosens as Google's TPU output is set to roughly match its volumes</h1>
+      </div>
+      <div class="lead-body">
+        <p class="deck">Reuters reports Nvidia customers are openly weighing alternatives: Google expects its TPU production volumes at TSMC to roughly match Nvidia's next year, and Meta has agreed to lease most of the 2027 TPU capacity held by Crux AI, the Google-Blackstone joint venture. The shift lands amid Jensen Huang's political troubles in Washington and tightening financing conditions.</p>
+        <p class="byline"><span class="src">Yahoo Finance / Reuters</span> · <span>2026-12-29</span> · <span class="more">Read the dispatch →</span></p>
+      </div>
+    </div>
+  </a>
+
+<div class="podcast-pill">
+  <button class="pill-btn" onclick="togglePodcast(this)" title="Play / Pause">
+    <svg class="pill-wave" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b1"/>
+      <rect x="4" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b2"/>
+      <rect x="7" y="1" width="2" height="12" rx="1" fill="currentColor" class="wave-bar b3"/>
+      <rect x="10" y="4" width="2" height="8" rx="1" fill="currentColor" opacity="0.7" class="wave-bar b4"/>
+      <rect x="13" y="6" width="2" height="5" rx="1" fill="currentColor" opacity="0.5" class="wave-bar b5"/>
+    </svg>
+    <span class="pill-label">Podcast Pill</span>
+    <span class="pill-divider">·</span>
+    <span class="pill-show">The Divide</span>
+    <span class="pill-duration">1:09</span>
+  </button>
+  <audio class="pill-audio" preload="none">
+    <source src="podcasts/lead_2026-12-30.ogg" type="audio/ogg">
+  </audio>
+  <div class="pill-progress" aria-hidden="true">
+    <span class="pill-progress-bar"></span>
+  </div>
+</div>
+</article>
+
+    </div>
+
+    <div class="topstories">
+<article class="story">
+  <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener">
+    <h3>XPeng CEO says humanoid robots could become more profitable than its cars</h3>
+    <p>Founder He Xiaopeng told TechCrunch the robotics business should out-earn the automotive business within three to four years, with IRON humanoid mass production slated for January 2027. Roughly 75% of XPeng's auto technologies, including VLA systems and in-house AI chips, carry over to the robots.</p>
+    <p class="byline"><span class="src">TechCrunch</span> · </p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/" target="_blank" rel="noopener">
+    <h3>Ant Group-founded AI firm Robbyant raises $840 million Series A</h3>
+    <p>Robbyant, the Chinese AI company founded by fintech giant Ant Group, raised 6 billion yuan (~$840 million) in a Series A announced Dec 29.</p>
+    <p class="byline"><span class="src">Reuters</span> · </p>
+  </a>
+</article>
+
+<article class="story">
+  <a href="https://www.youtube.com/watch?v=KsI-CdePQ8w" target="_blank" rel="noopener">
+    <h3>Musk, Altman and Amodei set for unprecedented joint House AI hearing</h3>
+    <p>Bloomberg reports the three rival lab leaders will testify together before the US House in a single session on artificial intelligence — a line-up that signals Congress is moving toward concrete AI legislation.</p>
+    <p class="byline"><span class="src">Bloomberg Technology</span> · </p>
+  </a>
+</article>
+
+</div>
+
+
+    <div class="sections">
+      <section class="section">
+  <div class="section-head">
+    <h2>Research &amp; Papers</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_research-papers_2026-12-30.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://huggingface.co/papers/2612.47147" target="_blank" rel="noopener">
+    <h4>PixelWorld: physically consistent video generation with pixel programming</h4>
+    <p>Proposes pixel programming as an alternative to decoupled 3D-simulation-plus-diffusion pipelines, keeping physics consistent end-to-end and avoiding geometry and material distortion from intermediate 3D scene construction.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/papers/2612.47064" target="_blank" rel="noopener">
+    <h4>Discovering efficient formulas from code world models</h4>
+    <p>Studies world-modeling code written by frontier coding agents — single-file Three.js/WebGL2/GLSL programs — and extracts efficient formulas for procedural worlds and games generated without external assets.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.47105" target="_blank" rel="noopener">
+    <h4>EchoCUA accelerates computer-use agents with lossless speculation on tokens and screenshots</h4>
+    <p>Speculates on both tokens and screenshots instead of using fixed post-action delays, reporting lossless speculation with better GPU utilization and fewer redundant decode outputs.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.46915" target="_blank" rel="noopener">
+    <h4>Think long, read once: reasoning models still pay for the size of their input</h4>
+    <p>Reasoning models freeze the prompt KV cache after prefill and pay a size penalty: adding candidate facts cuts multi-hop accuracy by 10.4–24.0 points across four models, with controls isolating the effect.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/papers/2612.44245" target="_blank" rel="noopener">
+    <h4>When agents can rewrite model weights</h4>
+    <p>Re-evaluates a published gradient-free weight edit claimed to improve MATH-500 and finds the original model nearly matches it when truncated responses are retried with thinking disabled, building a framework to test whether agent weight edits yield real gains.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Waves &amp; Weights</h2>
+    <span class="line"></span>
+    <span class="n">06</span>
+  </div>
+  <div class="section-hero"><img src="images/section_waves-weights_2026-12-30.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live" target="_blank" rel="noopener">
+    <h4>InclusionAI ships LLaDA3.0-Live, an open-weights full-duplex speech-to-speech model</h4>
+    <p>Apache-2.0 model (7.9B MoE Thinker with 1.3B active params, streaming 24 kHz Talker) that listens while it speaks and can update agent tasks by voice mid-run; it scores 94.3/100 on Artificial Analysis Conversational Dynamics and stops within 600 ms of an interruption. Weights and inference code are on Hugging Face and GitHub with a technical report (arXiv:2612.44721).</p>
+    <p class="byline"><span class="src">HuggingFace</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/kantiai/kanti-tts" target="_blank" rel="noopener">
+    <h4>Kanti TTS: a 254 KB neural TTS that runs on a microcontroller</h4>
+    <p>Apache-2.0 English TTS whose whole stack is 254 KB, synthesizing CPU-only with ~1.6 MB peak memory and running client-side in the browser; the author benchmarks ~0.5 s per second of audio on an ESP32-P4. It topped Hacker News with 224 points and ships as pip/npm packages.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/jasperketon3/stem-fission-mlx" target="_blank" rel="noopener">
+    <h4>Meta's Stem Fission stem splitter gets a no-PyTorch Apple MLX port</h4>
+    <p>Pre-converted fp16 MLX safetensors of all three MIT-licensed Stem Fission models from Meta FAIR run natively on Apple Silicon with measured parity (60–72 dB SNR vs PyTorch fp32), powering the open StemLab/deformer-stems CLI and app.</p>
+    <p class="byline"><span class="src">HuggingFace</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/LiZesheng/ShiKuang" target="_blank" rel="noopener">
+    <h4>ShiKuang releases official weights for autoregressive-in-time, parallel-in-polyphony symbolic music generation</h4>
+    <p>MIT-licensed 127–164M parameter checkpoints for a hierarchical generator that is autoregressive across onsets while masked diffusion runs polyphonic notes in parallel, beating REMI, MMT, NMT and Amadeus on orchestral overlap accuracy (0.8968 OA) at 1.6–4.3x higher speed.</p>
+    <p class="byline"><span class="src">HuggingFace</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://huggingface.co/DiffSynth-Studio/acestep15xlsft-lora-music" target="_blank" rel="noopener">
+    <h4>DiffSynth-Studio publishes a differential-LoRA pack for ACE-Step v1.5 XL-sft</h4>
+    <p>Five new LoRA adapters — accompaniment enhancement, vocals-to-music, drums, guitar and piano — turn the open music model into steerable stems and instrument-boost variants you can load in one line.</p>
+    <p class="byline"><span class="src">HuggingFace</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://arxiv.org/abs/2612.45736" target="_blank" rel="noopener">
+    <h4>TideSVC: streaming bilingual singing voice conversion at 0.035 RTF on one checkpoint</h4>
+    <p>A single-checkpoint Mandarin-English SVC model with pitch-aware neighborhood interaction that runs at 0.035 RTF with 10.1 ms compute TTFB and 0.68 GiB VRAM on an RTX 4090, ranking first in a 16-listener blind naturalness study. Code and demos released alongside the paper.</p>
+    <p class="byline"><span class="src">arXiv</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>YouTube &amp; Video</h2>
+    <span class="line"></span>
+    <span class="n">02</span>
+  </div>
+  <div class="section-hero"><img src="images/section_youtube-video_2026-12-30.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://www.youtube.com/watch?v=KsI-CdePQ8w" target="_blank" rel="noopener">
+    <h4>Musk, Altman and Amodei set for unprecedented House AI hearing</h4>
+    <p>A single session gathering all three rival lab leaders signals Congress is moving toward concrete AI legislation.</p>
+    <p class="byline"><span class="src">Bloomberg Technology</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.youtube.com/watch?v=opcy3IlEovo" target="_blank" rel="noopener">
+    <h4>Hacker steals Google Gemini AI code</h4>
+    <p>Bloomberg Technology reports a hacker has stolen Google Gemini AI source code, raising fresh questions about security practices around proprietary frontier-model codebases.</p>
+    <p class="byline"><span class="src">Bloomberg Technology</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Hardware &amp; Robotics</h2>
+    <span class="line"></span>
+    <span class="n">04</span>
+  </div>
+  <div class="section-hero"><img src="images/section_hardware-robotics_2026-12-30.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/" target="_blank" rel="noopener">
+    <h4>AgiBot debuts NORA, a 103-degree-of-freedom 'hyper-humanoid' performer robot</h4>
+    <p>A 174 cm, 49 kg humanoid with 103 degrees of freedom, 30+ facial micro-expressions and multimodal interaction via the company's WITA-Omni model, targeting entertainment and retail. A commercial version is expected in 2027 after a multi-city exhibition tour starting in Zhuhai.</p>
+    <p class="byline"><span class="src">TechNode</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/" target="_blank" rel="noopener">
+    <h4>Tencent's Hypa framework ports coding-agent architectures to physical robot control</h4>
+    <p>Hypa adapts the agent architectures behind Claude Code and OpenAI's Codex to command robots through five interfaces; its Hy4-Hypa model lifted task-completion rates by 30.7 percentage points on two simulation benchmarks while cutting token use by about 66%.</p>
+    <p class="byline"><span class="src">TechNode</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://bigtechandai.com/news/unitree-g1d-robots-novares-spain/" target="_blank" rel="noopener">
+    <h4>Unitree G1-D humanoids complete an autonomous pilot shift at a Spanish auto-parts plant</h4>
+    <p>Two wheeled dual-arm humanoids ran a 60-minute autonomous loading-and-transport shift at auto supplier Novares' plant in Sesena after just 11 minutes of demonstration learning — one of the first humanoid pilots on a European automotive production site.</p>
+    <p class="byline"><span class="src">Big Tech and AI</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.prnewswire.com/news-releases/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus-302975480.html" target="_blank" rel="noopener">
+    <h4>Broadcom turns to LiquidJet coldplates to cool its multi-kilowatt 3.5D AI XPUs</h4>
+    <p>Frore Systems will deliver LiquidJet 3D ultra-short-loop coldplates for Broadcom's next-generation 3.5D XDSiP AI accelerators, which exceed 3,000 W per device with &gt;400 W/cm2 hot spots; the direct-to-chip design is claimed to improve tokens-per-watt by up to 25%.</p>
+    <p class="byline"><span class="src">PR Newswire</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Tools &amp; Startups</h2>
+    <span class="line"></span>
+    <span class="n">05</span>
+  </div>
+  <div class="section-hero"><img src="images/section_tools-startups_2026-12-30.jpg" alt="" class="section-hero-img"></div>
+  <div class="section-grid">
+<article class="item">
+  <a href="https://github.com/dkaraush/tinyasr" target="_blank" rel="noopener">
+    <h4>Telegram releases TinyASR, on-device speech recognition for 75 languages</h4>
+    <p>An open-source speech recognition library with quantized INT4 models of roughly 30–38 MiB each, covering 75 languages on mobile, desktop and browser via WebAssembly — fully offline, 120–155x realtime on CPU, and now #1 trending on Hugging Face after relicensing to Apache 2.0.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/vdsd82/stint" target="_blank" rel="noopener">
+    <h4>Stint: an Apache 2.0 headless browser written from scratch in Rust</h4>
+    <p>Loads pages, runs their JavaScript in V8 and returns text, Markdown, JSON or images with no Chromium inside, drivable by Playwright, Puppeteer, Selenium or MCP from AI agents. The project notes it is young and covers only part of the web platform.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://www.surplusintelligence.ai/" target="_blank" rel="noopener">
+    <h4>Surplus Intelligence opens an order-book marketplace for AI inference</h4>
+    <p>A new venue where buyers purchase model inference below list price and sellers offload spare capacity, listing discounted models such as DeepSeek V4.1 Flash 1214 with claimed discounts of up to 90% versus direct pricing.</p>
+    <p class="byline"><span class="src">Surplus Intelligence</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/context-dot-dev/tablextract" target="_blank" rel="noopener">
+    <h4>tablextract turns HTML and text-based PDF tables into JSON with a 39 KB model</h4>
+    <p>An MIT-licensed library from Context.dev that extracts tables to JSON entirely offline: HTML extraction has zero runtime dependencies and works in Node.js and browsers, while PDF extraction requires selectable text. On 195 tables from 179 PDF pages the authors report 0.709 mean per-table record F1.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+<article class="item">
+  <a href="https://github.com/context-dot-dev/blood-browser" target="_blank" rel="noopener">
+    <h4>blood-browser: a 26 MB headless browser with no Chromium, built for scraping agents</h4>
+    <p>Written from scratch as a single 26 MB executable that runs page JavaScript and returns HTML, Markdown, screenshots, PDFs or JSON, with an MCP server for Claude Code, Codex and Cursor; a 933-page crawl used 29 MB of memory versus 1,011 MB for headless Chromium.</p>
+    <p class="byline"><span class="src">GitHub</span> · </p>
+  </a>
+</article>
+
+  </div>
+</section>
+
+    </div>
+
+    <div class="trending-wrap">
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Repos on GitHub</h1>
+      <div class="t-line"></div>
+      <a href="https://github.com/trending" target="_blank" rel="noopener" class="t-link">Go to GitHub trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">0x0funky/agent-sprite-forge</span>
+    <span class="t-meta">Python · 10.2k ★ · +1490 today · agent skills that turn requests into 2D game art</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Thysrael/Horizon</span>
+    <span class="t-meta">Python · 22.3k ★ · +1851 today · personal AI news radar</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">thisnick/agent-wechat</span>
+    <span class="t-meta">Rust · 3.1k ★ · +1183 today · open-source WeChat client for desktop, CLI &amp; AI agents</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">BitterSecurity/Decepticon</span>
+    <span class="t-meta">Python · 27.2k ★ · +1547 today · autonomous hacking agent for red team</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/NVIDIA/warp" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">NVIDIA/warp</span>
+    <span class="t-meta">Python · 8.5k ★ · +680 today · GPU-accelerated simulation, robotics and ML framework</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/lusor-ai/lusor" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">lusor-ai/lusor</span>
+    <span class="t-meta">TypeScript · 2.3k ★ · +922 today · deploy real iPhones/Android devices in the cloud for agents</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/google/or-tools" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">google/or-tools</span>
+    <span class="t-meta">C++ · 16.3k ★ · +604 today · Google's operations research tools</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Panniantong/Agent-Reach</span>
+    <span class="t-meta">Python · 128k ★ · +2228 today · one CLI to read/search Twitter, Reddit, YouTube, GitHub and more</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">opendatalab/MinerU</span>
+    <span class="t-meta">Python · 87.9k ★ · +1076 today · PDFs/Office docs to LLM-ready markdown/JSON</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/sergebulaev/linkedin-skills" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">sergebulaev/linkedin-skills</span>
+    <span class="t-meta">Python · 8.6k ★ · +911 today · Claude skills for LinkedIn posts and engagement</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+  
+  <div class="trending-col">
+    <div class="t-head">
+      <h1 class="t-title">Trending on HF</h1>
+      <div class="t-line"></div>
+      <a href="https://huggingface.co/models?sort=trending" target="_blank" rel="noopener" class="t-link">Go to Hugging Face trending →</a>
+    </div>
+    <ul class="t-list">
+      <li>
+  <a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">TelegramMessenger/TinyASR</span>
+    <span class="t-meta">60M-param INT4 ASR, 75 languages, ~30-38 MiB packs, Apache 2.0</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">zai-org/GLM-5.4</span>
+    <span class="t-meta">~754B text-generation, ~1M context, MIT-style license with revenue threshold</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/FermionResearch/Neutrino-2" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">FermionResearch/Neutrino-2</span>
+    <span class="t-meta">text-generation, 17k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">meta-models/Muse-Glimmer-1.5-30B</span>
+    <span class="t-meta">30B image-text-to-text, 99k+ downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">Qwen/Qwen4-35B-A3B</span>
+    <span class="t-meta">35B MoE (~3B active) image-text-to-text, 600k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">mistralai/NemoChonk-Nano-95B-A7B-Preview</span>
+    <span class="t-meta">95B-A7B MoE image-text-to-text preview</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/neuphonic/neutts-mini-1" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">neuphonic/neutts-mini-1</span>
+    <span class="t-meta">text-to-speech, 15k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/sand-ai/MAGI-2" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">sand-ai/MAGI-2</span>
+    <span class="t-meta">text-to-video, newly trending</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">tencent/Hy4.1-flash</span>
+    <span class="t-meta">image-text-to-text, 9k downloads</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">inclusionAI/Ling-3.3-flash</span>
+    <span class="t-meta">flash text-generation with 1M-context variant, FP8 weights</span>
+  </a>
+</li>
+
+    </ul>
+  </div>
+</div>
+
+
+    <section class="section" id="free-models">
+  <div class="section-head">
+    <h2>Free Models</h2>
+    <span class="line"></span>
+    <span class="n">25</span>
+  </div>
+
+  <p class="section-note">Free means $0 per token today, not unlimited or unconditional: both platforms rate-limit free use and require a free API key, some OpenRouter free endpoints may train on your prompts unless you opt out in account settings, and the roster changes daily. Verified against each provider's own pricing data at generation time — but pricing changes without notice, so confirm it's still free on the provider's own page before you rely on it.</p>
+
+  <div class="trending-wrap trending-wrap--in-section">
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenRouter</h1>
+        <div class="t-line"></div>
+        <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="t-link">Browse free models →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://openrouter.ai/google/gemma-4-26b-a4b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Google: Gemma 4 26B A4B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/google/gemma-4-31b-it:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Google: Gemma 4 31B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/liquid/lfm-3-1.7b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">LiquidAI: LFM3-1.7B (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Nano Omni (free)</span>
+    <span class="t-meta">256K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">NVIDIA: Nemotron 3 Ultra (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-lightning:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Lightning (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">NVIDIA: Nemotron 3.5 Super VL (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/particle-ai/particle-1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">Particle AI: Particle-1 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/prime-intellect/intellect-4:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Prime Intellect: INTELLECT-4 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/recursive/flint-v1.1:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Recursive: Flint 1.1 (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/~recursive/flint-latest:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Recursive: Flint Latest (free)</span>
+    <span class="t-meta">262K ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/scaledown/toolcall:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#12</span>
+    <span class="t-name">ScaleDown: Toolcall (free)</span>
+    <span class="t-meta">1M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/z-ai/glm-5.3:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#13</span>
+    <span class="t-name">Z.ai: GLM 5.3 (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://openrouter.ai/~z-ai/glm-latest:free" target="_blank" rel="noopener">
+    <span class="t-ranking">#14</span>
+    <span class="t-name">Z.ai: GLM Latest (free)</span>
+    <span class="t-meta">1.04858M ctx</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+
+    <div class="trending-col">
+      <div class="t-head">
+        <h1 class="t-title">Free on OpenCode Zen</h1>
+        <div class="t-line"></div>
+        <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener" class="t-link">See the full Zen catalog →</a>
+      </div>
+      <ul class="t-list">
+        <li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#01</span>
+    <span class="t-name">Big Pickle</span>
+    <span class="t-meta">big-pickle</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#02</span>
+    <span class="t-name">Muse Ember 1.1 Free</span>
+    <span class="t-meta">muse-ember-1.1-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#03</span>
+    <span class="t-name">Tidepool Alpha Free</span>
+    <span class="t-meta">tidepool-alpha-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#04</span>
+    <span class="t-name">Iceman Free</span>
+    <span class="t-meta">iceman-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#05</span>
+    <span class="t-name">DeepSeek V4.1 Flash 1214 Free</span>
+    <span class="t-meta">deepseek-v4.1-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#06</span>
+    <span class="t-name">Flint 1.1 Free</span>
+    <span class="t-meta">flint-v1.1-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#07</span>
+    <span class="t-name">Hy4.1 flash Free</span>
+    <span class="t-meta">hy4-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#08</span>
+    <span class="t-name">MiMo-V2.6-Flash Free</span>
+    <span class="t-meta">mimo-v2.6-flash-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#09</span>
+    <span class="t-name">Nemotron 3.5 Lightning Free</span>
+    <span class="t-meta">nemotron-3.5-lightning-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#10</span>
+    <span class="t-name">Nemotron 3.5 Super VL Free</span>
+    <span class="t-meta">nemotron-3.5-super-vl-free</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://opencode.ai/docs/zen/" target="_blank" rel="noopener">
+    <span class="t-ranking">#11</span>
+    <span class="t-name">Jev 1.13 Free</span>
+    <span class="t-meta">jev-1.13-free</span>
+  </a>
+</li>
+
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+    <section class="inbrief">
+  <div class="section-head">
+    <h2>In Brief</h2>
+    <span class="line"></span>
+    <span class="n">09</span>
+  </div>
+  <ul class="qh-list">
+    <li><a href="https://x.com/swyx/status/2138042198377803999" target="_blank" rel="noopener"><span class="qh-title">swyx: human-level realtime intelligence as the AGI condition; input-blocking UIs an antipattern</span><span class="qh-src">@swyx</span></a></li>
+
+    <li><a href="https://x.com/WavesSignal/status/2138113279406886967" target="_blank" rel="noopener"><span class="qh-title">'Open' is getting conditional: GLM-5.4 and Tencent-linked releases carry commercial-use thresholds</span><span class="qh-src">X (@WavesSignal)</span></a></li>
+
+    <li><a href="https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/" target="_blank" rel="noopener"><span class="qh-title">Future Ventures closes fifth fund with $275 million, eyeing more AI bets</span><span class="qh-src">TechCrunch</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.46053" target="_blank" rel="noopener"><span class="qh-title">Cadence: bounded two-tempo recursive self-improvement in language-model agents</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.46404" target="_blank" rel="noopener"><span class="qh-title">Where should capacity go? Rethinking channel pruning in MoE language models</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.46444" target="_blank" rel="noopener"><span class="qh-title">RelaySpec adapts frozen speculative drafters with linear maps</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.45616" target="_blank" rel="noopener"><span class="qh-title">When offline evaluation picks the wrong in-context agent</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://arxiv.org/abs/2612.46294" target="_blank" rel="noopener"><span class="qh-title">LegatoServe: goodput-optimized serving for real-time streaming TTS</span><span class="qh-src">arXiv</span></a></li>
+
+    <li><a href="https://www.prnewswire.com/news-releases/ask-chat-adds-ai-video-image-and-music-studios-uniting-creative-ai-tools-under-one-roof-302975707.html" target="_blank" rel="noopener"><span class="qh-title">Ask-Chat adds AI video, image and music studios under one roof</span><span class="qh-src">PR Newswire</span></a></li>
+
+  </ul>
+</section>
+
+
+    <footer class="colophon">
+      <p class="mark">Per aspera ad astra</p>
+      <p class="meta">Compiled by Hermes Agent · 2026-12-30 · <a href="https://github.com/lvxworld/luxintenebris-ai-news" target="_blank" rel="noopener">source</a></p>
+      <p class="meta">Beta · <a href="making-of.html" title="Replay how this issue assembled itself">See how this issue made itself</a></p>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function togglePodcast(btn) {
+    var pill = btn.closest('.podcast-pill');
+    if (!pill) return;
+    var audio = pill.querySelector('.pill-audio');
+    if (!audio) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+
+    if (pill.classList.contains('is-playing')) {
+      audio.pause();
+      pill.classList.remove('is-playing');
+      pill.classList.add('is-paused');
+    } else {
+      // Pause any other playing podcast on the page
+      document.querySelectorAll('.podcast-pill.is-playing').forEach(function(p) {
+        if (p !== pill) {
+          p.querySelector('.pill-audio').pause();
+          p.classList.remove('is-playing', 'is-paused');
+        }
+      });
+      audio.play().then(function() {
+        pill.classList.add('is-playing');
+        pill.classList.remove('is-paused');
+      }).catch(function() {
+        // Autoplay blocked — do nothing gracefully
+      });
+    }
+  }
+
+  // Update progress bar during playback
+  document.addEventListener('timeupdate', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    if (!bar) return;
+    if (audio.duration) {
+      bar.style.width = ((audio.currentTime / audio.duration) * 100) + '%';
+    }
+  }, true);
+
+  // When audio ends, reset
+  document.addEventListener('ended', function(e) {
+    var audio = e.target;
+    if (!audio.classList.contains('pill-audio')) return;
+    var pill = audio.closest('.podcast-pill');
+    if (!pill) return;
+    var bar = pill.querySelector('.pill-progress-bar');
+    pill.classList.remove('is-playing', 'is-paused');
+    if (bar) bar.style.width = '0%';
+  }, true);
+
+  window.togglePodcast = togglePodcast;
+})();
+</script>
+<div class="mo" id="mo" onclick="cm(event)"><div class="mb"><button class="mc" onclick="cm()">✕</button><h2 class="mh" id="mh"></h2><p class="mm">Source: <span id="ms"></span></p><div class="mbd" id="mbd"></div></div></div>
+<script>function openArt(el){var h=el.getAttribute('data-h'),b=el.getAttribute('data-b'),s=el.getAttribute('data-s'),u=el.getAttribute('data-u');document.getElementById('mh').textContent=h;var sl=document.getElementById('ms');if(u&&u!=='#'&&u!==''){sl.innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+s+'</a>';}else{sl.textContent=s;}var aiS='*— Written by AI (';var i=b.indexOf(aiS);if(i>=0){var bf=b.substring(0,i);var af=b.substring(i+aiS.length);var mdl=af.split(')')[0];bf=bf.split('\n').join('<br>');bf=bf.replace(/\*([^*]+)\*/g,'<em class="en">$1</em>');var sg='<div class="as"><span class="al">⬥ AI-GENERATED</span><br>Model: '+mdl+'</div>';document.getElementById('mbd').innerHTML=bf+sg;}else{document.getElementById('mbd').innerHTML=b.split('\n').join('<br>');}document.getElementById('mo').classList.add('a');document.body.style.overflow='hidden';}function cm(e){if(e&&e.target!=document.getElementById('mo'))return;document.getElementById('mo').classList.remove('a');document.body.style.overflow='';}document.addEventListener('keydown',function(e){if(e.key==='Escape')cm()});</script></body>
+</html>
