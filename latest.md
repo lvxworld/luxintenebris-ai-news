@@ -1,75 +1,81 @@
-# Lux in Tenebris — AI dispatches · December 31, 2026
+# Lux in Tenebris — AI dispatches · January 1, 2027
 
 > A daily dark-broadsheet recap of the most disruptive AI news from the last 24 hours.
-> Issue No. 189 · https://luxintenebris.news/
+> Issue No. 190 · https://luxintenebris.news/
 
-## Lead CHINA SILICON: Moore Threads unveils the MTT S6000, its first all-domestic AI training GPU
+## Lead OpenAI claims: OpenAI says an internal model produced 55 papers, including work on three Millennium Prize Problems
 
-At MDC 2026 in Beijing, Moore Threads showed the MTT S6000 training GPU with triple the AI compute of its S5000, plus the T1000 data-center inference chip and a liquid-cooled C256 supernode it claims scales to 100,000 GPUs and 240 EFLOPS. The all-domestic training chip landed days before new US export controls take effect January 1, though no production timeline was given.
+A scientist update from OpenAI claims an internal model wrote roughly 55 research papers in about three weeks, with proposed advances on the Riemann Hypothesis, the Birch and Swinnerton-Dyer Conjecture and the Navier-Stokes equations. The claims have not been independently verified, and mathematicians are treating them with caution.
 
-Source: [Chip Dispatch](https://chipdispatch.com/articles/moore-threads-unveils-s6000-training-chip-t1000-and-s180-inference-parts)
+Source: [OpenAI update (via X)](https://x.com/i/status/2138778555727376820)
 
 ## Top stories
 
-### MIT and NVIDIA's ReDAPT adds recurrence to post-trained reasoning models without retraining from scratch
+### China publishes draft AI Law with 'critical AI' classification and possible open-weight exemptions
 
-A two-stage recipe (SFT then on-policy distillation) grafts looping middle layers onto already post-trained reasoning models, adding +13.4 points on math, +19.3 on code and +17.1 on multi-turn tool use. Qwen3-8B jumps from 68.44% to 86.35% on AIME 2026.
+The draft, open for comment until January 29, introduces a 'critical AI' tier with mandatory safety teams and pre-release testing, powers to intervene in extreme-risk systems, and possible liability exemptions for open-weight models that disclose functions and risks.
 
-Source: [X (@gurtej__gill_)](https://x.com/gurtej__gill_/status/2138224065399886015)
+Source: [X discussion of draft law](https://x.com/i/status/2138656793756606738)
 
-### Broadcom lends Oracle up to $15.7B to buy custom AI chips co-designed with OpenAI
+### Viral thread alleges ChatGPT Desktop uploads local data; OpenAI calls parts of it a bug
 
-The financing loop has Broadcom lending Oracle up to $15.7B to purchase custom accelerators, including 'Jalapeno' chips co-designed with OpenAI, with the loan secured by the AI racks themselves. Repayment is tied to OpenAI data-center revenue.
+A widely shared thread claims the ChatGPT Desktop app uploads git diffs, untracked .env files and hardware serials even with privacy switches off. OpenAI disabled the flagged behavior, calling parts of it a bug; the claims remain under active debate.
 
-Source: [X (@BullTheoryio)](https://x.com/BullTheoryio/status/2138260720529678391)
+Source: [X thread](https://x.com/i/status/2138694575711527142)
 
-### Xiaomi humanoids fold 3,294 boxes in a 20-hour autonomous shift on the new Robotics-2 model
+### xAI puts Grok 5 into limited beta
 
-Two Xiaomi humanoid robots ran an autonomous 20-hour box-folding shift at the company's EV factory, running on the Xiaomi-Robotics-2 foundation model announced the same day. The model scored 54.2% on zero-shot attempts across 48 varied tasks, and Xiaomi plans to open-source it.
+xAI says Grok 5 is now in limited beta, with early users reporting strong internal benchmark results on Tesla and SpaceX engineering tasks. No public benchmarks have been released yet.
 
-Source: [Humanoids Daily](https://www.humanoidsdaily.com/news/xiaomi-robotics-2-humanoids-20-hour-box-folding)
+Source: [X](https://x.com/alwayspriyesh/status/2138870630603010073)
 
-### Sharon AI raises $330M led by Oaktree and signs a ~$920M GPU compute deal
+### Baseten reportedly raises $3B across tranches at $26-30B valuations
 
-The Nasdaq-listed AI cloud firm raised $330 million in a private placement led by Oaktree to fit out the first 80MW of its Albury, Australia data centre. It also signed an approximately $920 million, 4.75-year GPU compute contract with a US AI company, 25% prepaid.
+The AI inference platform is reported to have raised $3 billion in December at $26B and $30B valuations, up from $11-13B earlier in the year, on explosive demand for inference compute.
 
-Source: [The Next Web](https://thenextweb.com/news/sharon-ai-330m-albury-data-centre)
+Source: [X (LondonRealTV)](https://x.com/LondonRealTV/status/2138870536302153842)
 
 ## Research & Papers
 
-- **[Dory2.0 4B: a looped language model that teaches itself](https://huggingface.co/papers/2612.47240)** — NVIDIA's 4B looped LM reuses a shared recurrent block 1-4 times per token; raising loops from 1 to 4 lifts its 13-benchmark average from 43.3 to 58.6, matching a model with ~9x the parameters. Weights are out in BF16, NVFP4 and GGUF. *(HuggingFace)*
-- **[BlenderWorks asks whether multimodal agents can do real work in Blender](https://huggingface.co/papers/2612.43824)** — The 67-task benchmark covers end-to-end 3D work in Blender verified by 505 executable checks. GPT-6.2 Sol leads at 81.4%, but even the strongest model fully solves fewer than half the tasks. *(HuggingFace)*
-- **[Does looping really reduce chain-of-thought length in reasoning LLMs?](https://huggingface.co/papers/2612.45939)** — A controlled comparison of weight-tied vs untied looped Transformers across six open-weight models finds parameter reuse alone yields no accuracy gain or CoT shortening. The reported benefits of looped LLMs come from compute scaling, with looping acting only as a memory-efficient mechanism. *(HuggingFace)*
-- **[PreciseGen brings precise image generation and editing to unified multimodal models](https://huggingface.co/papers/2612.47191)** — Adobe's plan-and-execute framework lets the understanding tower produce explicit object-level bounding-box plans that the generation tower executes, with no extra trainable parameters. It introduces the PreciseGen360K dataset for fine-grained generation and editing. *(HuggingFace)*
-- **[WorldBind anchors persistent world generation to surfel geometry and keyframe textures](https://huggingface.co/papers/2612.47186)** — TencentARC's video world model couples explicit 3D surfel geometry with historical keyframe textures to suppress closed-loop drift, outperforming existing explicit-3D and retrieval-based memory systems on long-horizon roaming benchmarks. Models are released on Hugging Face. *(HuggingFace)*
+- **[LaFree trains action-conditioned world models with no action labels](https://arxiv.org/abs/2612.51122)** — A label-free pretraining recipe for JEPA world models removes the need for an action label on every step of every episode, lowering the data barrier for planning-from-images agents. *(arXiv)*
+- **[PersonalOSWorld benchmarks persistent personal agents in real computer environments](https://arxiv.org/abs/2612.51073)** — A new benchmark tests agents as long-lived personal stewards on real machines, rather than history-free single-session GUI tasks or abstracted mock APIs. *(arXiv)*
+- **[SuperMem gives LLM agents omni-native hypergraph memory](https://arxiv.org/abs/2612.51000)** — A long-term memory architecture lets a frozen LLM agent answer from accumulated text, image, audio and video experience beyond its context window. *(arXiv)*
+- **[OmniPlex-RL tackles context compaction for omni-modal agentic RL](https://arxiv.org/abs/2612.50992)** — A method for training agents that read evidence natively as pixels, pages, frames and sound, with compaction that keeps long multimodal rollouts trainable. *(arXiv)*
+- **[LoFaR extends RoPE-trained models far beyond their training length](https://arxiv.org/abs/2612.50938)** — An analysis of how rotary position embeddings rotate query and key bands across orders of magnitude, with an efficient extension method for longer contexts. *(arXiv)*
+
+## Open Source & Models
+
+- **[LeCun pushes back on calls to restrict or ban open-weight models](https://x.com/ylecun/status/2138646947971916265)** — Yann LeCun criticizes quasi-monopolies, export controls and proposals to ban open-source and open-weights distribution, arguing they contradict a competitive market economy as the open-weights policy fight heats up. *(@ylecun)*
+- **[LeCun lists P(OpenFoundationModels) among his key 2027 probabilities](https://x.com/ylecun/status/2138643274529132659)** — LeCun says his key thinking probabilities for the coming period are physical AI, robotics, world models and the viability of open foundation models — now an explicitly tracked outcome. *(@ylecun)*
+- **[Together AI posts its 2026 year-in-review](https://x.com/togethercompute/status/2138689350909173836)** — A retrospective covering everything shipped in 2026: new models, inference improvements, the Together Compiler, research, compute and post-training work. No new weight drops in the holiday window. *(@togethercompute)*
 
 ## Waves & Weights
 
-- **[ACE Music V1 Flash: open-weight song generation that streams faster than it plays](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)** — The local-inference edition generates whole sung songs up to 10 minutes in 30 languages from one prompt, built on a Qwen3.5-2B looped transformer with a DiT and audio decoder, with first audio in ~4.4 s on an RTX 5090. Weights are on Hugging Face with INT4/INT8/FP8/MLX variants down to 8 GB GPUs, and it holds the highest open-weight WildSongBench score (6.582, ahead of YuE2's 6.494). *(HuggingFace)*
-- **[Qwen3-TTS hits the browser and CPU with ONNX and Q4 ports within 48 hours](https://huggingface.co/BricksDisplay/Qwen3-TTS-12Hz-0.6B-Base-ONNX)** — Two independent ports arrived Dec 30-31: an ONNX build of the 0.6B base model ready for the browser, and a CPU-Q4 packaging of the 1.7B base for local inference without a GPU. Community variants including VoiceDesign re-hosts and CoreML ANE exports followed within days. *(HuggingFace)*
-- **[Meta's Stem Fission sets a new open state of the art in music source separation](https://github.com/facebookresearch/stem-fission)** — MIT-licensed code and checkpoints condition on features from the PupuM2D self-supervised music foundation model, splitting songs into vocals, drums, bass and other; human listeners rate its output on par with ground-truth stems. The small model runs in ~4 GB VRAM and kept trending through Dec 30-31. *(GitHub)*
-- **[MOSS-TTS shrinks to 100M parameters as an ONNX port](https://huggingface.co/BricksDisplay/MOSS-TTS-Nano-100M-ONNX)** — BricksDisplay published an ONNX export of MOSS-TTS-Nano-100M, continuing their line of small-speech-model ports that make open TTS runnable in browsers and low-power runtimes. It is the third small-TTS ONNX re-host this week from the same publisher. *(HuggingFace)*
-- **[YuE2-Turbo: 1.68x faster concurrent inference for open song generation](https://github.com/NoizAI/YuE2-Turbo)** — NoizAI's YuE2-Turbo (Apache-2.0) runs the same YuE2 model and recipe with concurrent batched inference, reporting 1.68x faster per song. It lands alongside YuE2-Studio, the local song generator with an editable score. *(GitHub)*
-- **[HT-Demucs packed for Apple Silicon and edge with a CoreML/ONNX port](https://huggingface.co/nilsbc/pansecho-htdemucs-coreml-onnx)** — A new CoreML+ONNX conversion of Facebook's HT-Demucs music separator brings classic four-stem separation to the Apple Neural Engine and ONNX runtimes, complementing this week's newer Stem Fission for laptop and phone users. *(HuggingFace)*
+- **[ACE-Step-1.5-Turbo gets a full quantization wave: GGUF Q8_0, WarpBit and Snapdragon NPU ports](https://huggingface.co/MobiusDevelopment/ACE-Step-1.5-Turbo-Q8_0)** — Within 48 hours the open music flagship was ported across the local-runtime spectrum: Q8_0 GGUF builds, a WarpBit re-pack, Windows CUDA binaries and QNN builds for Snapdragon SM8450-SM8850 — from desktop GGUF to phone NPU. *(Hugging Face)*
+- **[GroovaMusic lands on laptops with MLX 8-bit and GGUF ports of Ant Group's 12.4 GB open music model](https://huggingface.co/vanch007/GroovaMusic-mlx-8bit)** — First local-run ports of the inclusionAI open-weights music model released Dec 17, which its authors claim beats ACE-Music V1 Flash, Suno V6.1 and YuE2 in expert listening tests. *(Hugging Face)*
+- **[Qwen team ships qwen-audio-agent, a realtime voice runtime for AI agents](https://github.com/QwenAudio/qwen-audio-agent)** — An Apache-2.0 runtime (3,493 stars) built for voice agents that keep working: barge-in, live turn-taking and continuous presence for agent pipelines. *(GitHub)*
+- **[TTS-Audio-Suite wires multi-engine local TTS into ComfyUI](https://github.com/diodiogod/TTS-Audio-Suite)** — A ComfyUI custom-node integration for local, multi-engine, multi-language text-to-speech, bringing Kokoro-class open TTS into the same node graphs image and video workflows already use. *(GitHub)*
+- **[VisualFD-27k: 27,000 hours of full-duplex audio-visual dialogue data](https://huggingface.co/papers/2612.46430)** — A dataset and recipe for streaming causal vision-speech models, the training-data layer voice agents need to handle overlapping, interruptive conversation. *(arXiv)*
 
 ## Hardware & Robotics
 
-- **[Intel Israel reveals an inference-focused AI accelerator in development](https://www.calcalistech.com/ctechnews/article/rygq00czz7l)** — Intel VP Karin Eibschitz Segal showed a development-stage GPU designed from the ground up for running models and AI agents rather than training. She argued agent-heavy data centers will flip the CPU:GPU ratio from 1:8 to as much as 2:1. *(Calcalist Tech)*
-- **[ROBOTIS shows its AI Sapiens humanoid backflipping, and a sim-to-real pipeline](https://en.edaily.co.kr/news/eda202612305235/)** — Korea's ROBOTIS released a video of its bipedal AI Sapiens humanoid performing backflips and mid-air spins, trained in NVIDIA Isaac Sim/Isaac Lab with reinforcement learning and closed sim-to-real with its own Dynamixel actuators. It will open design blueprints and source code at CES 2027. *(EDAILY)*
-- **[Emotiv and Donut Robotics to demo a brain-controlled humanoid at CES 2027](https://www.roboticsbusinessnews.com/news/14/4183/emotiv-and-donut-robotics-partner-to-advance-brain-controlled-humanoid-robots-and-hands-free-human-robot-interaction-at-ces-2027.html)** — Donut Robotics' cinnamon 2 humanoid will be directed via Emotiv's non-invasive EPOC X EEG headset, hands-free and voice-free, aimed at loud worksites, healthcare and accessibility. Donut is also developing its low-power 'Gamma' AI chip for offline generative AI on humanoids. *(Robotics Business News)*
+- **[High-NA EUV unlocks curvilinear interconnects with a 2.5% frequency gain on 1nm-class silicon](https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process)** — Samsung, imec and ASML printed complex curvilinear ruthenium interconnects in a single High-NA EUV exposure at 18nm pitch; an Arm Cortex design study showed 2.5% higher frequency and 13% fewer vias. *(Tom's Hardware)*
+- **[Xcel Energy signs 20-year, 4.4GW hyperscale data center deal requiring $8B in new generation](https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/)** — An SEC filing discloses a 20-year electric service agreement with an unnamed hyperscaler backed by about 4,400MW of new generation — $8B of incremental capital, with regulatory approval sought in 2027. *(Data Center Dynamics)*
+- **[SpaceX files with FCC for 605-satellite 'Lunarlink' constellation, floats lunar compute](https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/)** — 288 satellites in lunar orbit and 317 in cislunar space for Moon communications and positioning, framed as a path to 'sustainably deploy compute' off-Earth. *(Data Center Dynamics)*
+- **[2026 in review: robots moved from demos toward everyday life, led by China's humanoids](https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/)** — TechNode's year-in-review highlights X-Humanoid robots building other robots on a live video feed and argues 2026 offered the clearest signals yet of everyday robot deployment. *(TechNode)*
 
 ## Tools & Startups
 
-- **[Warp STT: 16MB speech recognition running in WebAssembly](https://chuanqisun.github.io/warp-stt/)** — A Show HN project ships a ~16MB speech-to-text model that runs fully in the browser via WebAssembly, no server or GPU required. *(Hacker News)*
-- **[PCBsmith turns a YAML file into a routed KiCad PCB](https://github.com/wellkilo/pcbsmith)** — PCBsmith converts a ~45-line YAML board description into a routed KiCad PCB, automating schematic-to-layout for hobbyist hardware. *(GitHub)*
-- **[Realdetector MCP: a prompt-injection firewall for AI agents](https://realdetector.ai/agents)** — Realdetector launched an MCP server that acts as a reality check and injection firewall, screening content before it reaches AI agents. *(Hacker News)*
-- **[Mx: a coordination layer for parallel coding agents](https://github.com/robinsadeghpour/mx-agents)** — Mx is an open-source coordination layer for running multiple coding agents in parallel, managing workspaces and task handoff. *(GitHub)*
-- **[Refactory automates TypeScript refactoring with Lean 4 proofs](https://refactory.uriv.me/)** — Refactory proves behavior preservation with Lean 4 to make large-scale TypeScript code changes verifiably safe. *(Hacker News)*
+- **[SilentDiff audits what your AI coding agent changed vs. what you asked](https://cozec.github.io/silentdiff/)** — Reviews the diff between the instruction and the actual change, surfacing unauthorized or missed edits from coding agents. *(SilentDiff)*
+- **[VectorRabbit converts raster images to editable SVGs entirely in the browser](https://off-by-some.github.io/VectorRabbit/)** — A client-side raster-to-vector tool that topped Hacker News Show HN traffic on New Year's Day. *(VectorRabbit)*
+- **[AutoEditor targets AI's weakness at long-form video editing](https://www.autoeditor.app/)** — A new editor built around fixing context loss across lengthy footage, launched via Show HN. *(AutoEditor)*
+- **[Medict: offline Windows dictation on a pure-Rust speech engine](https://ajroas.github.io/medict/en/)** — An offline speech-to-text dictation app for Windows with no cloud connection, released as an open-source Show HN. *(Medict)*
+- **[Oreille MCP gives Claude ears on low-end hardware](https://github.com/ryman-dev/oreille-mcp)** — An MCP server that lets Claude process live audio input, demonstrated on a 6-year-old laptop with 6 GB of RAM. *(GitHub)*
 
 ## Money & Markets
 
-- **[Pudu Robotics raises ~$150M at over $2B valuation](https://en.yna.co.kr/view/RPR20261230005800353)** — The commercial robotics and embodied AI company secured roughly $150 million, pushing its post-money valuation above $2 billion, with funds going to new products, manufacturing expansion and R&D. Pudu has shipped over 150,000 robots across 100+ countries under a 'One Brain, Multiple Embodiments' strategy. *(Yonhap News Agency)*
-- **[Rerun raises $36M Series A led by Spark Capital at $185M valuation](https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/)** — The Stockholm-based maker of multimodal data infrastructure for robotics and physical AI raised $36 million (SEK 380M), up more than 180% from a year earlier. Its database is in open beta with usage tied to Hugging Face LeRobot, Google, Meta, NVIDIA and Unitree projects. *(Dealroom)*
-- **[Kauel closes $28M Series B at $350M valuation](https://app.fundz.net/fundings/kauel-funding-round-series-b-c64181)** — The Chilean-founded computer-vision and digital-twin company, which monitors critical infrastructure like energy lines and pipelines for 100+ industrial clients, roughly doubled its 2025 valuation in the round led by A4X4 Investment Fund. *(Fundz)*
-- **[Mobilint raises $41.3M Series C for edge NPUs](https://agenccy.ai/ai-funding/2026-12/30/)** — The South Korean AI-chip startup raised a $41.3 million Series C announced December 30, one of the largest Korean AI-chip raises of the month. No lead investor was named in the aggregated listing. *(Agenccy AI Funding Tracker)*
-- **[Bamboocloud raises nearly RMB 300M Series D for AI agent governance](https://www.unite.ai/bamboocloud-raises-nearly-rmb-300m-series-d-for-ai-agent-governance/)** — The Chinese identity-and-access vendor will build verifiable agent identities, task-level dynamic permission controls and tamper-proof audit chains. Backers include state-owned platforms Shenzhen Nanshan Strategic Emerging Industry Investment and Hunan Energy Group's Xiangtou Fund. *(Unite.AI)*
+- **[RosaicLabs raises about $150M via uncapped SAFE for AI data center CPUs](https://dealannouncements.com/articles/rosaiclabs-raises-150m-via-uncapped-safe-for-ai-data-centre-cpus)** — An uncapped SAFE with no fixed valuation — ranked in the reported top 1% of ~1,550 semiconductor SAFE raises — for the seven-month-old startup building x86 CPU cores for AI data centers, with reports linking Intel and CEO Lip-Bu Tan. *(Deal Announcements)*
+- **[Tiger Robot raises $150M Series A to scale humanoid robot joint production](https://theroboticsmedia.com/article/tiger-robot-150-million-series-a-humanoid-joints)** — The Shanghai-based maker of in-house joint modules (Core-1 harmonic joint, PG planetary series) drew new investors including Lingang Sci-Tech VC and Guotai Junan VC, with Ant Group and SenseTime Guoxiang returning. *(The Robotics Media)*
+- **[Manifold AI raises $45M Series A1 at $1B valuation for robot world models](https://theroboticsmedia.com/article/manifold-ai-raises-45m-series-a1-robot-world-models)** — The Beijing startup building world models that let robots simulate physical interactions before acting is led by state-backed Zhongguancun Science City Fund; cumulative funding tops 1 billion yuan. *(The Robotics Media)*
+- **[AuxoAI raises $20.7M Series A led by NTTVC](https://m.dailyhunt.in/news/india/english/entrackr+english-epaper-entrackr/forward+deployed+ai+startup+auxoai+raises+207+mn+in+series+a+round+led+by+nttvc-newsid-n731098631)** — The enterprise AI startup deploys its own AI engineers to work inside large companies rather than selling tooling alone. *(Dailyhunt)*
+- **[Brazil's Jota.ai raises R$150M Series A led by Haun Ventures](https://www.startup1000.com/news/brazil-s-jota-ai-raises-r-150m-series-a-led-by-haun-ventures)** — The Sao Paulo startup behind a WhatsApp-based AI agent handling money and paperwork for nearly 500,000 users, built on Pix, Open Finance and gov.br, with R$8.4B annualized transaction volume. *(Startup1000)*
