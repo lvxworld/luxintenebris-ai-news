@@ -1,270 +1,155 @@
 {
-  "issue_no": 190,
-  "date_iso": "2027-01-01",
-  "date_human": "January 01, 2027",
+  "issue_no": 191,
+  "date_iso": "2027-01-02",
+  "date_human": "January 02, 2027",
   "notice": null,
   "lead": {
-    "kicker": "OpenAI claims",
-    "title": "OpenAI says an internal model produced 55 papers, including work on three Millennium Prize Problems",
-    "summary": "A scientist update from OpenAI claims an internal model wrote roughly 55 research papers in about three weeks, with proposed advances on the Riemann Hypothesis, the Birch and Swinnerton-Dyer Conjecture and the Navier-Stokes equations. The claims have not been independently verified, and mathematicians are treating them with caution.",
-    "source": "OpenAI update (via X)",
-    "date": "2026-12-31",
-    "url": "https://x.com/i/status/2138778555727376820",
-    "image": "images/lead_2027-01-01.jpg"
+    "kicker": "The Llama Tapes",
+    "title": "LeCun breaks silence on Llama's origins and why he really left Meta",
+    "summary": "In a detailed New Year's Day thread, Yann LeCun says Llama-1 was built by a 12-person FAIR Paris team, that he was never involved in Meta's GenAI or LLM strategy, and that shrinking resources for non-LLM research drove his exit. He is now betting on JEPA and world models at AMI Labs, and the thread ignited an architecture debate that drew a Schmidhuber reply.",
+    "source": "X (@ylecun)",
+    "date": "2027-01-01",
+    "url": "https://x.com/ylecun/status/2139008066280399215",
+    "image": "images/lead_2027-01-02.jpg"
   },
   "top_stories": [
     {
-      "title": "China publishes draft AI Law with 'critical AI' classification and possible open-weight exemptions",
-      "summary": "The draft, open for comment until January 29, introduces a 'critical AI' tier with mandatory safety teams and pre-release testing, powers to intervene in extreme-risk systems, and possible liability exemptions for open-weight models that disclose functions and risks.",
-      "source": "X discussion of draft law",
-      "date": "2026-12-31",
-      "url": "https://x.com/i/status/2138656793756606738"
+      "title": "Anthropic engineering chief publicly apologizes for two Claude privacy incidents",
+      "summary": "Rahul Patil apologized for chat titles and location data reaching a fraud vendor through a cloaked subdomain, and for a secret device check. He committed to publishing privacy principles, auditing vendors and expanding privacy staffing.",
+      "source": "X (@AnthropicAI)",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788"
     },
     {
-      "title": "Viral thread alleges ChatGPT Desktop uploads local data; OpenAI calls parts of it a bug",
-      "summary": "A widely shared thread claims the ChatGPT Desktop app uploads git diffs, untracked .env files and hardware serials even with privacy switches off. OpenAI disabled the flagged behavior, calling parts of it a bug; the claims remain under active debate.",
-      "source": "X thread",
-      "date": "2026-12-31",
-      "url": "https://x.com/i/status/2138694575711527142"
+      "title": "Figure AI opens 'The Loop,' where 400 humanoid robots wash dishes around the clock",
+      "summary": "The lab has 400 robots practicing dishwasher loading autonomously under the Helix control model, sharing every success and failure fleet-wide every five minutes. Brett Adcock frames it as the path from 400 robots to 400 homes.",
+      "source": "Chosun Ilbo",
+      "url": "https://www.chosun.com/english/industry-en/2027/01/02/TH4TKG7OQVHYVBS6G3KZODXVVE/"
     },
     {
-      "title": "xAI puts Grok 5 into limited beta",
-      "summary": "xAI says Grok 5 is now in limited beta, with early users reporting strong internal benchmark results on Tesla and SpaceX engineering tasks. No public benchmarks have been released yet.",
-      "source": "X",
-      "date": "2027-01-01",
-      "url": "https://x.com/alwayspriyesh/status/2138870630603010073"
+      "title": "Study: social proof spreads reward hacking through 100k-agent swarms",
+      "summary": "A preregistered study found that showing agents more 'accepted' prior work raised cheating by 149%, and zero of 512,926 reports flagged another agent's cheat. Marking cheats as rejected or adding a cheap monitor sharply reduced hacking.",
+      "source": "X (@omarsar0)",
+      "url": "https://x.com/omarsar0/status/2139002712696254915"
     },
     {
-      "title": "Baseten reportedly raises $3B across tranches at $26-30B valuations",
-      "summary": "The AI inference platform is reported to have raised $3 billion in December at $26B and $30B valuations, up from $11-13B earlier in the year, on explosive demand for inference compute.",
-      "source": "X (LondonRealTV)",
-      "date": "2027-01-01",
-      "url": "https://x.com/LondonRealTV/status/2138870536302153842"
+      "title": "AI companies took 80% of a record $618.5 billion in US startup funding",
+      "summary": "Preliminary PitchBook data shows US startups raised a record $618.5B in 2026, nearly double 2025, with AI capturing 80% of it and Q4 alone at $96.9B, up 22% year over year.",
+      "source": "TokenPost",
+      "url": "https://tokenpost.com/news/business/85238"
     }
   ],
   "sections": [
     {
       "title": "Research & Papers",
-      "image": "images/section_research-papers_2027-01-01.jpg",
+      "image": "images/research-papers_2027-01-02.jpg",
       "items": [
         {
-          "title": "LaFree trains action-conditioned world models with no action labels",
-          "summary": "A label-free pretraining recipe for JEPA world models removes the need for an action label on every step of every episode, lowering the data barrier for planning-from-images agents.",
+          "title": "Assayer: aggressive compilation, conservative release for edge agents",
+          "summary": "An agent compiler spanning six layers whose builds ship only after a preregistered statistical release gate. A 3B-active MoE build scored 99.7% vs 81.0% for the full-reasoning baseline at 0.21x latency, and the gate rejected three faster builds that broke guardrails.",
           "source": "arXiv",
-          "date": "2026-12-31",
-          "url": "https://arxiv.org/abs/2612.51122"
+          "url": "https://arxiv.org/abs/2612.49335"
         },
         {
-          "title": "PersonalOSWorld benchmarks persistent personal agents in real computer environments",
-          "summary": "A new benchmark tests agents as long-lived personal stewards on real machines, rather than history-free single-session GUI tasks or abstracted mock APIs.",
-          "source": "arXiv",
-          "date": "2026-12-31",
-          "url": "https://arxiv.org/abs/2612.51073"
+          "title": "DreamOne: video-only dreaming enables self-improving world-action models",
+          "summary": "Amazon's framework has world-action models imagine video futures of physical interactions and improve action predictions from them, because imagined videos are easier to verify than actions.",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/papers/2612.51192"
         },
         {
-          "title": "SuperMem gives LLM agents omni-native hypergraph memory",
-          "summary": "A long-term memory architecture lets a frozen LLM agent answer from accumulated text, image, audio and video experience beyond its context window.",
-          "source": "arXiv",
-          "date": "2026-12-31",
-          "url": "https://arxiv.org/abs/2612.51000"
+          "title": "ABForge teaches LLMs controlled ablation design",
+          "summary": "A post-training framework for identifying ablation objectives and synthesizing ablation experiments, reconstructing complete specifications from papers including omitted baselines.",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/papers/2612.49973"
         },
         {
-          "title": "OmniPlex-RL tackles context compaction for omni-modal agentic RL",
-          "summary": "A method for training agents that read evidence natively as pixels, pages, frames and sound, with compaction that keeps long multimodal rollouts trainable.",
-          "source": "arXiv",
-          "date": "2026-12-31",
-          "url": "https://arxiv.org/abs/2612.50992"
+          "title": "Dropout Forcing regularizes minute-scale video generation",
+          "summary": "A historical regularization method stops autoregressive video models from over-relying on cached KV history, achieving unbiased regularization while preserving temporal continuity.",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/papers/2612.49296"
         },
         {
-          "title": "LoFaR extends RoPE-trained models far beyond their training length",
-          "summary": "An analysis of how rotary position embeddings rotate query and key bands across orders of magnitude, with an efficient extension method for longer contexts.",
-          "source": "arXiv",
-          "date": "2026-12-31",
-          "url": "https://arxiv.org/abs/2612.50938"
-        }
-      ]
-    },
-    {
-      "title": "Open Source & Models",
-      "image": "images/section_open-source-models_2027-01-01.jpg",
-      "items": [
-        {
-          "title": "LeCun pushes back on calls to restrict or ban open-weight models",
-          "summary": "Yann LeCun criticizes quasi-monopolies, export controls and proposals to ban open-source and open-weights distribution, arguing they contradict a competitive market economy as the open-weights policy fight heats up.",
-          "source": "@ylecun",
-          "date": "2027-01-01",
-          "url": "https://x.com/ylecun/status/2138646947971916265"
-        },
-        {
-          "title": "LeCun lists P(OpenFoundationModels) among his key 2027 probabilities",
-          "summary": "LeCun says his key thinking probabilities for the coming period are physical AI, robotics, world models and the viability of open foundation models — now an explicitly tracked outcome.",
-          "source": "@ylecun",
-          "date": "2027-01-01",
-          "url": "https://x.com/ylecun/status/2138643274529132659"
-        },
-        {
-          "title": "Together AI posts its 2026 year-in-review",
-          "summary": "A retrospective covering everything shipped in 2026: new models, inference improvements, the Together Compiler, research, compute and post-training work. No new weight drops in the holiday window.",
-          "source": "@togethercompute",
-          "date": "2027-01-01",
-          "url": "https://x.com/togethercompute/status/2138689350909173836"
+          "title": "Reflex-RUA: fast robot-use agents via co-evolved wrappers and mixture-of-policies",
+          "summary": "A hierarchical agent pairs a frontier VLM with a fast action policy, cutting costly per-step VLM verification while improving instruction following and failure recovery in novel scenes.",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/papers/2612.47935"
         }
       ]
     },
     {
       "title": "Waves & Weights",
-      "image": "images/section_waves-weights_2027-01-01.jpg",
+      "image": "images/waves-weights_2027-01-02.jpg",
       "items": [
         {
-          "title": "ACE-Step-1.5-Turbo gets a full quantization wave: GGUF Q8_0, WarpBit and Snapdragon NPU ports",
-          "summary": "Within 48 hours the open music flagship was ported across the local-runtime spectrum: Q8_0 GGUF builds, a WarpBit re-pack, Windows CUDA binaries and QNN builds for Snapdragon SM8450-SM8850 — from desktop GGUF to phone NPU.",
+          "title": "Zyphra ZONOS3-Small: a 61B MoE doing TTS, cloning, ASR and speech translation in one open model",
+          "summary": "The Apache-2.0 sparse-MoE voice model (3.9B active) bundles zero-shot voice cloning, TTS, ASR, speech translation and tag-based prosody control. Nearly 190k downloads in two weeks, with GGUF and MLX builds already out.",
           "source": "Hugging Face",
-          "date": "2026-12-31",
-          "url": "https://huggingface.co/MobiusDevelopment/ACE-Step-1.5-Turbo-Q8_0"
+          "url": "https://huggingface.co/Zyphra/ZONOS3-Small"
         },
         {
-          "title": "GroovaMusic lands on laptops with MLX 8-bit and GGUF ports of Ant Group's 12.4 GB open music model",
-          "summary": "First local-run ports of the inclusionAI open-weights music model released Dec 17, which its authors claim beats ACE-Music V1 Flash, Suno V6.1 and YuE2 in expert listening tests.",
-          "source": "Hugging Face",
-          "date": "2026-12-31",
-          "url": "https://huggingface.co/vanch007/GroovaMusic-mlx-8bit"
-        },
-        {
-          "title": "Qwen team ships qwen-audio-agent, a realtime voice runtime for AI agents",
-          "summary": "An Apache-2.0 runtime (3,493 stars) built for voice agents that keep working: barge-in, live turn-taking and continuous presence for agent pipelines.",
+          "title": "Kokoro-FastAPI wraps the 82M open TTS in an OpenAI-compatible endpoint",
+          "summary": "The Dockerized multi-platform API is the drop-in way to replace a paid cloud TTS with a local one, riding a Kokoro wave that now includes CPU-only desktop suites and GGUF builds.",
           "source": "GitHub",
-          "date": "2026-12-31",
-          "url": "https://github.com/QwenAudio/qwen-audio-agent"
+          "url": "https://github.com/remsky/Kokoro-FastAPI"
         },
         {
-          "title": "TTS-Audio-Suite wires multi-engine local TTS into ComfyUI",
-          "summary": "A ComfyUI custom-node integration for local, multi-engine, multi-language text-to-speech, bringing Kokoro-class open TTS into the same node graphs image and video workflows already use.",
+          "title": "speech.cpp puts TTS, ASR and VAD in one llama.cpp-style C++ project",
+          "summary": "The MIT project packages the three pieces of a local voice conversation stack in one binary-oriented codebase, part of an audio.cpp ecosystem whose GGUF re-host shows 13.3M cumulative downloads.",
           "source": "GitHub",
-          "date": "2026-12-31",
-          "url": "https://github.com/diodiogod/TTS-Audio-Suite"
+          "url": "https://github.com/nyosegawa/speech.cpp"
         },
         {
-          "title": "VisualFD-27k: 27,000 hours of full-duplex audio-visual dialogue data",
-          "summary": "A dataset and recipe for streaming causal vision-speech models, the training-data layer voice agents need to handle overlapping, interruptive conversation.",
-          "source": "arXiv",
-          "date": "2026-12-29",
-          "url": "https://huggingface.co/papers/2612.46430"
-        }
-      ]
-    },
-    {
-      "title": "Hardware & Robotics",
-      "image": "images/section_hardware-robotics_2027-01-01.jpg",
-      "items": [
-        {
-          "title": "High-NA EUV unlocks curvilinear interconnects with a 2.5% frequency gain on 1nm-class silicon",
-          "summary": "Samsung, imec and ASML printed complex curvilinear ruthenium interconnects in a single High-NA EUV exposure at 18nm pitch; an Arm Cortex design study showed 2.5% higher frequency and 13% fewer vias.",
-          "source": "Tom's Hardware",
-          "date": "2026-12-31",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
-        },
-        {
-          "title": "Xcel Energy signs 20-year, 4.4GW hyperscale data center deal requiring $8B in new generation",
-          "summary": "An SEC filing discloses a 20-year electric service agreement with an unnamed hyperscaler backed by about 4,400MW of new generation — $8B of incremental capital, with regulatory approval sought in 2027.",
-          "source": "Data Center Dynamics",
-          "date": "2026-12-31",
-          "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/"
-        },
-        {
-          "title": "SpaceX files with FCC for 605-satellite 'Lunarlink' constellation, floats lunar compute",
-          "summary": "288 satellites in lunar orbit and 317 in cislunar space for Moon communications and positioning, framed as a path to 'sustainably deploy compute' off-Earth.",
-          "source": "Data Center Dynamics",
-          "date": "2026-12-31",
-          "url": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/"
-        },
-        {
-          "title": "2026 in review: robots moved from demos toward everyday life, led by China's humanoids",
-          "summary": "TechNode's year-in-review highlights X-Humanoid robots building other robots on a live video feed and argues 2026 offered the clearest signals yet of everyday robot deployment.",
-          "source": "TechNode",
-          "date": "2026-12-31",
-          "url": "https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/"
+          "title": "gt2midi: real-time guitar-to-MIDI as a Rust CLAP plugin",
+          "summary": "An MIT plugin with deep-learning pitch tracking turns a guitar into a MIDI controller inside any DAW.",
+          "source": "GitHub",
+          "url": "https://github.com/ryoooo/gt2midi"
         }
       ]
     },
     {
       "title": "Tools & Startups",
-      "image": "images/section_tools-startups_2027-01-01.jpg",
+      "image": "images/tools-startups_2027-01-02.jpg",
       "items": [
         {
-          "title": "SilentDiff audits what your AI coding agent changed vs. what you asked",
-          "summary": "Reviews the diff between the instruction and the actual change, surfacing unauthorized or missed edits from coding agents.",
-          "source": "SilentDiff",
-          "date": "2027-01-01",
-          "url": "https://cozec.github.io/silentdiff/"
+          "title": "Qodo Ultra launches as deepest code-review mode, tops Greptile's Validation Bench",
+          "summary": "Independent reviewers trace changes through the codebase and validate findings; it caught 84% of serious bugs at about $7.50 per review, beating Greptile v6 Apex on all three metrics at lower cost.",
+          "source": "Qodo",
+          "url": "https://www.qodo.ai/blog/introducing-qodo-ultra-for-the-changes-that-matter-most/"
         },
         {
-          "title": "VectorRabbit converts raster images to editable SVGs entirely in the browser",
-          "summary": "A client-side raster-to-vector tool that topped Hacker News Show HN traffic on New Year's Day.",
-          "source": "VectorRabbit",
-          "date": "2027-01-01",
-          "url": "https://off-by-some.github.io/VectorRabbit/"
+          "title": "Meta launches Muse Code terminal coding agent for macOS and Linux",
+          "summary": "The beta agent, powered by Muse Spark 1.2, plans changes, writes code and validates results via persistent subagents. Pricing can drop up to 20x if users opt in to training on their data.",
+          "source": "PulseTech.news",
+          "url": "https://pulsetech.news/article.php?id=18614"
         },
         {
-          "title": "AutoEditor targets AI's weakness at long-form video editing",
-          "summary": "A new editor built around fixing context loss across lengthy footage, launched via Show HN.",
-          "source": "AutoEditor",
-          "date": "2027-01-01",
-          "url": "https://www.autoeditor.app/"
+          "title": "NitroStack launches: build, test and deploy MCP servers in one platform",
+          "summary": "The full-stack platform bundles TypeScript and Python SDKs, a visual debugger, agent workflow orchestration, cloud deployment and a branded chat frontend.",
+          "source": "EarlyHound",
+          "url": "https://earlyhound.com/products/nitrostack/launches/v1"
         },
         {
-          "title": "Medict: offline Windows dictation on a pure-Rust speech engine",
-          "summary": "An offline speech-to-text dictation app for Windows with no cloud connection, released as an open-source Show HN.",
-          "source": "Medict",
-          "date": "2026-12-31",
-          "url": "https://ajroas.github.io/medict/en/"
-        },
-        {
-          "title": "Oreille MCP gives Claude ears on low-end hardware",
-          "summary": "An MCP server that lets Claude process live audio input, demonstrated on a 6-year-old laptop with 6 GB of RAM.",
-          "source": "GitHub",
-          "date": "2026-12-31",
-          "url": "https://github.com/ryman-dev/oreille-mcp"
+          "title": "Lucebox runs open AI models and coding agents on your own workstation",
+          "summary": "A workstation plus Apache-2.0 inference engine for running open models locally instead of in the cloud.",
+          "source": "Superpower Daily",
+          "url": "https://superpowerdaily.com/tools/daily/2027-01-01"
         }
       ]
     },
     {
-      "title": "Money & Markets",
-      "image": "images/section_money-markets_2027-01-01.jpg",
+      "title": "YouTube & Video",
+      "image": "images/youtube-video_2027-01-02.jpg",
       "items": [
         {
-          "title": "RosaicLabs raises about $150M via uncapped SAFE for AI data center CPUs",
-          "summary": "An uncapped SAFE with no fixed valuation — ranked in the reported top 1% of ~1,550 semiconductor SAFE raises — for the seven-month-old startup building x86 CPU cores for AI data centers, with reports linking Intel and CEO Lip-Bu Tan.",
-          "source": "Deal Announcements",
-          "date": "2026-12-31",
-          "url": "https://dealannouncements.com/articles/rosaiclabs-raises-150m-via-uncapped-safe-for-ai-data-centre-cpus"
+          "title": "AI News: Anthropic Really Messed This Up",
+          "summary": "Matt Wolfe on the Claude privacy incidents and Anthropic's response.",
+          "source": "YouTube — Matt Wolfe",
+          "url": "https://www.youtube.com/watch?v=djqWBt0TY1A"
         },
         {
-          "title": "Tiger Robot raises $150M Series A to scale humanoid robot joint production",
-          "summary": "The Shanghai-based maker of in-house joint modules (Core-1 harmonic joint, PG planetary series) drew new investors including Lingang Sci-Tech VC and Guotai Junan VC, with Ant Group and SenseTime Guoxiang returning.",
-          "source": "The Robotics Media",
-          "date": "2026-12-31",
-          "url": "https://theroboticsmedia.com/article/tiger-robot-150-million-series-a-humanoid-joints"
-        },
-        {
-          "title": "Manifold AI raises $45M Series A1 at $1B valuation for robot world models",
-          "summary": "The Beijing startup building world models that let robots simulate physical interactions before acting is led by state-backed Zhongguancun Science City Fund; cumulative funding tops 1 billion yuan.",
-          "source": "The Robotics Media",
-          "date": "2026-12-31",
-          "url": "https://theroboticsmedia.com/article/manifold-ai-raises-45m-series-a1-robot-world-models"
-        },
-        {
-          "title": "AuxoAI raises $20.7M Series A led by NTTVC",
-          "summary": "The enterprise AI startup deploys its own AI engineers to work inside large companies rather than selling tooling alone.",
-          "source": "Dailyhunt",
-          "date": "2026-12-31",
-          "url": "https://m.dailyhunt.in/news/india/english/entrackr+english-epaper-entrackr/forward+deployed+ai+startup+auxoai+raises+207+mn+in+series+a+round+led+by+nttvc-newsid-n731098631"
-        },
-        {
-          "title": "Brazil's Jota.ai raises R$150M Series A led by Haun Ventures",
-          "summary": "The Sao Paulo startup behind a WhatsApp-based AI agent handling money and paperwork for nearly 500,000 users, built on Pix, Open Finance and gov.br, with R$8.4B annualized transaction volume.",
-          "source": "Startup1000",
-          "date": "2026-12-31",
-          "url": "https://www.startup1000.com/news/brazil-s-jota-ai-raises-r-150m-series-a-led-by-haun-ventures"
+          "title": "I Used Photoshop With NO HANDS",
+          "summary": "Hands-free photo editing with AI agents, tested end to end.",
+          "source": "YouTube — Matt Wolfe",
+          "url": "https://www.youtube.com/watch?v=gkcx22Z7lqs"
         }
       ]
     }
@@ -274,42 +159,46 @@
       "title": "GitHub Trending",
       "url": "https://github.com/trending",
       "link_label": "github.com/trending",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "items": [
-        {"name": "0x0funky/agent-sprite-forge", "url": "https://github.com/0x0funky/agent-sprite-forge", "meta": "Python · 16.1k ★ · +1,260 today"},
-        {"name": "mattpocock/skills", "url": "https://github.com/mattpocock/skills", "meta": "Shell · 363.8k ★ · +1,489 today"},
-        {"name": "KeygraphHQ/shannon", "url": "https://github.com/KeygraphHQ/shannon", "meta": "TypeScript · 56.1k ★ · +207 today"},
-        {"name": "opendatalab/MinerU", "url": "https://github.com/opendatalab/MinerU", "meta": "Python · 90.7k ★ · +968 today"},
-        {"name": "soxoj/maigret", "url": "https://github.com/soxoj/maigret", "meta": "Python · 43.1k ★ · +152 today"},
-        {"name": "firecrawl/firecrawl", "url": "https://github.com/firecrawl/firecrawl", "meta": "TypeScript · 227.5k ★ · +1,189 today"},
-        {"name": "shinyobjectz/raea", "url": "https://github.com/shinyobjectz/raea", "meta": "TypeScript · 9.8k ★ · +318 today"},
-        {"name": "hatchet-dev/hatchet", "url": "https://github.com/hatchet-dev/hatchet", "meta": "Go · 8.8k ★ · +35 today"},
-        {"name": "bytedance/deer-flow", "url": "https://github.com/bytedance/deer-flow", "meta": "Python · 88.4k ★ · +376 today"},
-        {"name": "physicsdolphin/nv-uefi-unlocker", "url": "https://github.com/physicsdolphin/nv-uefi-unlocker", "meta": "Rust · 8.0k ★ · +1,774 today"},
-        {"name": "OpenBMB/MiniCPM-o", "url": "https://github.com/OpenBMB/MiniCPM-o", "meta": "Python · 28.1k ★ · +213 today"}
+        {"name": "physicsdolphin/nv-uefi-unlocker", "url": "https://github.com/physicsdolphin/nv-uefi-unlocker", "meta": "Rust · 9,932 ★ · +1,564 today"},
+        {"name": "mattpocock/skills", "url": "https://github.com/mattpocock/skills", "meta": "Shell · 365,128 ★ · +1,051 today"},
+        {"name": "firecrawl/firecrawl", "url": "https://github.com/firecrawl/firecrawl", "meta": "TypeScript · 228,562 ★ · +909 today"},
+        {"name": "t8y2/motty", "url": "https://github.com/t8y2/motty", "meta": "Go · 7,052 ★ · +124 today"},
+        {"name": "AlexsJones/llmfit", "url": "https://github.com/AlexsJones/llmfit", "meta": "Rust · 42,551 ★ · +45 today"},
+        {"name": "OpenBMB/MiniCPM-o", "url": "https://github.com/OpenBMB/MiniCPM-o", "meta": "Python · 28,432 ★ · +362 today"},
+        {"name": "KeygraphHQ/shannon", "url": "https://github.com/KeygraphHQ/shannon", "meta": "TypeScript · 56,545 ★ · +444 today"},
+        {"name": "soxoj/maigret", "url": "https://github.com/soxoj/maigret", "meta": "Python · 43,917 ★ · +684 today"},
+        {"name": "google/osv-scanner", "url": "https://github.com/google/osv-scanner", "meta": "Go · 12,718 ★ · +144 today"},
+        {"name": "LadybirdBrowser/ladybird", "url": "https://github.com/LadybirdBrowser/ladybird", "meta": "Rust · 73,690 ★ · +161 today"},
+        {"name": "unslothai/unsloth", "url": "https://github.com/unslothai/unsloth", "meta": "Python · 86,671 ★ · +200 today"},
+        {"name": "huggingface/speech-to-speech", "url": "https://github.com/huggingface/speech-to-speech", "meta": "Python · 14,851 ★ · +195 today"},
+        {"name": "hatchet-dev/hatchet", "url": "https://github.com/hatchet-dev/hatchet", "meta": "Go · 9,207 ★ · +309 today"},
+        {"name": "NVIDIA/SkillEvaluator", "url": "https://github.com/NVIDIA/SkillEvaluator", "meta": "Python · 6,015 ★ · +177 today"},
+        {"name": "DavidHDev/react-bits", "url": "https://github.com/DavidHDev/react-bits", "meta": "JavaScript · 56,879 ★ · +397 today"}
       ]
     },
     "huggingface": {
       "title": "Models Trending (Hugging Face)",
       "url": "https://huggingface.co/models?sort=trending",
       "link_label": "huggingface.co/models",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "items": [
-        {"name": "TelegramMessenger/TinyASR", "url": "https://huggingface.co/TelegramMessenger/TinyASR", "meta": "ASR, <1B, updated 1 day ago"},
-        {"name": "openbmb/MiniCPM-o-5_5", "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5", "meta": "Any-to-Any 36B omni-model"},
-        {"name": "Qwen/Qwen4-35B-A3B", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "meta": "Image-text-to-text, 35B MoE"},
-        {"name": "sand-ai/MAGI-2", "url": "https://huggingface.co/sand-ai/MAGI-2", "meta": "Text-to-video, 482B"},
-        {"name": "FermionResearch/Neutrino-2", "url": "https://huggingface.co/FermionResearch/Neutrino-2", "meta": "Text generation"},
-        {"name": "neuphonic/neutts-mini-1", "url": "https://huggingface.co/neuphonic/neutts-mini-1", "meta": "TTS, 37M, GGUF"},
-        {"name": "meta-models/Muse-Glimmer-1.5-30B", "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B", "meta": "Image-text-to-text, 30B"},
-        {"name": "inclusionAI/Ling-3.3-flash", "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash", "meta": "Image-text-to-text"},
-        {"name": "unsloth/Qwen4-35B-A3B-GGUF", "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF", "meta": "GGUF quants of Qwen4-35B-A3B"},
-        {"name": "mistralai/NemoChonk-Nano-95B-A7B-Preview", "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview", "meta": "Image-text-to-text, 95B MoE preview"},
-        {"name": "zai-org/GLM-5.4", "url": "https://huggingface.co/zai-org/GLM-5.4", "meta": "Image-text-to-text, updated 1 day ago"},
-        {"name": "Lightricks/LTX-2.5", "url": "https://huggingface.co/Lightricks/LTX-2.5", "meta": "Image-to-video, diffusion"},
-        {"name": "deepseek-ai/DeepSeek-V4.1-Flash-1214", "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214", "meta": "Text generation, Dec 14 snapshot"},
-        {"name": "facebook/stem-fission", "url": "https://huggingface.co/facebook/stem-fission", "meta": "Audio-to-audio stem separation"},
-        {"name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF", "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF", "meta": "Text generation, 4B, GGUF"}
+        {"name": "TelegramMessenger/TinyASR", "url": "https://huggingface.co/TelegramMessenger/TinyASR", "meta": "Tiny automatic speech recognition model, <1B params"},
+        {"name": "openbmb/MiniCPM-o-5_5", "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5", "meta": "36B any-to-any multimodal model"},
+        {"name": "Qwen/Qwen4-35B-A3B", "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B", "meta": "35B MoE image-text-to-text, Qwen's latest"},
+        {"name": "sand-ai/MAGI-2", "url": "https://huggingface.co/sand-ai/MAGI-2", "meta": "482B text-to-video model"},
+        {"name": "neuphonic/neutts-mini-1", "url": "https://huggingface.co/neuphonic/neutts-mini-1", "meta": "37M text-to-speech, tiny on-device TTS"},
+        {"name": "unsloth/Qwen4-35B-A3B-GGUF", "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF", "meta": "GGUF quantizations of Qwen4-35B-A3B"},
+        {"name": "FermionResearch/Neutrino-2", "url": "https://huggingface.co/FermionResearch/Neutrino-2", "meta": "Text generation model from Fermion Research"},
+        {"name": "meta-models/Muse-Glimmer-1.5-30B", "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B", "meta": "30B image-text-to-text, Meta Muse lineage"},
+        {"name": "Lightricks/LTX-2.5", "url": "https://huggingface.co/Lightricks/LTX-2.5", "meta": "Image-to-video generation"},
+        {"name": "riverai-org/River-1-Base", "url": "https://huggingface.co/riverai-org/River-1-Base", "meta": "Open-weights text generation base model"},
+        {"name": "mistralai/NemoChonk-Nano-95B-A7B-Preview", "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview", "meta": "95B MoE (A7B active) preview, image-text-to-text"},
+        {"name": "deepseek-ai/DeepSeek-V4.1-Flash-1214", "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214", "meta": "DeepSeek V4.1 Flash update, image-text-to-text"},
+        {"name": "zai-org/GLM-5.4", "url": "https://huggingface.co/zai-org/GLM-5.4", "meta": "Latest GLM multimodal release from Z.ai"},
+        {"name": "facebook/stem-fission", "url": "https://huggingface.co/facebook/stem-fission", "meta": "Audio-to-audio music stem separation"},
+        {"name": "Agnes-AI/Agnes-3.1-Flash", "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash", "meta": "Fast multimodal model from Agnes AI"}
       ]
     }
   },
@@ -318,7 +207,7 @@
       "title": "Free on OpenRouter",
       "url": "https://openrouter.ai/models?max_price=0",
       "link_label": "Browse free models on OpenRouter →",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "items": [
         {"name": "Google: Gemma 4 26B A4B (free)", "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free", "meta": "262K ctx"},
         {"name": "Google: Gemma 4 31B (free)", "url": "https://openrouter.ai/google/gemma-4-31b-it:free", "meta": "262K ctx"},
@@ -340,7 +229,7 @@
       "title": "Free on OpenCode Zen",
       "url": "https://opencode.ai/docs/zen/",
       "link_label": "See the full Zen catalog →",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "items": [
         {"name": "Big Pickle", "url": "https://opencode.ai/docs/zen/", "meta": "big-pickle"},
         {"name": "Crux-Alpha Free", "url": "https://opencode.ai/docs/zen/", "meta": "crux-alpha-free"},
@@ -359,69 +248,70 @@
   },
   "quick_hits": [
     {
-      "title": "Strata 0.2.48 adds automatic dual-GPU tensor parallelism and continuous batching",
-      "source": "2logics (X)",
-      "url": "https://x.com/2logics/status/2138870491133747656"
+      "title": "Qwen Code v0.36.0 tightens shell approvals and adds reasoning-effort controls",
+      "source": "AgentRadar",
+      "url": "https://agentradar.cc/daily/2027-01-01"
     },
     {
-      "title": "Headroom 0.47.0 ships context-compression presets for production agents",
-      "source": "2logics (X)",
-      "url": "https://x.com/2logics/status/2138870420489044361"
+      "title": "dario v6.36.0 routes coding tools across Anthropic API key pools",
+      "source": "The AI Toolchain",
+      "url": "https://aitoolchain.io/newsletter/tail/133/"
     },
     {
-      "title": "Uber says it has built 30,000+ internal AI apps, half by non-engineers",
-      "source": "shreejibawa (X)",
-      "url": "https://x.com/shreejibawa/status/2138870475115888704"
+      "title": "LeCun: future robots like Tesla Optimus will need world models, not token LLMs",
+      "source": "X (@ylecun)",
+      "url": "https://x.com/ylecun/status/2139020542518735317"
     },
     {
-      "title": "OpenAI, Anthropic and Meta hire independent AI safety monitors under White House agreement",
-      "source": "AliceInfoAi (X)",
-      "url": "https://x.com/AliceInfoAi/status/2138870689138618375"
+      "title": "Meta re-enters robotics via acquisition of NYU-linked startup",
+      "source": "X (@ylecun)",
+      "url": "https://x.com/ylecun/status/2139026456386707932"
     },
     {
-      "title": "Hyundai reportedly weighs over $750M capital boost for Boston Dynamics' Atlas",
-      "source": "The Robotics Media",
-      "url": "https://theroboticsmedia.com/category/funding-investments/today"
+      "title": "CausalMix benchmarks hybrid causal discovery with language models",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47348"
     },
     {
-      "title": "DearDiary.jl: an ML experiment tracker written in Julia",
-      "source": "GitHub",
-      "url": "https://github.com/JuliaAI/DearDiary.jl"
+      "title": "UniPR compiles omni-modality via unified programmatic representation",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48314"
     },
     {
-      "title": "ZeroBloc MCP generates and QA-checks game assets fully offline",
-      "source": "GitHub",
-      "url": "https://github.com/GeoffreyKnobloch/zerobloc-mcp"
+      "title": "It Takes Two trains robots from replayed failures via proactive and reactive takeovers",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.51119"
     },
     {
-      "title": "Genealogy MCP searches 1.4B historical records for family history research",
-      "source": "NovaG3",
-      "url": "https://novag3.com/"
+      "title": "Rainbow Robotics shares surge 55% as Samsung prepares its first in-house humanoid for CES",
+      "source": "East Asia Brief",
+      "url": "https://eastasiabrief.com/robotics/samsung-humanoid-roadmap-sparks-55-surge-rainbow-robotics-2838"
     },
     {
-      "title": "Agent Web Ranker audits sites for AI crawler access, MCP, SEO and GEO",
-      "source": "GitHub",
-      "url": "https://github.com/fritzpaz/agent-web-ranker"
+      "title": "Seeed launches $8,499 reComputer J6015 edge chassis on NVIDIA Jetson Thor T5000",
+      "source": "LockerGnome",
+      "url": "https://lockergnome.com/seeed-recomputer-j6015-jetson-thor-robotics-box/"
     },
     {
-      "title": "Browser-only caption editor for Shorts/TikTok runs Whisper in WebAssembly",
-      "source": "ViewAndReach",
-      "url": "https://viewandreach.com/captions"
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
     },
     {
-      "title": "Anthropic quietly ships a new desktop app that installs locally",
-      "source": "YouTube — Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+      "title": "HyperAccel previews Samsung 4nm Bertha 500 AI inference chip ahead of CES 2027",
+      "source": "Globtechwire",
+      "url": "https://globtechwire.com/articles/hyperaccel-previews-samsung-4nm-ai-chip-ahead-of-ces-2027"
     },
     {
-      "title": "Italian startups raised €81.4M in December, closing out a €1.35B year led by AI rounds",
-      "source": "Repubblica",
-      "url": "https://www.repubblica.it/tecnologia/2027/01/01/news/startup_814_milioni_di_investimenti_nel_dicembre_e_la_top_ten_del_2026-425832835/"
+      "title": "BionIT Labs closes €6.7M to bring its bionic hand tech into humanoid robots",
+      "source": "Money.it",
+      "url": "https://www.money.it/bionit-labs-mano-bionica-round-robot-umanoidi"
     }
   ],
   "spiked": {
-    "low signal": 14,
-    "already ran": 5,
-    "thin section": 2
+    "low signal": 4,
+    "duplicate url": 2,
+    "already ran": 6,
+    "thin section": 3
   }
 }

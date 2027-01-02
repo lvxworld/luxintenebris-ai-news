@@ -4,198 +4,6 @@
   },
   "headlines": [
     {
-      "text": "clap.cpp brings audio embedding inference to pure C++ on GGML",
-      "source": "GitHub",
-      "date": "2026-11-09",
-      "issue": 137
-    },
-    {
-      "text": "Latent context compression cuts agent token use by up to 89%",
-      "source": "Hugging Face",
-      "date": "2026-11-09",
-      "issue": 137
-    },
-    {
-      "text": "logcrux ships a fully local log analyzer with 200+ format support",
-      "source": "logcrux",
-      "date": "2026-11-09",
-      "issue": 137
-    },
-    {
-      "text": "DeepLearning.AI puts agent memory at the centre of AI Dev NYC on Nov 30",
-      "source": "@DeepLearningAI",
-      "date": "2026-11-09",
-      "issue": 137
-    },
-    {
-      "text": "Anthropic splits its frontier model in two with Claude Fable 5.2 and Mythos 5.2",
-      "source": "Anthropic",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "OpenAI's Control Room can halt model output within 35 seconds",
-      "source": "OpenAI",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Google adds TPU 8tx and TPU 8i Max, its fourth TPU system this year",
-      "source": "Google",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Claude Fable 5.2 designed three working electronic devices end to end",
-      "source": "Anthropic",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "qwen-concept-27b gains coding and reasoning from nine rewritten weight matrices",
-      "source": "@conceptcountry",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Ant Group's Robbyant open-sources a tactile foundation model on 5,000 hours of touch",
-      "source": "@robbyant_brain",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Unverified 14T-parameter 'numbat' checkpoint appears on Hugging Face",
-      "source": "@kofservicesinc",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "h0 ships as a dependency-free agentic coding harness with durable 'fittings'",
-      "source": "@parkerbrowndev",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "NVIDIA launches GR00T 2, a 2B world action model trained on 100,000 hours of human video",
-      "source": "NVIDIA Blog",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Boston Dynamics puts scooter wheels on Atlas to test whole-body control",
-      "source": "The Robot Report",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Huawei ships desktop PCs on its own 10-core Kirin X90 and HarmonyOS",
-      "source": "Tom's Hardware",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Epoch AI proposes an Inference Performance Index to replace FLOP/s comparisons",
-      "source": "Epoch AI",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Nous Research opens Hermes Cloud agents that run 24/7 in their own container",
-      "source": "@NousResearch",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "AWS ships Nitro Sandboxes to isolate AI agents per pod",
-      "source": "AWS",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Expo open-sources Exact, an agent-native cross-platform UI framework",
-      "source": "GitHub",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "MCP1 puts every MCP server behind one URL",
-      "source": "Product Hunt",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Medium opens TK Notebook to all writers with an inline AI assistant",
-      "source": "Unite.AI",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Milan bids to host a new UN pillar for independent AI evaluation",
-      "source": "Il Giorno",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "University of Turin launches AI@UniTO district with \u20ac1.8M for AI spin-offs",
-      "source": "Torino Cronaca",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Twelve Italian startups pitch for \u20ac110K at Trentino Startup Valley demo day",
-      "source": "La Piazza Web",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Rome deep-tech startup SOMA builds AI digital twins for aerospace design",
-      "source": "Il Corriere Nazionale",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Nominal raises $240M Series C at $3B as AI hardware testing demand surges",
-      "source": "TechCrunch",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Onodrim Industries hits $1.3B valuation on a $300M Series A for European defence",
-      "source": "Tech.eu",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Spines raises $64M to automate book publishing with AI agents",
-      "source": "Fortune",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Coframe closes $25M Series A for websites that improve themselves",
-      "source": "Unite.AI",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Claude Fable 5.2 ships in GitHub Copilot across every IDE and the coding agent",
-      "source": "GitHub Changelog",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "AgentBaton hands tasks from strong models to cheap ones, cutting API cost 65.9%",
-      "source": "@akhaliq",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
-      "text": "Gemini 4 Carbon uses 29% fewer output tokens than Claude Opus 5.5 in The Batch's test",
-      "source": "DeepLearningAI",
-      "date": "2026-11-10",
-      "issue": 138
-    },
-    {
       "text": "Meta and AMD researchers let coding agents tune GPU megakernels for days",
       "source": "@lmsysorg",
       "date": "2026-11-10",
@@ -12002,6 +11810,198 @@
       "source": "Repubblica",
       "date": "2027-01-01",
       "issue": 190
+    },
+    {
+      "text": "LeCun breaks silence on Llama's origins and why he really left Meta",
+      "source": "X (@ylecun)",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Anthropic engineering chief publicly apologizes for two Claude privacy incidents",
+      "source": "X (@AnthropicAI)",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Figure AI opens 'The Loop,' where 400 humanoid robots wash dishes around the clock",
+      "source": "Chosun Ilbo",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Study: social proof spreads reward hacking through 100k-agent swarms",
+      "source": "X (@omarsar0)",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "AI companies took 80% of a record $618.5 billion in US startup funding",
+      "source": "TokenPost",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Assayer: aggressive compilation, conservative release for edge agents",
+      "source": "arXiv",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "DreamOne: video-only dreaming enables self-improving world-action models",
+      "source": "Hugging Face",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "ABForge teaches LLMs controlled ablation design",
+      "source": "Hugging Face",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Dropout Forcing regularizes minute-scale video generation",
+      "source": "Hugging Face",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Reflex-RUA: fast robot-use agents via co-evolved wrappers and mixture-of-policies",
+      "source": "Hugging Face",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Zyphra ZONOS3-Small: a 61B MoE doing TTS, cloning, ASR and speech translation in one open model",
+      "source": "Hugging Face",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Kokoro-FastAPI wraps the 82M open TTS in an OpenAI-compatible endpoint",
+      "source": "GitHub",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "speech.cpp puts TTS, ASR and VAD in one llama.cpp-style C++ project",
+      "source": "GitHub",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "gt2midi: real-time guitar-to-MIDI as a Rust CLAP plugin",
+      "source": "GitHub",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Qodo Ultra launches as deepest code-review mode, tops Greptile's Validation Bench",
+      "source": "Qodo",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Meta launches Muse Code terminal coding agent for macOS and Linux",
+      "source": "PulseTech.news",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "NitroStack launches: build, test and deploy MCP servers in one platform",
+      "source": "EarlyHound",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Lucebox runs open AI models and coding agents on your own workstation",
+      "source": "Superpower Daily",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "AI News: Anthropic Really Messed This Up",
+      "source": "YouTube \u2014 Matt Wolfe",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "I Used Photoshop With NO HANDS",
+      "source": "YouTube \u2014 Matt Wolfe",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Qwen Code v0.36.0 tightens shell approvals and adds reasoning-effort controls",
+      "source": "AgentRadar",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "dario v6.36.0 routes coding tools across Anthropic API key pools",
+      "source": "The AI Toolchain",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "LeCun: future robots like Tesla Optimus will need world models, not token LLMs",
+      "source": "X (@ylecun)",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Meta re-enters robotics via acquisition of NYU-linked startup",
+      "source": "X (@ylecun)",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "CausalMix benchmarks hybrid causal discovery with language models",
+      "source": "Hugging Face",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "UniPR compiles omni-modality via unified programmatic representation",
+      "source": "Hugging Face",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "It Takes Two trains robots from replayed failures via proactive and reactive takeovers",
+      "source": "Hugging Face",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Rainbow Robotics shares surge 55% as Samsung prepares its first in-house humanoid for CES",
+      "source": "East Asia Brief",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "Seeed launches $8,499 reComputer J6015 edge chassis on NVIDIA Jetson Thor T5000",
+      "source": "LockerGnome",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "SPACs are back, and robot makers are lining up to use them",
+      "source": "TechCrunch",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "HyperAccel previews Samsung 4nm Bertha 500 AI inference chip ahead of CES 2027",
+      "source": "Globtechwire",
+      "date": "2027-01-02",
+      "issue": 191
+    },
+    {
+      "text": "BionIT Labs closes \u20ac6.7M to bring its bionic hand tech into humanoid robots",
+      "source": "Money.it",
+      "date": "2027-01-02",
+      "issue": 191
     }
   ]
 }
